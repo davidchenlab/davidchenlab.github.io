@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>DavidChen&#39;s Lab</title>
+  
+  <subtitle>投資理財、心理學與生活知識分享</subtitle>
+  <link href="https://davidchenlab.com/atom.xml" rel="self"/>
+  
+  <link href="https://davidchenlab.com/"/>
+  <updated>2026-11-26T09:30:00.000Z</updated>
+  <id>https://davidchenlab.com/</id>
+  
+  <author>
+    <name>DavidChen</name>
+    
+  </author>
+  
+  <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>海外券商匯款實測整理：國泰世華匯出與嘉信匯回台灣</title>
+    <link href="https://davidchenlab.com/posts/1d35725e/"/>
+    <id>https://davidchenlab.com/posts/1d35725e/</id>
+    <published>2026-11-26T09:30:00.000Z</published>
+    <updated>2026-11-26T09:30:00.000Z</updated>
+    
+    
+    <summary type="html">海外券商匯款實測整理：國泰世華網銀匯美金到海外券商（全額到付 800 元）、匯英鎊到盈透 IB 被中轉行扣 10 英鎊、附言打錯被退匯的處理，以及從嘉信匯美金回台灣約 6.33 美元手續費。</summary>
+    
+    
+    
+    <category term="Investment" scheme="https://davidchenlab.com/categories/Investment/"/>
+    
+    
+    <category term="Investment" scheme="https://davidchenlab.com/tags/Investment/"/>
+    
+    <category term="Bank" scheme="https://davidchenlab.com/tags/Bank/"/>
+    
+    <category term="Stock" scheme="https://davidchenlab.com/tags/Stock/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>從A到A+ Good To Great 讀書筆記總整理</title>
+    <link href="https://davidchenlab.com/posts/8555e8a7/"/>
+    <id>https://davidchenlab.com/posts/8555e8a7/</id>
+    <published>2026-11-26T08:30:00.000Z</published>
+    <updated>2026-11-26T08:30:00.000Z</updated>
+    
+    
+    <summary type="html">《從A到A+》（Good to Great）讀書筆記總整理：九個關於卓越的迷思，以及第五級領導、先找對人、面對殘酷現實、刺蝟原則、紀律文化、以科技為加速器與飛輪效應等核心觀念。</summary>
+    
+    
+    
+    <category term="GoodToGreat" scheme="https://davidchenlab.com/categories/GoodToGreat/"/>
+    
+    
+    <category term="Book" scheme="https://davidchenlab.com/tags/Book/"/>
+    
+    <category term="GoodToGreat" scheme="https://davidchenlab.com/tags/GoodToGreat/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>分享 舒肥 雞胸肉 經驗</title>
+    <link href="https://davidchenlab.com/posts/fb9f8bb6/"/>
+    <id>https://davidchenlab.com/posts/fb9f8bb6/</id>
+    <published>2026-11-26T04:21:05.000Z</published>
+    <updated>2026-11-26T04:21:05.000Z</updated>
+    
+    
+    <summary type="html">舒肥雞胸肉幾度幾分鐘最好吃？實測 64 度 90 分鐘稍乾，63 度 90 分鐘最嫩又不乾，只用黑胡椒和橄欖油調味就很美味。</summary>
+    
+    
+    
+    <category term="Life" scheme="https://davidchenlab.com/categories/Life/"/>
+    
+    
+    <category term="舒肥" scheme="https://davidchenlab.com/tags/%E8%88%92%E8%82%A5/"/>
+    
+    <category term="雞胸肉" scheme="https://davidchenlab.com/tags/%E9%9B%9E%E8%83%B8%E8%82%89/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>國泰人壽 意外實支實付 保險經驗</title>
+    <link href="https://davidchenlab.com/posts/adb3afad/"/>
+    <id>https://davidchenlab.com/posts/adb3afad/</id>
+    <published>2026-11-25T01:30:25.000Z</published>
+    <updated>2026-11-25T01:30:25.000Z</updated>
+    
+    
+    <summary type="html">國泰人壽意外實支實付理賠經驗：在復健科自費做雷射治療，因為當天沒有健保收據，自費部分被打 65 折理賠，提醒自費治療當天記得掛號。</summary>
+    
+    
+    
+    <category term="Life" scheme="https://davidchenlab.com/categories/Life/"/>
+    
+    
+    <category term="國泰人壽" scheme="https://davidchenlab.com/tags/%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD/"/>
+    
+    <category term="意外實支實付" scheme="https://davidchenlab.com/tags/%E6%84%8F%E5%A4%96%E5%AF%A6%E6%94%AF%E5%AF%A6%E4%BB%98/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>不確定 外傷傷口 處理經驗</title>
+    <link href="https://davidchenlab.com/posts/f9b70860/"/>
+    <id>https://davidchenlab.com/posts/f9b70860/</id>
+    <published>2026-11-17T03:07:33.046Z</published>
+    <updated>2026-11-17T03:07:33.046Z</updated>
+    
+    
+    <summary type="html">撞到櫃子造成眉毛上方約 1.5 公分裂傷，該看門診還是急診？分享從整形外科門診被轉去急診的經驗，以及要當天縫合、打破傷風等注意事項。</summary>
+    
+    
+    
+    <category term="Health" scheme="https://davidchenlab.com/categories/Health/"/>
+    
+    
+    <category term="外傷" scheme="https://davidchenlab.com/tags/%E5%A4%96%E5%82%B7/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>壞膽固醇 會造成 心血管風險</title>
+    <link href="https://davidchenlab.com/posts/3fc0c83f/"/>
+    <id>https://davidchenlab.com/posts/3fc0c83f/</id>
+    <published>2026-11-05T02:44:20.000Z</published>
+    <updated>2026-11-05T02:44:20.000Z</updated>
+    
+    
+    <summary type="html">健康檢查壞膽固醇 LDL 一直紅字？原來飲食和運動最多只能改善約 20%，約 80% 由基因決定。分享看醫生後開始服用降膽固醇藥物的經驗。</summary>
+    
+    
+    
+    <category term="Health" scheme="https://davidchenlab.com/categories/Health/"/>
+    
+    
+    <category term="LDL" scheme="https://davidchenlab.com/tags/LDL/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Agoda 取消不可退款 預訂經驗</title>
+    <link href="https://davidchenlab.com/posts/599bbdef/"/>
+    <id>https://davidchenlab.com/posts/599bbdef/</id>
+    <published>2026-10-13T04:38:56.000Z</published>
+    <updated>2026-10-13T04:38:56.000Z</updated>
+    
+    
+    <summary type="html">在 Agoda 不小心訂到不可退款的住宿怎麼辦？分享透過 APP 向客服說明點錯選項、飯店現場無法處理，最後兩天內成功取消的實際經驗與建議。</summary>
+    
+    
+    
+    <category term="Travel" scheme="https://davidchenlab.com/categories/Travel/"/>
+    
+    
+    <category term="Agoda" scheme="https://davidchenlab.com/tags/Agoda/"/>
+    
+    <category term="Booking" scheme="https://davidchenlab.com/tags/Booking/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>《財富階梯》讀後心得</title>
+    <link href="https://davidchenlab.com/posts/21e923af/"/>
+    <id>https://davidchenlab.com/posts/21e923af/</id>
+    <published>2026-06-08T23:25:05.000Z</published>
+    <updated>2026-06-08T23:25:05.000Z</updated>
+    
+    
+    <summary type="html">《財富階梯》讀後心得：決定結果的是策略而非努力，開源比節流重要。介紹勞動力、資本、內容與程式碼四種槓桿，以及社會、生理、心理、時間四種財富的平衡。</summary>
+    
+    
+    
+    <category term="Book" scheme="https://davidchenlab.com/categories/Book/"/>
+    
+    
+    <category term="Book" scheme="https://davidchenlab.com/tags/Book/"/>
+    
+    <category term="Thoughts" scheme="https://davidchenlab.com/tags/Thoughts/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>《晶片島上的光芒》讀後心得</title>
+    <link href="https://davidchenlab.com/posts/3ad419c9/"/>
+    <id>https://davidchenlab.com/posts/3ad419c9/</id>
+    <published>2026-05-05T01:11:43.000Z</published>
+    <updated>2026-05-05T01:11:43.000Z</updated>
+    
+    
+    <summary type="html">《晶片島上的光芒》讀後心得：台灣半導體業成功的三個原因、台積電說到做到的企業文化與留才三方法，從 30 年產業史更深刻理解台灣代工業的發展。</summary>
+    
+    
+    
+    <category term="Book" scheme="https://davidchenlab.com/categories/Book/"/>
+    
+    
+    <category term="Book" scheme="https://davidchenlab.com/tags/Book/"/>
+    
+    <category term="Thoughts" scheme="https://davidchenlab.com/tags/Thoughts/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>《從0到1》創業思維讀後心得</title>
+    <link href="https://davidchenlab.com/posts/78e40a6a/"/>
+    <id>https://davidchenlab.com/posts/78e40a6a/</id>
+    <published>2026-04-29T02:18:36.000Z</published>
+    <updated>2026-04-29T02:18:36.000Z</updated>
+    
+    
+    <summary type="html">《從0到1的創業思維》讀後心得：經營企業需要願景與目標，CEO 要找整合力強的通才，創業可從大企業看不到的需求切入，並靠第二曲線讓企業在成熟期持續創新。</summary>
+    
+    
+    
+    <category term="Book" scheme="https://davidchenlab.com/categories/Book/"/>
+    
+    
+    <category term="Book" scheme="https://davidchenlab.com/tags/Book/"/>
+    
+    <category term="Thoughts" scheme="https://davidchenlab.com/tags/Thoughts/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>《無路之路》讀後心得</title>
+    <link href="https://davidchenlab.com/posts/f89986b2/"/>
+    <id>https://davidchenlab.com/posts/f89986b2/</id>
+    <published>2026-04-23T00:16:51.000Z</published>
+    <updated>2026-04-23T00:16:51.000Z</updated>
+    
+    
+    <summary type="html">《無路之路》讀後心得：作者在職涯十年後質疑預設的人生道路，轉而追尋熱情與禮物經濟。整理書中十個值得思考的重點，從質疑預設、去創作到慷慨贈與。</summary>
+    
+    
+    
+    <category term="Book" scheme="https://davidchenlab.com/categories/Book/"/>
+    
+    
+    <category term="Book" scheme="https://davidchenlab.com/tags/Book/"/>
+    
+    <category term="Thoughts" scheme="https://davidchenlab.com/tags/Thoughts/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>iPhone 登入Telegram 步驟紀錄</title>
+    <link href="https://davidchenlab.com/posts/12f8afee/"/>
+    <id>https://davidchenlab.com/posts/12f8afee/</id>
+    <published>2026-04-14T01:51:19.000Z</published>
+    <updated>2026-04-14T01:51:19.000Z</updated>
+    
+    
+    <summary type="html">iPhone 恢復原廠設定後如何重新登入 Telegram？輸入門號與 Email 收取 6 碼驗證碼，再輸入桌面版 Telegram 收到的 5 碼驗證碼即可登入。</summary>
+    
+    
+    
+    <category term="Software" scheme="https://davidchenlab.com/categories/Software/"/>
+    
+    
+    <category term="Telegram" scheme="https://davidchenlab.com/tags/Telegram/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>《Good Energy 代謝力》讀後心得</title>
+    <link href="https://davidchenlab.com/posts/745a9e67/"/>
+    <id>https://davidchenlab.com/posts/745a9e67/</id>
+    <published>2026-04-13T01:15:09.000Z</published>
+    <updated>2026-04-13T01:15:09.000Z</updated>
+    
+    
+    <summary type="html">《Good Energy 代謝力》讀後心得：整理造成慢性發炎的 10 大環境因素、三酸甘油酯與空腹血糖等血液指標，以及每天一萬步、吃原型食物、睡足 7 到 8 小時的實踐計畫。</summary>
+    
+    
+    
+    <category term="Book" scheme="https://davidchenlab.com/categories/Book/"/>
+    
+    
+    <category term="Book" scheme="https://davidchenlab.com/tags/Book/"/>
+    
+    <category term="Thoughts" scheme="https://davidchenlab.com/tags/Thoughts/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>《主角模式》讀後心得</title>
+    <link href="https://davidchenlab.com/posts/af00777f/"/>
+    <id>https://davidchenlab.com/posts/af00777f/</id>
+    <published>2026-04-08T01:33:55.000Z</published>
+    <updated>2026-04-08T01:33:55.000Z</updated>
+    
+    
+    <summary type="html">《主角模式》讀後心得：領導者要從評估者轉為培育者，創造讓員工自己找到答案的環境，並介紹 GROW 教練模型與十倍進步思維，信任比控制更有力量。</summary>
+    
+    
+    
+    <category term="Book" scheme="https://davidchenlab.com/categories/Book/"/>
+    
+    
+    <category term="Book" scheme="https://davidchenlab.com/tags/Book/"/>
+    
+    <category term="Thoughts" scheme="https://davidchenlab.com/tags/Thoughts/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>《臣服實驗》讀後心得</title>
+    <link href="https://davidchenlab.com/posts/2938da22/"/>
+    <id>https://davidchenlab.com/posts/2938da22/</id>
+    <published>2026-04-07T01:41:53.000Z</published>
+    <updated>2026-04-07T01:41:53.000Z</updated>
+    
+    
+    <summary type="html">《臣服實驗》讀後心得：作者放下內心抗拒，接受生命中出現的每個請求，從為自己轉變為服務他人，讓生活的現實決定方向，因而獲得意想不到的成功。</summary>
+    
+    
+    
+    <category term="Book" scheme="https://davidchenlab.com/categories/Book/"/>
+    
+    
+    <category term="Book" scheme="https://davidchenlab.com/tags/Book/"/>
+    
+    <category term="Thoughts" scheme="https://davidchenlab.com/tags/Thoughts/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>《黃仁勳傳》讀後心得</title>
+    <link href="https://davidchenlab.com/posts/27639455/"/>
+    <id>https://davidchenlab.com/posts/27639455/</id>
+    <published>2026-03-31T08:46:55.000Z</published>
+    <updated>2026-03-31T08:46:55.000Z</updated>
+    
+    
+    <summary type="html">《黃仁勳傳》讀後心得：從 NV1 失敗到 NV3 成功，介紹輝達的光速排程法、以科學家為微利客戶的策略，以及 GPU 如何因 ImageNet 與神經網路崛起。</summary>
+    
+    
+    
+    <category term="Book" scheme="https://davidchenlab.com/categories/Book/"/>
+    
+    
+    <category term="Book" scheme="https://davidchenlab.com/tags/Book/"/>
+    
+    <category term="Thoughts" scheme="https://davidchenlab.com/tags/Thoughts/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Mac mini 藍牙滑鼠每次重開機都要手動連線的原因</title>
+    <link href="https://davidchenlab.com/posts/91fe3636/"/>
+    <id>https://davidchenlab.com/posts/91fe3636/</id>
+    <published>2026-03-14T04:14:04.000Z</published>
+    <updated>2026-03-14T04:14:04.000Z</updated>
+    
+    
+    <summary type="html">Mac mini M4 更新系統後，藍牙滑鼠每次重開機都要手動重新連線？原因是「檔案保險箱」被開啟，關閉後重開機就能自動連線。</summary>
+    
+    
+    
+    <category term="Hardware" scheme="https://davidchenlab.com/categories/Hardware/"/>
+    
+    
+    <category term="MacMini" scheme="https://davidchenlab.com/tags/MacMini/"/>
+    
+    <category term="Bluetooth" scheme="https://davidchenlab.com/tags/Bluetooth/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>《大腦解鎖》讀後心得</title>
+    <link href="https://davidchenlab.com/posts/b57e481b/"/>
+    <id>https://davidchenlab.com/posts/b57e481b/</id>
+    <published>2026-03-11T00:03:10.000Z</published>
+    <updated>2026-03-11T00:03:10.000Z</updated>
+    
+    
+    <summary type="html">《大腦解鎖》讀後心得：被稱讚聰明的孩子傾向選簡單任務，被稱讚努力的則挑戰困難。比較固定型與成長型思維，說明學習深度比速度重要、學習是一場無限賽局。</summary>
+    
+    
+    
+    <category term="Book" scheme="https://davidchenlab.com/categories/Book/"/>
+    
+    
+    <category term="Book" scheme="https://davidchenlab.com/tags/Book/"/>
+    
+    <category term="Thoughts" scheme="https://davidchenlab.com/tags/Thoughts/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>最高學以致用法讀後心得</title>
+    <link href="https://davidchenlab.com/posts/950f1d5/"/>
+    <id>https://davidchenlab.com/posts/950f1d5/</id>
+    <published>2026-02-25T23:45:05.000Z</published>
+    <updated>2026-02-25T23:45:05.000Z</updated>
+    
+    
+    <summary type="html">《最高學以致用法》讀後心得：讀完才明白輸出對自我成長的重要性，從原本以輸入為主，逐步調整到書中建議的輸入 3、輸出 7 再加上行動，開始寫讀後心得。</summary>
+    
+    
+    
+    <category term="Book" scheme="https://davidchenlab.com/categories/Book/"/>
+    
+    
+    <category term="Book" scheme="https://davidchenlab.com/tags/Book/"/>
+    
+    <category term="Thoughts" scheme="https://davidchenlab.com/tags/Thoughts/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>新加坡航空官網 刷卡幣別 注意事項</title>
+    <link href="https://davidchenlab.com/posts/c52c2f19/"/>
+    <id>https://davidchenlab.com/posts/c52c2f19/</id>
+    <published>2025-09-08T08:15:17.000Z</published>
+    <updated>2025-09-08T08:15:17.000Z</updated>
+    
+    
+    <summary type="html">新加坡航空官網刷卡要選哪個幣別？從台灣出發請選新台幣、從新加坡出發選新幣，選錯幣別會被多收約 5% 的 DCC 動態貨幣轉換費用。</summary>
+    
+    
+    
+    <category term="Airline" scheme="https://davidchenlab.com/categories/Airline/"/>
+    
+    
+    <category term="Airline" scheme="https://davidchenlab.com/tags/Airline/"/>
+    
+    <category term="DCC" scheme="https://davidchenlab.com/tags/DCC/"/>
+    
+  </entry>
+  
+</feed>
