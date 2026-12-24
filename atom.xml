@@ -6,7 +6,7 @@
   <link href="https://davidchenlab.com/atom.xml" rel="self"/>
   
   <link href="https://davidchenlab.com/"/>
-  <updated>2026-11-26T09:30:00.000Z</updated>
+  <updated>2026-12-24T11:20:42.000Z</updated>
   <id>https://davidchenlab.com/</id>
   
   <author>
@@ -15,6 +15,27 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>Cloudflare 後台找不到網域？找回舊帳號的方法</title>
+    <link href="https://davidchenlab.com/posts/68e06b06/"/>
+    <id>https://davidchenlab.com/posts/68e06b06/</id>
+    <published>2026-12-24T11:20:42.000Z</published>
+    <updated>2026-12-24T11:20:42.000Z</updated>
+    
+    
+    <summary type="html">登入 Cloudflare 卻看不到自己的網域，多半是登入到另一個帳號。整理確認網域在哪個帳號、找回信箱和密碼的步驟，以及帳號真的救不回來時怎麼把網域搬到新帳號。</summary>
+    
+    
+    
+    <category term="Website" scheme="https://davidchenlab.com/categories/Website/"/>
+    
+    
+    <category term="Website" scheme="https://davidchenlab.com/tags/Website/"/>
+    
+    <category term="Cloudflare" scheme="https://davidchenlab.com/tags/Cloudflare/"/>
+    
+  </entry>
   
   <entry>
     <title>海外券商匯款實測整理：國泰世華匯出與嘉信匯回台灣</title>
@@ -363,9 +384,9 @@
     <category term="Hardware" scheme="https://davidchenlab.com/categories/Hardware/"/>
     
     
-    <category term="MacMini" scheme="https://davidchenlab.com/tags/MacMini/"/>
-    
     <category term="Bluetooth" scheme="https://davidchenlab.com/tags/Bluetooth/"/>
+    
+    <category term="MacMini" scheme="https://davidchenlab.com/tags/MacMini/"/>
     
   </entry>
   
@@ -408,27 +429,6 @@
     <category term="Book" scheme="https://davidchenlab.com/tags/Book/"/>
     
     <category term="Thoughts" scheme="https://davidchenlab.com/tags/Thoughts/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>新加坡航空官網 刷卡幣別 注意事項</title>
-    <link href="https://davidchenlab.com/posts/c52c2f19/"/>
-    <id>https://davidchenlab.com/posts/c52c2f19/</id>
-    <published>2025-09-08T08:15:17.000Z</published>
-    <updated>2026-11-26T08:36:13.000Z</updated>
-    
-    
-    <summary type="html">新加坡航空官網刷卡要選哪個幣別？從台灣出發請選新台幣、從新加坡出發選新幣，選錯幣別會被多收約 5% 的 DCC 動態貨幣轉換費用。</summary>
-    
-    
-    
-    <category term="Airline" scheme="https://davidchenlab.com/categories/Airline/"/>
-    
-    
-    <category term="Airline" scheme="https://davidchenlab.com/tags/Airline/"/>
-    
-    <category term="DCC" scheme="https://davidchenlab.com/tags/DCC/"/>
     
   </entry>
   

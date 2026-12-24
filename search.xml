@@ -19,13 +19,34 @@
       </tags>
   </entry>
   <entry>
-    <title>《AI 世界的底層邏輯與生存法則》Part II</title>
-    <url>/posts/48b4e0e7/</url>
+    <title>20210513 停電 小知識</title>
+    <url>/posts/828a084/</url>
     <content><![CDATA[<span id="more"></span>
-<p>AI世界 的底層邏輯 與生存法則 PartII</p>
-<p>一家好公司是溝通出來的，尤其愈高階的主管，花在溝通表達的時間就愈多。</p>
-<p>隨著網路時代到來，人們很容易分心，而做筆記，寫作有助於整理思緒與強化溝通、表達能力。此外，透過書寫，也有沉澱、舒壓、放鬆的作用，一舉數得又近乎零成本。以「解決問題」出發、強調「從做中學」的PBL學習模式，讓學習者透過參與真實世界的問題，以獲取相關知識與技能，還能產出結果，將是未來的主流學習方式。</p>
-<p>想要「解決複雜問題」，前提就是要先「問對問題」。<br>不要怕發問。在問答的互動中，雙方的能力都會提升，彼此其實是在共同學習，一起進步。</p>
+<p>這篇介紹20210513停電小知識。</p>
+<h3 id="停電小知識"><a href="#停電小知識" class="headerlink" title="停電小知識"></a>停電小知識</h3><p>台電將全台限電用戶分為 A、B、C、D、E、F 共六個組別，遇到限電措施實施時即會分區輪流限電。要怎麼知道自己家裡哪一個限電區，只要拿出電費帳單查看帳單金額上方的「輪流停電組別」即可知道。</p>
+<p>針對受到限電的一般用戶，台電將會有補償措施，計算方式為：</p>
+<p>底度費（或包制電費）× 4％ × 停電次數</p>
+<p>底度費：一般住宅用戶（單相低壓電表）每月底度為 20 度，依現行電價 1.63 元&#x2F;度計算，每月底度費 32.6 元。全台用電戶共分為九個組別才對，一般限電會從工業用戶開始限電，之後才是民生用電，A 組和 B 組屬於緊急限電類型，只要系統有突發意外就會無預警限電（當然台電會盡量提前通知啦），C 組、D 組、E 組、F 組屬於計畫限電類型，如果台電知道隔天電力供應將會不足，會提前一天在下午四點前通知輪流限電，每組每次停電 50 分鐘。</p>
+<p>至於 H 組、I 組、J 組則屬於特殊不限電組，H 組包含國防、交通等重要用戶、I 組屬於特高壓用戶、J 組則是台電電廠配電線路的變壓器饋線，因為性質特殊將不會限電。</p>
+]]></content>
+      <categories>
+        <category>Life</category>
+      </categories>
+      <tags>
+        <tag>Emergency</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>《AI 世界的底層邏輯與生存法則》Part I</title>
+    <url>/posts/9bcdcc8/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>AI世界 的底層邏輯 與生存法則 PartI</p>
+<p>生成式AI的設計與運作，是為了理解你，跟你有互動，提供靈感與想法，所以不會很精確，甚至會有不同視角。</p>
+<p>只要你多花點心思，讓ChatGPT與你互動，它幾乎能教會你所有事情，畢竟它是從許多專業知識和大量資料萃取出的智慧結晶。</p>
+<p>生成式AI會取代我的工作嗎？別擔心，只要對它有正確認識，讓它來輔助你，就不用怕有一天會被機器取代。</p>
+<p>AI時代將是『強者愈強，弱者愈弱』世界，容易產生『超級明星』效應，在AI輔助之下，一個厲害的工作者，一人抵十人也不奇怪。</p>
+<p>當AI世界變化快，『自我覺察』更為重要。你要從內而外清楚自己是怎樣的一個人。唯有了解自己的優缺點，才知道如何發揮潛力，彌補弱點。</p>
+<p>許多人會將自我認同建立在虛幻的『按讚數』，別忘了，家家有本難念的經，每個人都有過不去的坎，這才是人生的事實，千萬別過度把自信建立在他人的認同上，忘了我是誰。</p>
 ]]></content>
       <categories>
         <category>Thinking</category>
@@ -55,21 +76,19 @@
       </tags>
   </entry>
   <entry>
-    <title>20210513 停電 小知識</title>
-    <url>/posts/828a084/</url>
+    <title>《AI 世界的底層邏輯與生存法則》Part II</title>
+    <url>/posts/48b4e0e7/</url>
     <content><![CDATA[<span id="more"></span>
-<p>這篇介紹20210513停電小知識。</p>
-<h3 id="停電小知識"><a href="#停電小知識" class="headerlink" title="停電小知識"></a>停電小知識</h3><p>台電將全台限電用戶分為 A、B、C、D、E、F 共六個組別，遇到限電措施實施時即會分區輪流限電。要怎麼知道自己家裡哪一個限電區，只要拿出電費帳單查看帳單金額上方的「輪流停電組別」即可知道。</p>
-<p>針對受到限電的一般用戶，台電將會有補償措施，計算方式為：</p>
-<p>底度費（或包制電費）× 4％ × 停電次數</p>
-<p>底度費：一般住宅用戶（單相低壓電表）每月底度為 20 度，依現行電價 1.63 元&#x2F;度計算，每月底度費 32.6 元。全台用電戶共分為九個組別才對，一般限電會從工業用戶開始限電，之後才是民生用電，A 組和 B 組屬於緊急限電類型，只要系統有突發意外就會無預警限電（當然台電會盡量提前通知啦），C 組、D 組、E 組、F 組屬於計畫限電類型，如果台電知道隔天電力供應將會不足，會提前一天在下午四點前通知輪流限電，每組每次停電 50 分鐘。</p>
-<p>至於 H 組、I 組、J 組則屬於特殊不限電組，H 組包含國防、交通等重要用戶、I 組屬於特高壓用戶、J 組則是台電電廠配電線路的變壓器饋線，因為性質特殊將不會限電。</p>
+<p>AI世界 的底層邏輯 與生存法則 PartII</p>
+<p>一家好公司是溝通出來的，尤其愈高階的主管，花在溝通表達的時間就愈多。</p>
+<p>隨著網路時代到來，人們很容易分心，而做筆記，寫作有助於整理思緒與強化溝通、表達能力。此外，透過書寫，也有沉澱、舒壓、放鬆的作用，一舉數得又近乎零成本。以「解決問題」出發、強調「從做中學」的PBL學習模式，讓學習者透過參與真實世界的問題，以獲取相關知識與技能，還能產出結果，將是未來的主流學習方式。</p>
+<p>想要「解決複雜問題」，前提就是要先「問對問題」。<br>不要怕發問。在問答的互動中，雙方的能力都會提升，彼此其實是在共同學習，一起進步。</p>
 ]]></content>
       <categories>
-        <category>Life</category>
+        <category>Thinking</category>
       </categories>
       <tags>
-        <tag>Emergency</tag>
+        <tag>AI</tag>
       </tags>
   </entry>
   <entry>
@@ -91,27 +110,6 @@
       <tags>
         <tag>Taxi</tag>
         <tag>Traffic</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>AKL 奧克蘭機場國際線轉國內線詳解</title>
-    <url>/posts/f243486e/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇介紹關於AKL奧克蘭機場 國際線 轉 國內線詳解。</p>
-<h3 id="前情提要"><a href="#前情提要" class="headerlink" title="前情提要"></a>前情提要</h3><p>通常在台灣去紐西蘭南島從OTA購買機票時，需要轉機一次。一般是從AKL奧克蘭機場國際線轉國內線再飛基督城或皇后鎮。</p>
-<p>一般來說，轉機時機大約是一個半小時。出發時都會預先給國際線+國內線的boarding pass。</p>
-<p>從台灣飛奧克蘭下飛機時需要先過海關，再來是行李轉盤領行李。排隊申報物品完才能出境到國際線大廳。個人經驗是這三個地方排隊很花時間，估計至少要半小時到一小時。</p>
-<h3 id="國際線轉國內線"><a href="#國際線轉國內線" class="headerlink" title="國際線轉國內線"></a>國際線轉國內線</h3><p>再來是奧克蘭機場國際線如何到國內線這段。</p>
-<p><strong>第一種方法</strong></p>
-<p>國際線有A~G櫃台，依照指示走出大廳大門後，走到中間會有巴士站。Free Shuttle Terminal Bus會在C的站牌，等待巴士就可以載你到國內線。巴士大約15分一班，路程大約5~10分。</p>
-<p><strong>如果很急怕趕不上的話有第二種方法(Walk)</strong></p>
-<p>從最靠近G櫃台的門口出去，地上會有綠色的線，沿著綠線就可以走到國內線機場，路程大約是10~15分。</p>
-]]></content>
-      <categories>
-        <category>Travel</category>
-      </categories>
-      <tags>
-        <tag>Travel</tag>
       </tags>
   </entry>
   <entry>
@@ -156,28 +154,6 @@
       </tags>
   </entry>
   <entry>
-    <title>深焙 與 淺焙 對於 咖啡因 的差異</title>
-    <url>/posts/9daa0aa/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇介紹深焙與淺焙對於咖啡因的差異。</p>
-<h3 id="Caffeine"><a href="#Caffeine" class="headerlink" title="Caffeine"></a>Caffeine</h3><p>深焙咖啡比淺焙更”苦”且”醇厚”，因此大家常會認為深焙咖啡有更高的咖啡因含量。深焙咖啡雖有濃烈的風味，卻不應該被錯誤聯想成有更高的咖啡因，苦味帶出的強烈風味是源自烘焙時所產生的，而非來自咖啡因。較深焙度的咖啡實際上並不會比較淺焙度的咖啡有更多咖啡因－其實兩者的咖啡因含量差不多。</p>
-<p>很多人會說深焙過程裂解較多咖啡因，所以深焙的咖啡因低於淺焙，也就是焙度愈深，咖啡因愈低。 但卻有不少研究指出，咖啡因不會因烘焙度不同而有大幅的起伏，咖啡因在烘豆過程非常穩定，幾乎不變。 … 即淺焙僅僅高出0.06％，但中焙與深焙無差異。</p>
-<p><strong>淺焙咖啡：保留咖啡豆最原始的風味</strong></p>
-<p>咖啡豆的加工程序越少，保留的水果酸質越高，也越能代表咖啡豆原始的風味及品質，因此咖啡杯測時，經常使用淺焙咖啡豆來測試。淺焙咖啡豆的顏色較淡，外觀的油脂比較少，沖煮出來的咖啡呈現淡褐色，通常帶有淡淡的花果香氣，風味明亮順口。</p>
-<p><strong>中焙咖啡：在醇厚口感與酸度中取得平衡</strong></p>
-<p>中度烘焙的咖啡豆表面會開始分泌油脂，顏色較接近栗子色，沖煮後的風味及香氣比淺焙咖啡更濃郁，可以同時品嘗到淡淡的酸味及咖啡的苦味，但相對地，花果香氣就會隨著烘焙時間拉長而減少。</p>
-<p><strong>深焙咖啡：醇厚且濃烈的口感</strong></p>
-<p>經過長時間的烘焙，深焙咖啡豆的外觀呈現深褐色，沖煮後的咖啡風味醇厚、濃郁，但幾乎無法品嚐到原始咖啡的風味特性，花果香氣已經完全被咖啡濃厚的風味取代。大部分Espresso咖啡就是使用深焙咖啡豆，加入牛奶或水製作成拿鐵及美式咖啡。</p>
-]]></content>
-      <categories>
-        <category>Coffee</category>
-      </categories>
-      <tags>
-        <tag>Coffee</tag>
-        <tag>Caffeine</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>OKR 目標與關鍵結果</title>
     <url>/posts/2f054923/</url>
     <content><![CDATA[<span id="more"></span>
@@ -194,47 +170,6 @@
       </categories>
       <tags>
         <tag>Management</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>越南電子簽證 E-visa 申請教學</title>
-    <url>/posts/66e7e840/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇介紹越南電子簽證（E-visa）的申請步驟。</p>
-<p>先準備大頭照(無戴眼鏡)和護照電子檔，申請過程需上傳至網站。<br>再來會需要填寫個人相關資料、出入境…資訊。<br>資料確認後，可以用刷卡付款(2023&#x2F;12 25美元)。<br>再來就是等Evisa下來~</p>
-<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="申請前要注意"><a href="#申請前要注意" class="headerlink" title="申請前要注意"></a>申請前要注意</h3><ul>
-<li><strong>認明官方網站</strong>：越南電子簽證請到越南政府的官方網站申請，網路上有很多長得很像的代辦網站，收費會比官方高出許多。</li>
-<li><strong>照片規格</strong>：正面、白色背景、不戴眼鏡，護照資料頁要清楚、沒有反光。</li>
-<li><strong>資料要和護照一致</strong>：姓名、護照號碼、出生日期填錯，到了越南可能無法入境。</li>
-</ul>
-<h3 id="等待與入境"><a href="#等待與入境" class="headerlink" title="等待與入境"></a>等待與入境</h3><ul>
-<li>審核通常需要幾個工作天，建議至少在出發前一到兩週申請。</li>
-<li>核准後下載並印出電子簽證，入境時連同護照一起出示。</li>
-<li>入境的機場或口岸，要和申請時填寫的一致。</li>
-</ul>
-<p>簽證費用、停留天數等規定可能會調整，請以越南官方網站公告為準。</p>
-]]></content>
-      <categories>
-        <category>Travel</category>
-      </categories>
-      <tags>
-        <tag>Evisa</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Agoda 取消不可退款 預訂經驗</title>
-    <url>/posts/599bbdef/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>Agoda 取消不可退款 預訂經驗</p>
-<p>某天不小心在Agoda APP上預訂了不可退款的住宿但因為本來是想預訂免費取消的，不小心點錯了選項。</p>
-<p>處理方式:只能透過APP跟Agoda說明是不小心點錯造成<br>也直接去跟飯店check-in人員反應，但他們表示現場無法處理<br>需要跟Agoda對接的部門才有權限處理，這邊就等待1<del>2天。在2天後，Agoda APP跳出訊息通知飯店已同意取消</del><br>分享此次不小心預訂錯的經驗及處理方式。<br>這邊建議就是快速通知Agoda客服並誠實說明原因跟過錯。</p>
-]]></content>
-      <categories>
-        <category>Travel</category>
-      </categories>
-      <tags>
-        <tag>Agoda</tag>
-        <tag>Booking</tag>
       </tags>
   </entry>
   <entry>
@@ -259,22 +194,59 @@
       </tags>
   </entry>
   <entry>
-    <title>《AI 世界的底層邏輯與生存法則》Part I</title>
-    <url>/posts/9bcdcc8/</url>
+    <title>Agoda 取消不可退款 預訂經驗</title>
+    <url>/posts/599bbdef/</url>
     <content><![CDATA[<span id="more"></span>
-<p>AI世界 的底層邏輯 與生存法則 PartI</p>
-<p>生成式AI的設計與運作，是為了理解你，跟你有互動，提供靈感與想法，所以不會很精確，甚至會有不同視角。</p>
-<p>只要你多花點心思，讓ChatGPT與你互動，它幾乎能教會你所有事情，畢竟它是從許多專業知識和大量資料萃取出的智慧結晶。</p>
-<p>生成式AI會取代我的工作嗎？別擔心，只要對它有正確認識，讓它來輔助你，就不用怕有一天會被機器取代。</p>
-<p>AI時代將是『強者愈強，弱者愈弱』世界，容易產生『超級明星』效應，在AI輔助之下，一個厲害的工作者，一人抵十人也不奇怪。</p>
-<p>當AI世界變化快，『自我覺察』更為重要。你要從內而外清楚自己是怎樣的一個人。唯有了解自己的優缺點，才知道如何發揮潛力，彌補弱點。</p>
-<p>許多人會將自我認同建立在虛幻的『按讚數』，別忘了，家家有本難念的經，每個人都有過不去的坎，這才是人生的事實，千萬別過度把自信建立在他人的認同上，忘了我是誰。</p>
+<p>Agoda 取消不可退款 預訂經驗</p>
+<p>某天不小心在Agoda APP上預訂了不可退款的住宿但因為本來是想預訂免費取消的，不小心點錯了選項。</p>
+<p>處理方式:只能透過APP跟Agoda說明是不小心點錯造成<br>也直接去跟飯店check-in人員反應，但他們表示現場無法處理<br>需要跟Agoda對接的部門才有權限處理，這邊就等待1<del>2天。在2天後，Agoda APP跳出訊息通知飯店已同意取消</del><br>分享此次不小心預訂錯的經驗及處理方式。<br>這邊建議就是快速通知Agoda客服並誠實說明原因跟過錯。</p>
 ]]></content>
       <categories>
-        <category>Thinking</category>
+        <category>Travel</category>
       </categories>
       <tags>
-        <tag>AI</tag>
+        <tag>Agoda</tag>
+        <tag>Booking</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>深焙 與 淺焙 對於 咖啡因 的差異</title>
+    <url>/posts/9daa0aa/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>這篇介紹深焙與淺焙對於咖啡因的差異。</p>
+<h3 id="Caffeine"><a href="#Caffeine" class="headerlink" title="Caffeine"></a>Caffeine</h3><p>深焙咖啡比淺焙更”苦”且”醇厚”，因此大家常會認為深焙咖啡有更高的咖啡因含量。深焙咖啡雖有濃烈的風味，卻不應該被錯誤聯想成有更高的咖啡因，苦味帶出的強烈風味是源自烘焙時所產生的，而非來自咖啡因。較深焙度的咖啡實際上並不會比較淺焙度的咖啡有更多咖啡因－其實兩者的咖啡因含量差不多。</p>
+<p>很多人會說深焙過程裂解較多咖啡因，所以深焙的咖啡因低於淺焙，也就是焙度愈深，咖啡因愈低。 但卻有不少研究指出，咖啡因不會因烘焙度不同而有大幅的起伏，咖啡因在烘豆過程非常穩定，幾乎不變。 … 即淺焙僅僅高出0.06％，但中焙與深焙無差異。</p>
+<p><strong>淺焙咖啡：保留咖啡豆最原始的風味</strong></p>
+<p>咖啡豆的加工程序越少，保留的水果酸質越高，也越能代表咖啡豆原始的風味及品質，因此咖啡杯測時，經常使用淺焙咖啡豆來測試。淺焙咖啡豆的顏色較淡，外觀的油脂比較少，沖煮出來的咖啡呈現淡褐色，通常帶有淡淡的花果香氣，風味明亮順口。</p>
+<p><strong>中焙咖啡：在醇厚口感與酸度中取得平衡</strong></p>
+<p>中度烘焙的咖啡豆表面會開始分泌油脂，顏色較接近栗子色，沖煮後的風味及香氣比淺焙咖啡更濃郁，可以同時品嘗到淡淡的酸味及咖啡的苦味，但相對地，花果香氣就會隨著烘焙時間拉長而減少。</p>
+<p><strong>深焙咖啡：醇厚且濃烈的口感</strong></p>
+<p>經過長時間的烘焙，深焙咖啡豆的外觀呈現深褐色，沖煮後的咖啡風味醇厚、濃郁，但幾乎無法品嚐到原始咖啡的風味特性，花果香氣已經完全被咖啡濃厚的風味取代。大部分Espresso咖啡就是使用深焙咖啡豆，加入牛奶或水製作成拿鐵及美式咖啡。</p>
+]]></content>
+      <categories>
+        <category>Coffee</category>
+      </categories>
+      <tags>
+        <tag>Coffee</tag>
+        <tag>Caffeine</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>內湖 單車 山路 練腿力路線 II</title>
+    <url>/posts/bdf3c7d7/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>這篇介紹內湖單車山路練腿力路線 II。</p>
+<h3 id="路線介紹"><a href="#路線介紹" class="headerlink" title="路線介紹"></a>路線介紹</h3><p>從大港墘公園出發往劍南路方向騎行，到劍南路口往上騎行約兩公里到涼亭休息口</p>
+<p>往下滑行至橋往右騎，沿著中社方向到車輪釣蝦場後繼續往上騎車至楓林橋</p>
+<p>往上騎六公里可以到風櫃嘴，在往上可以到咖啡廳休息</p>
+<p>往下回到中社 (車輪釣蝦場) 往左上中社，下坡回到車輪釣蝦場往左回到劍南路的橋</p>
+<p>爬升 2 公里回到涼亭口，往下回到出發地點</p>
+]]></content>
+      <categories>
+        <category>Sports</category>
+      </categories>
+      <tags>
+        <tag>Bike</tag>
       </tags>
   </entry>
   <entry>
@@ -305,61 +277,49 @@
       </tags>
   </entry>
   <entry>
-    <title>內湖 單車 山路 練腿力路線 II</title>
-    <url>/posts/bdf3c7d7/</url>
+    <title>AKL 奧克蘭機場國際線轉國內線詳解</title>
+    <url>/posts/f243486e/</url>
     <content><![CDATA[<span id="more"></span>
-<p>這篇介紹內湖單車山路練腿力路線 II。</p>
-<h3 id="路線介紹"><a href="#路線介紹" class="headerlink" title="路線介紹"></a>路線介紹</h3><p>從大港墘公園出發往劍南路方向騎行，到劍南路口往上騎行約兩公里到涼亭休息口</p>
-<p>往下滑行至橋往右騎，沿著中社方向到車輪釣蝦場後繼續往上騎車至楓林橋</p>
-<p>往上騎六公里可以到風櫃嘴，在往上可以到咖啡廳休息</p>
-<p>往下回到中社 (車輪釣蝦場) 往左上中社，下坡回到車輪釣蝦場往左回到劍南路的橋</p>
-<p>爬升 2 公里回到涼亭口，往下回到出發地點</p>
+<p>這篇介紹關於AKL奧克蘭機場 國際線 轉 國內線詳解。</p>
+<h3 id="前情提要"><a href="#前情提要" class="headerlink" title="前情提要"></a>前情提要</h3><p>通常在台灣去紐西蘭南島從OTA購買機票時，需要轉機一次。一般是從AKL奧克蘭機場國際線轉國內線再飛基督城或皇后鎮。</p>
+<p>一般來說，轉機時機大約是一個半小時。出發時都會預先給國際線+國內線的boarding pass。</p>
+<p>從台灣飛奧克蘭下飛機時需要先過海關，再來是行李轉盤領行李。排隊申報物品完才能出境到國際線大廳。個人經驗是這三個地方排隊很花時間，估計至少要半小時到一小時。</p>
+<h3 id="國際線轉國內線"><a href="#國際線轉國內線" class="headerlink" title="國際線轉國內線"></a>國際線轉國內線</h3><p>再來是奧克蘭機場國際線如何到國內線這段。</p>
+<p><strong>第一種方法</strong></p>
+<p>國際線有A~G櫃台，依照指示走出大廳大門後，走到中間會有巴士站。Free Shuttle Terminal Bus會在C的站牌，等待巴士就可以載你到國內線。巴士大約15分一班，路程大約5~10分。</p>
+<p><strong>如果很急怕趕不上的話有第二種方法(Walk)</strong></p>
+<p>從最靠近G櫃台的門口出去，地上會有綠色的線，沿著綠線就可以走到國內線機場，路程大約是10~15分。</p>
 ]]></content>
       <categories>
-        <category>Sports</category>
+        <category>Travel</category>
       </categories>
       <tags>
-        <tag>Bike</tag>
+        <tag>Travel</tag>
       </tags>
   </entry>
   <entry>
-    <title>Fellow Stagg EKG 與 Stagg V1.2 手沖壺比較</title>
-    <url>/posts/f688faff/</url>
+    <title>越南電子簽證 E-visa 申請教學</title>
+    <url>/posts/66e7e840/</url>
     <content><![CDATA[<span id="more"></span>
-<p>這篇比較Fellow STAGG EKG 900與Fellow STAGG Kettle V1.2兩者之間的差異。</p>
-<h3 id="介紹"><a href="#介紹" class="headerlink" title="介紹"></a>介紹</h3><p>這篇比較Fellow STAGG EKG 900與Fellow STAGG Kettle V1.2兩者之間的差異</p>
-<p>EKG 900 是溫控手沖壺 需插電 可恆溫控制溫度 官方售價$5980 容量:900ml</p>
-<p>適合有電的環境，比賽用手沖壺</p>
-<p>Kettle v1.2 可明火煮水 不需插電 無法恆溫控制溫度 官方售價$3280 容量:1L</p>
-<p>適合沒有電的環境，戶外佳</p>
-]]></content>
-      <categories>
-        <category>Coffee</category>
-      </categories>
-      <tags>
-        <tag>Coffee</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Chrome 強制開啟深色模式教學</title>
-    <url>/posts/82ad42ac/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇介紹如何在 Chrome 強制開啟深色模式（Dark Mode）。</p>
-<h2 id="Step"><a href="#Step" class="headerlink" title="Step:"></a>Step:</h2><p>1.在Chrome瀏覽器輸入chrome:&#x2F;&#x2F;flags&#x2F;#enable-force-dark</p>
-<p>2.找到Force Dark Mode for Web Contents 將它Enabled</p>
-<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="這個功能做了什麼？"><a href="#這個功能做了什麼？" class="headerlink" title="這個功能做了什麼？"></a>這個功能做了什麼？</h3><p>Chrome 的實驗性功能會把原本是淺色的網頁，自動轉換成深色顯示，即使網站本身沒有提供深色模式也能套用。</p>
-<h3 id="注意事項"><a href="#注意事項" class="headerlink" title="注意事項"></a>注意事項</h3><ul>
-<li><strong>實驗功能名稱可能會改變</strong>：新版 Chrome 中，這個選項可能叫做「Auto Dark Mode for Web Contents」，可以在 chrome:&#x2F;&#x2F;flags 頁面上方的搜尋框輸入「dark」找到。</li>
-<li><strong>設定完要重新啟動 Chrome</strong>：修改後頁面下方會出現「Relaunch」按鈕，點了才會生效。</li>
-<li><strong>有些網頁顏色可能怪怪的</strong>：自動轉換有時會讓圖片或圖表顏色不自然，遇到時可以把選項改回 Default。</li>
+<p>這篇介紹越南電子簽證（E-visa）的申請步驟。</p>
+<p>先準備大頭照(無戴眼鏡)和護照電子檔，申請過程需上傳至網站。<br>再來會需要填寫個人相關資料、出入境…資訊。<br>資料確認後，可以用刷卡付款(2023&#x2F;12 25美元)。<br>再來就是等Evisa下來~</p>
+<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="申請前要注意"><a href="#申請前要注意" class="headerlink" title="申請前要注意"></a>申請前要注意</h3><ul>
+<li><strong>認明官方網站</strong>：越南電子簽證請到越南政府的官方網站申請，網路上有很多長得很像的代辦網站，收費會比官方高出許多。</li>
+<li><strong>照片規格</strong>：正面、白色背景、不戴眼鏡，護照資料頁要清楚、沒有反光。</li>
+<li><strong>資料要和護照一致</strong>：姓名、護照號碼、出生日期填錯，到了越南可能無法入境。</li>
 </ul>
-<h3 id="只想讓-Chrome-介面變深色"><a href="#只想讓-Chrome-介面變深色" class="headerlink" title="只想讓 Chrome 介面變深色"></a>只想讓 Chrome 介面變深色</h3><p>如果只想讓分頁列、選單等 Chrome 介面變成深色，不需要動實驗功能，在 Chrome「設定 → 外觀 → 模式」選擇深色即可。</p>
+<h3 id="等待與入境"><a href="#等待與入境" class="headerlink" title="等待與入境"></a>等待與入境</h3><ul>
+<li>審核通常需要幾個工作天，建議至少在出發前一到兩週申請。</li>
+<li>核准後下載並印出電子簽證，入境時連同護照一起出示。</li>
+<li>入境的機場或口岸，要和申請時填寫的一致。</li>
+</ul>
+<p>簽證費用、停留天數等規定可能會調整，請以越南官方網站公告為準。</p>
 ]]></content>
       <categories>
-        <category>Software</category>
+        <category>Travel</category>
       </categories>
       <tags>
-        <tag>Chrome</tag>
+        <tag>Evisa</tag>
       </tags>
   </entry>
   <entry>
@@ -384,6 +344,113 @@
       </categories>
       <tags>
         <tag>Bike</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Cloudflare 後台找不到網域？找回舊帳號的方法</title>
+    <url>/posts/68e06b06/</url>
+    <content><![CDATA[<p>這篇記錄我找回舊 Cloudflare 帳號的過程：網域明明還在用 Cloudflare，登入後台卻找不到它。</p>
+<span id="more"></span>
+
+<h2 id="遇到的狀況"><a href="#遇到的狀況" class="headerlink" title="遇到的狀況"></a>遇到的狀況</h2><p>我有兩個網站，網域都掛在 Cloudflare。某天要改其中一個網站的設定，登入後台後，網域清單裡卻只有另一個網站。</p>
+<p>直接輸入那個網域的後台網址，看到的是 404 找不到頁面。重新登入了幾次，進去的都還是同一個帳號。</p>
+<p>原因很單純：<strong>兩個網域當初是用不同的信箱註冊的</strong>，舊網站用的是另一個 Gmail。信箱我還記得，但 Cloudflare 的密碼已經忘了。</p>
+<h2 id="第一步：確認網域真的在-Cloudflare"><a href="#第一步：確認網域真的在-Cloudflare" class="headerlink" title="第一步：確認網域真的在 Cloudflare"></a>第一步：確認網域真的在 Cloudflare</h2><p>先查網域的名稱伺服器（Nameserver）。Windows 可以在命令提示字元輸入，把 <code>example.com</code> 換成你的網域：</p>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">nslookup -<span class="built_in">type</span>=NS example.com</span><br></pre></td></tr></table></figure>
+
+<p>如果結果是 <code>xxx.ns.cloudflare.com</code>，就代表網域還在 Cloudflare，只是在別的帳號裡。</p>
+<p><strong>名稱伺服器也可以當作線索。</strong> Cloudflare 會盡量讓同一個帳號的網域使用相同的名稱伺服器。我把兩個網域都查了一次，兩組名稱完全不同，跟「在不同帳號」的情況吻合。</p>
+<p>不過這只能參考，不能當作證明。官方文件提到，同一個帳號的網域有時也會分到不同的名稱伺服器。</p>
+<h2 id="第二步：找出註冊的信箱"><a href="#第二步：找出註冊的信箱" class="headerlink" title="第二步：找出註冊的信箱"></a>第二步：找出註冊的信箱</h2><p>我記得信箱，所以直接跳到下一步。如果連信箱都忘了，可以試這三個方法。</p>
+<h3 id="方法一：用網域查（最快）"><a href="#方法一：用網域查（最快）" class="headerlink" title="方法一：用網域查（最快）"></a>方法一：用網域查（最快）</h3><p>Cloudflare 有提供忘記信箱的功能：</p>
+<ol>
+<li>先登出目前的帳號，打開 <span class="exturl" data-url="aHR0cHM6Ly9kYXNoLmNsb3VkZmxhcmUuY29tL2xvZ2lu">Cloudflare 登入頁<i class="fa fa-external-link-alt"></i></span>。</li>
+<li>點「Forgot your email?」。</li>
+<li>輸入你的網域。</li>
+<li>Cloudflare 會寄信到這個網域關聯的信箱。</li>
+</ol>
+<p>信寄到哪個信箱，那個就是線索，所以手上的信箱都要看一下，包括垃圾郵件匣。官方說明是超過 20 分鐘沒收到，再去檢查垃圾郵件。</p>
+<h3 id="方法二：搜尋信箱"><a href="#方法二：搜尋信箱" class="headerlink" title="方法二：搜尋信箱"></a>方法二：搜尋信箱</h3><p>到每個可能的信箱搜尋 <code>cloudflare</code>。註冊時的驗證信、網域啟用通知，內容通常會提到網域名稱。</p>
+<h3 id="方法三：從當年的紀錄推"><a href="#方法三：從當年的紀錄推" class="headerlink" title="方法三：從當年的紀錄推"></a>方法三：從當年的紀錄推</h3><p>部落格文章、筆記、瀏覽器儲存的密碼，都可能留有當時的紀錄。例如我 2021 年寫的<a href="/posts/3661c38e/">免費架站教學</a>，裡面就寫著先申請一個新的 Gmail，再用它註冊 Cloudflare。</p>
+<h2 id="第三步：重設密碼並登入"><a href="#第三步：重設密碼並登入" class="headerlink" title="第三步：重設密碼並登入"></a>第三步：重設密碼並登入</h2><p>只要還收得到註冊信箱的信，就能自己重設密碼。我是這樣做的：</p>
+<ol>
+<li>先登出目前的 Cloudflare 帳號。沒登出的話，看不到重設密碼的選項。</li>
+<li>在<span class="exturl" data-url="aHR0cHM6Ly9kYXNoLmNsb3VkZmxhcmUuY29tL2xvZ2lu">登入頁<i class="fa fa-external-link-alt"></i></span>點「Forgot your password?」。</li>
+<li>輸入當初註冊的 Gmail。</li>
+<li>到 Gmail 收 Cloudflare 寄來的信，點信裡的連結，設定新密碼。</li>
+<li>用新密碼登入。</li>
+</ol>
+<p>登入後，那個網域就在清單裡了。記得看一下帳號名稱，確認進到的是對的帳號。</p>
+<h3 id="當初是用-Google、Apple-或-GitHub-登入的"><a href="#當初是用-Google、Apple-或-GitHub-登入的" class="headerlink" title="當初是用 Google、Apple 或 GitHub 登入的"></a>當初是用 Google、Apple 或 GitHub 登入的</h3><ul>
+<li><strong>Google</strong>：登入頁有 Google 按鈕，信箱驗證過的帳號，或當初就是用 Google 註冊的帳號才能用。瀏覽器同時登入好幾個 Google 帳號時，要選對註冊的那一個，選錯就會進到別的 Cloudflare 帳號。</li>
+<li><strong>GitHub</strong>：選 GitHub 登入。Cloudflare 認的是 GitHub 的主要信箱，如果後來換過，就登不進去。</li>
+<li><strong>Apple</strong>：如果當初選了隱藏信箱，官方文件說重設密碼沒有用，要另外處理。</li>
+</ul>
+<h2 id="如果帳號真的找不回來"><a href="#如果帳號真的找不回來" class="headerlink" title="如果帳號真的找不回來"></a>如果帳號真的找不回來</h2><p>網域還是救得回來，因為決定權在你買網域的註冊商，不在 Cloudflare：</p>
+<ol>
+<li>用現在的信箱註冊一個新的 Cloudflare 帳號。</li>
+<li>在新帳號新增這個網域。</li>
+<li>逐筆核對 DNS 紀錄。進不去舊帳號就沒辦法匯出，要自己確認每一筆都有補齊。</li>
+<li>到網域註冊商，把名稱伺服器改成新帳號給你的那一組。</li>
+<li>等狀態變成 Active 就完成了。</li>
+</ol>
+<p>有三點要小心：</p>
+<ul>
+<li><strong>先新增網域，再改名稱伺服器</strong>，順序不能反。</li>
+<li><strong>舊帳號如果開了 DNSSEC</strong>，搬移前要先處理，否則網站可能會連不上。</li>
+<li><strong>網域如果是直接向 Cloudflare 買的</strong>，不能用這個方法，要向 Cloudflare 提出申請。</li>
+</ul>
+<h2 id="找回來之後，馬上做這三件事"><a href="#找回來之後，馬上做這三件事" class="headerlink" title="找回來之後，馬上做這三件事"></a>找回來之後，馬上做這三件事</h2><ol>
+<li><strong>驗證信箱</strong>。我登入後，後台上方一直提示信箱還沒驗證。這不只是提醒而已：官方文件寫明，信箱沒驗證過就不能更換，有些找回帳號的方式也不能用。</li>
+<li><strong>把帳號記下來</strong>。在密碼管理工具裡寫清楚哪個網域對應哪個信箱。</li>
+<li><strong>開啟兩步驟驗證，並保存備用碼</strong>。這個帳號管理網域的 DNS，被盜用的話，網站和信箱都會受影響。</li>
+</ol>
+<p>Cloudflare 的介面和流程可能會調整，實際操作以<span class="exturl" data-url="aHR0cHM6Ly9kZXZlbG9wZXJzLmNsb3VkZmxhcmUuY29tL2Z1bmRhbWVudGFscy91c2VyLXByb2ZpbGVzL2NoYW5nZS1wYXNzd29yZC1vci1lbWFpbC8=">官方說明<i class="fa fa-external-link-alt"></i></span>為準。</p>
+]]></content>
+      <categories>
+        <category>Website</category>
+      </categories>
+      <tags>
+        <tag>Website</tag>
+        <tag>Cloudflare</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>《造局者：思考框架的威力》讀書筆記 Framers</title>
+    <url>/posts/d107aedb/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>這篇紀錄造局者 思考框架的威力 Framers Human Advantage in an Age of Technology and Turmoil。</p>
+<h3 id="Intro"><a href="#Intro" class="headerlink" title="Intro"></a>Intro</h3><p>本書提到主要三個重點為因果關係、反事實以及限制條件。描述所有的思考框架都是由以上三點所構成，必須使用這三點來建立思考框架或另啟思考框架。表明人類是因為思考框架而建立出AI人工智慧，因AI不會自己產生思考框架，只有人類想出思考框架並使用AI人工智慧來將思考框架深入並發展。</p>
+<p>每件事情都有因果關係存在，必須有反事實來想像另外一個想像時空，並在這個時空中驗證思考正確性。限制條件是增加條件來限制天馬行空不可能的提案，減少時間並找出可用的思考框架。</p>
+<p>另啟思考框架通常是跳脫原本的思考框架，困難但往往成功會是think different。</p>
+]]></content>
+      <categories>
+        <category>Book</category>
+      </categories>
+      <tags>
+        <tag>Book</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Chrome 強制開啟深色模式教學</title>
+    <url>/posts/82ad42ac/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>這篇介紹如何在 Chrome 強制開啟深色模式（Dark Mode）。</p>
+<h2 id="Step"><a href="#Step" class="headerlink" title="Step:"></a>Step:</h2><p>1.在Chrome瀏覽器輸入chrome:&#x2F;&#x2F;flags&#x2F;#enable-force-dark</p>
+<p>2.找到Force Dark Mode for Web Contents 將它Enabled</p>
+<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="這個功能做了什麼？"><a href="#這個功能做了什麼？" class="headerlink" title="這個功能做了什麼？"></a>這個功能做了什麼？</h3><p>Chrome 的實驗性功能會把原本是淺色的網頁，自動轉換成深色顯示，即使網站本身沒有提供深色模式也能套用。</p>
+<h3 id="注意事項"><a href="#注意事項" class="headerlink" title="注意事項"></a>注意事項</h3><ul>
+<li><strong>實驗功能名稱可能會改變</strong>：新版 Chrome 中，這個選項可能叫做「Auto Dark Mode for Web Contents」，可以在 chrome:&#x2F;&#x2F;flags 頁面上方的搜尋框輸入「dark」找到。</li>
+<li><strong>設定完要重新啟動 Chrome</strong>：修改後頁面下方會出現「Relaunch」按鈕，點了才會生效。</li>
+<li><strong>有些網頁顏色可能怪怪的</strong>：自動轉換有時會讓圖片或圖表顏色不自然，遇到時可以把選項改回 Default。</li>
+</ul>
+<h3 id="只想讓-Chrome-介面變深色"><a href="#只想讓-Chrome-介面變深色" class="headerlink" title="只想讓 Chrome 介面變深色"></a>只想讓 Chrome 介面變深色</h3><p>如果只想讓分頁列、選單等 Chrome 介面變成深色，不需要動實驗功能，在 Chrome「設定 → 外觀 → 模式」選擇深色即可。</p>
+]]></content>
+      <categories>
+        <category>Software</category>
+      </categories>
+      <tags>
+        <tag>Chrome</tag>
       </tags>
   </entry>
   <entry>
@@ -417,25 +484,62 @@
       </categories>
       <tags>
         <tag>Website</tag>
+        <tag>Cloudflare</tag>
         <tag>WordPress</tag>
         <tag>Freenom</tag>
-        <tag>Cloudflare</tag>
       </tags>
   </entry>
   <entry>
-    <title>《造局者：思考框架的威力》讀書筆記 Framers</title>
-    <url>/posts/d107aedb/</url>
+    <title>Gmail 應用程式 專用密碼 設定教學</title>
+    <url>/posts/e55f409e/</url>
     <content><![CDATA[<span id="more"></span>
-<p>這篇紀錄造局者 思考框架的威力 Framers Human Advantage in an Age of Technology and Turmoil。</p>
-<h3 id="Intro"><a href="#Intro" class="headerlink" title="Intro"></a>Intro</h3><p>本書提到主要三個重點為因果關係、反事實以及限制條件。描述所有的思考框架都是由以上三點所構成，必須使用這三點來建立思考框架或另啟思考框架。表明人類是因為思考框架而建立出AI人工智慧，因AI不會自己產生思考框架，只有人類想出思考框架並使用AI人工智慧來將思考框架深入並發展。</p>
-<p>每件事情都有因果關係存在，必須有反事實來想像另外一個想像時空，並在這個時空中驗證思考正確性。限制條件是增加條件來限制天馬行空不可能的提案，減少時間並找出可用的思考框架。</p>
-<p>另啟思考框架通常是跳脫原本的思考框架，困難但往往成功會是think different。</p>
+<p>Gmail 應用程式 專用密碼 設定教學</p>
+<p>以下是完整的「應用程式專用密碼設定教學」適用於 Gmail（Google 帳戶）用來登入不支援兩步驟驗證的應用程式，例如 SMTP 發信工具、老舊的郵件客戶端等。</p>
+<p>🛠️ 應用程式密碼設定步驟（Gmail）<br>✅ 前提條件：<br>你必須啟用「兩步驟驗證」</p>
+<p>帳戶不能只使用 Passkey 或 Google Prompt，需支援密碼 + 驗證碼模式</p>
+<p>不適用於部分 Google Workspace 管理員關閉該功能的情況</p>
+<p>📍步驟一：啟用兩步驟驗證<br>前往你的 Google 帳戶安全性頁面：<br>👉 <span class="exturl" data-url="aHR0cHM6Ly9teWFjY291bnQuZ29vZ2xlLmNvbS9zZWN1cml0eQ==">https://myaccount.google.com/security<i class="fa fa-external-link-alt"></i></span></p>
+<p>在「登入 Google」區塊中，點選「兩步驟驗證」，依指示完成設定。</p>
+<p>📍步驟二：前往應用程式密碼設定頁<br>➡️ 直接開啟連結：<br>👉 <span class="exturl" data-url="aHR0cHM6Ly9teWFjY291bnQuZ29vZ2xlLmNvbS9hcHBwYXNzd29yZHM=">https://myaccount.google.com/apppasswords<i class="fa fa-external-link-alt"></i></span></p>
+<p>若跳出提示「此功能無法使用」或「此帳戶無法使用」，請確認上方條件（尤其是有無使用 Passkey）。</p>
+<p>📍步驟三：產生應用程式專用密碼<br>登入後，你會看到選項：「選擇應用程式」與「選擇裝置」</p>
+<p>例如選擇：</p>
+<p>應用程式：郵件</p>
+<p>裝置：Windows 電腦（或自訂）</p>
+<p>點「產生」後會顯示一組 16 位數的密碼（不含空格）<br>→ 請複製這組密碼！</p>
+<p>📍步驟四：用這組密碼登入應用程式<br>在使用 SMTP 或其他郵件應用程式時：</p>
+<p>使用者名稱 &#x3D; 你的 Gmail 地址</p>
+<p>密碼 &#x3D; 剛剛產生的「應用程式密碼」</p>
+<p>範例 SMTP 設定：<br>SMTP 伺服器	<br>smtp.gmail.com</p>
+<p>連接埠		<br>587（STARTTLS）或 465（SSL）</p>
+<p>使用者名稱	<br><span class="exturl" data-url="bWFpbHRvOiYjeDc5OyYjMTExOyYjeDc1OyYjeDQwOyYjMTAzOyYjMTA5OyYjeDYxOyYjMTA1OyYjMTA4OyYjNDY7JiM5OTsmI3g2ZjsmI3g2ZDs=">&#x79;&#111;&#x75;&#x40;&#103;&#109;&#x61;&#105;&#108;&#46;&#99;&#x6f;&#x6d;<i class="fa fa-external-link-alt"></i></span></p>
+<p>密碼			<br>16 碼應用程式密碼</p>
+<p>驗證方式		<br>LOGIN 或 PLAIN</p>
+<p>🔒 安全提醒<br>每個應用程式密碼只適用於一個應用程式<br>可以隨時在 app passwords 頁面撤銷存取權<br>不需保留，忘了也能重設新的一組</p>
 ]]></content>
       <categories>
-        <category>Book</category>
+        <category>Software</category>
       </categories>
       <tags>
-        <tag>Book</tag>
+        <tag>GMAIL</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Fellow Stagg EKG 與 Stagg V1.2 手沖壺比較</title>
+    <url>/posts/f688faff/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>這篇比較Fellow STAGG EKG 900與Fellow STAGG Kettle V1.2兩者之間的差異。</p>
+<h3 id="介紹"><a href="#介紹" class="headerlink" title="介紹"></a>介紹</h3><p>這篇比較Fellow STAGG EKG 900與Fellow STAGG Kettle V1.2兩者之間的差異</p>
+<p>EKG 900 是溫控手沖壺 需插電 可恆溫控制溫度 官方售價$5980 容量:900ml</p>
+<p>適合有電的環境，比賽用手沖壺</p>
+<p>Kettle v1.2 可明火煮水 不需插電 無法恆溫控制溫度 官方售價$3280 容量:1L</p>
+<p>適合沒有電的環境，戶外佳</p>
+]]></content>
+      <categories>
+        <category>Coffee</category>
+      </categories>
+      <tags>
+        <tag>Coffee</tag>
       </tags>
   </entry>
   <entry>
@@ -474,67 +578,6 @@
       </categories>
       <tags>
         <tag>GoPro7</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>WordPress 用 MonsterInsights 串接 GA</title>
-    <url>/posts/ca5b9589/</url>
-    <content><![CDATA[<span id="more"></span>
-<blockquote>
-<p><strong>更新說明（2026 年 12 月）</strong>：本文第 3、4 步建立的「通用 Analytics」資源，Google 已於 2023 年 7 月停止處理資料，現在建立資源只能使用 GA4。MonsterInsights 外掛的安裝步驟仍可參考，但請改為建立 GA4 資源；也可以參考 <a href="/posts/e0aa58e3/">WordPress 用 Site Kit 串接 AdSense 教學</a>，用 Google 官方的 Site Kit 外掛一次串接 Analytics 與 AdSense。</p>
-</blockquote>
-<p>這篇介紹GOOGLE ANALYTICS FOR WORDPRESS BY MONSTERINSIGHTS。</p>
-<h3 id="Step-by-step"><a href="#Step-by-step" class="headerlink" title="Step by step"></a>Step by step</h3><ol>
-<li>WordPress後台 -&gt; 外掛 -&gt; 搜尋並安裝Google Analytics for WordPress by MonsterInsights</li>
-<li>建立Google Analytics帳號</li>
-<li>在Google Analytics管理 -&gt; 建立資源 -&gt; 顯示進階選項 -&gt; 點選&lt;建立通用 Analytics (分析) 資源&gt;</li>
-<li>填入網站網址 -&gt; 點選只建立通用 Analytics (分析) 資源</li>
-<li>在WordPress後台 -&gt; 外掛 -&gt; Google Analytics for WordPress by MonsterInsights -&gt; Settings -&gt; Connect MonsterInsights -&gt; 完成設定</li>
-</ol>
-]]></content>
-      <categories>
-        <category>Website</category>
-      </categories>
-      <tags>
-        <tag>Website</tag>
-        <tag>WordPress</tag>
-        <tag>GoogleAnalytics</tag>
-        <tag>MonsterInsights</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Gmail 應用程式 專用密碼 設定教學</title>
-    <url>/posts/e55f409e/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>Gmail 應用程式 專用密碼 設定教學</p>
-<p>以下是完整的「應用程式專用密碼設定教學」適用於 Gmail（Google 帳戶）用來登入不支援兩步驟驗證的應用程式，例如 SMTP 發信工具、老舊的郵件客戶端等。</p>
-<p>🛠️ 應用程式密碼設定步驟（Gmail）<br>✅ 前提條件：<br>你必須啟用「兩步驟驗證」</p>
-<p>帳戶不能只使用 Passkey 或 Google Prompt，需支援密碼 + 驗證碼模式</p>
-<p>不適用於部分 Google Workspace 管理員關閉該功能的情況</p>
-<p>📍步驟一：啟用兩步驟驗證<br>前往你的 Google 帳戶安全性頁面：<br>👉 <span class="exturl" data-url="aHR0cHM6Ly9teWFjY291bnQuZ29vZ2xlLmNvbS9zZWN1cml0eQ==">https://myaccount.google.com/security<i class="fa fa-external-link-alt"></i></span></p>
-<p>在「登入 Google」區塊中，點選「兩步驟驗證」，依指示完成設定。</p>
-<p>📍步驟二：前往應用程式密碼設定頁<br>➡️ 直接開啟連結：<br>👉 <span class="exturl" data-url="aHR0cHM6Ly9teWFjY291bnQuZ29vZ2xlLmNvbS9hcHBwYXNzd29yZHM=">https://myaccount.google.com/apppasswords<i class="fa fa-external-link-alt"></i></span></p>
-<p>若跳出提示「此功能無法使用」或「此帳戶無法使用」，請確認上方條件（尤其是有無使用 Passkey）。</p>
-<p>📍步驟三：產生應用程式專用密碼<br>登入後，你會看到選項：「選擇應用程式」與「選擇裝置」</p>
-<p>例如選擇：</p>
-<p>應用程式：郵件</p>
-<p>裝置：Windows 電腦（或自訂）</p>
-<p>點「產生」後會顯示一組 16 位數的密碼（不含空格）<br>→ 請複製這組密碼！</p>
-<p>📍步驟四：用這組密碼登入應用程式<br>在使用 SMTP 或其他郵件應用程式時：</p>
-<p>使用者名稱 &#x3D; 你的 Gmail 地址</p>
-<p>密碼 &#x3D; 剛剛產生的「應用程式密碼」</p>
-<p>範例 SMTP 設定：<br>SMTP 伺服器	<br>smtp.gmail.com</p>
-<p>連接埠		<br>587（STARTTLS）或 465（SSL）</p>
-<p>使用者名稱	<br><span class="exturl" data-url="bWFpbHRvOiYjeDc5OyYjMTExOyYjMTE3OyYjNjQ7JiN4Njc7JiMxMDk7JiM5NzsmI3g2OTsmIzEwODsmI3gyZTsmI3g2MzsmIzExMTsmIzEwOTs=">&#x79;&#111;&#117;&#64;&#x67;&#109;&#97;&#x69;&#108;&#x2e;&#x63;&#111;&#109;<i class="fa fa-external-link-alt"></i></span></p>
-<p>密碼			<br>16 碼應用程式密碼</p>
-<p>驗證方式		<br>LOGIN 或 PLAIN</p>
-<p>🔒 安全提醒<br>每個應用程式密碼只適用於一個應用程式<br>可以隨時在 app passwords 頁面撤銷存取權<br>不需保留，忘了也能重設新的一組</p>
-]]></content>
-      <categories>
-        <category>Software</category>
-      </categories>
-      <tags>
-        <tag>GMAIL</tag>
       </tags>
   </entry>
   <entry>
@@ -580,6 +623,75 @@
         <tag>Website</tag>
         <tag>WordPress</tag>
         <tag>SMTP</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>WordPress 用 MonsterInsights 串接 GA</title>
+    <url>/posts/ca5b9589/</url>
+    <content><![CDATA[<span id="more"></span>
+<blockquote>
+<p><strong>更新說明（2026 年 12 月）</strong>：本文第 3、4 步建立的「通用 Analytics」資源，Google 已於 2023 年 7 月停止處理資料，現在建立資源只能使用 GA4。MonsterInsights 外掛的安裝步驟仍可參考，但請改為建立 GA4 資源；也可以參考 <a href="/posts/e0aa58e3/">WordPress 用 Site Kit 串接 AdSense 教學</a>，用 Google 官方的 Site Kit 外掛一次串接 Analytics 與 AdSense。</p>
+</blockquote>
+<p>這篇介紹GOOGLE ANALYTICS FOR WORDPRESS BY MONSTERINSIGHTS。</p>
+<h3 id="Step-by-step"><a href="#Step-by-step" class="headerlink" title="Step by step"></a>Step by step</h3><ol>
+<li>WordPress後台 -&gt; 外掛 -&gt; 搜尋並安裝Google Analytics for WordPress by MonsterInsights</li>
+<li>建立Google Analytics帳號</li>
+<li>在Google Analytics管理 -&gt; 建立資源 -&gt; 顯示進階選項 -&gt; 點選&lt;建立通用 Analytics (分析) 資源&gt;</li>
+<li>填入網站網址 -&gt; 點選只建立通用 Analytics (分析) 資源</li>
+<li>在WordPress後台 -&gt; 外掛 -&gt; Google Analytics for WordPress by MonsterInsights -&gt; Settings -&gt; Connect MonsterInsights -&gt; 完成設定</li>
+</ol>
+]]></content>
+      <categories>
+        <category>Website</category>
+      </categories>
+      <tags>
+        <tag>Website</tag>
+        <tag>WordPress</tag>
+        <tag>GoogleAnalytics</tag>
+        <tag>MonsterInsights</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>解決 ftp_put() cannot open that file 錯誤</title>
+    <url>/posts/f29c18d3/</url>
+    <content><![CDATA[<span id="more"></span>
+<blockquote>
+<p><strong>更新說明（2026 年 12 月）</strong>：本文的情境發生在 000webhost，這個免費主機服務已經停止（實際狀況請以官方公告為準）。不過錯誤原因是主機的 Inode（檔案數量）配額用完，其他有 Inode 限制的虛擬主機也可能出現同樣的錯誤，處理方式相同：刪除不用的外掛、佈景主題和檔案。</p>
+</blockquote>
+<p>這篇介紹如何解決 ftp_put() cannot open that file: No such file or directory 錯誤。</p>
+<h3 id="Reason-Solution"><a href="#Reason-Solution" class="headerlink" title="Reason &amp; Solution"></a>Reason &amp; Solution</h3><p>Reason:用FTP上傳目錄至WordPress的Plugin，上傳到一半會出現Ftp_put(): Can’t Open That File: No Such File Or Directory.</p>
+<p>原因是000webhost的Dashboard中的Inode Usage Quota用到100%.</p>
+<p>解決方法:刪除用不到的Plugin、佈景主題以及文章…來降低數量</p>
+]]></content>
+      <categories>
+        <category>Website</category>
+      </categories>
+      <tags>
+        <tag>Website</tag>
+        <tag>WordPress</tag>
+        <tag>FTP</tag>
+        <tag>000webhost</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Ledger 冷錢包連接 MetaMask 教學</title>
+    <url>/posts/d15c396c/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>這篇介紹如何把 Ledger 冷錢包連接到 MetaMask。</p>
+<h3 id="步驟"><a href="#步驟" class="headerlink" title="步驟"></a>步驟</h3><ul>
+<li>先購買冷錢包Ledger</li>
+<li>在Ledger Live上安裝Ethereum app -&gt; 開啟 app -&gt; Application is ready</li>
+<li>開啟Metamask on Chrome，點選右上小狐狸圖示 -&gt; 連結硬體錢包</li>
+<li>上述沒問題時會跳出Select an account畫面 -&gt; 選擇其中一個 -&gt; unlock</li>
+<li>即可連接至Ledger1帳號</li>
+</ul>
+]]></content>
+      <categories>
+        <category>Investment</category>
+      </categories>
+      <tags>
+        <tag>Ledger</tag>
+        <tag>Metamask</tag>
       </tags>
   </entry>
   <entry>
@@ -643,65 +755,26 @@
       </tags>
   </entry>
   <entry>
-    <title>解決 ftp_put() cannot open that file 錯誤</title>
-    <url>/posts/f29c18d3/</url>
+    <title>NCS 無版權音樂介紹 NoCopyrightSounds</title>
+    <url>/posts/cdcfcf86/</url>
     <content><![CDATA[<span id="more"></span>
-<blockquote>
-<p><strong>更新說明（2026 年 12 月）</strong>：本文的情境發生在 000webhost，這個免費主機服務已經停止（實際狀況請以官方公告為準）。不過錯誤原因是主機的 Inode（檔案數量）配額用完，其他有 Inode 限制的虛擬主機也可能出現同樣的錯誤，處理方式相同：刪除不用的外掛、佈景主題和檔案。</p>
-</blockquote>
-<p>這篇介紹如何解決 ftp_put() cannot open that file: No such file or directory 錯誤。</p>
-<h3 id="Reason-Solution"><a href="#Reason-Solution" class="headerlink" title="Reason &amp; Solution"></a>Reason &amp; Solution</h3><p>Reason:用FTP上傳目錄至WordPress的Plugin，上傳到一半會出現Ftp_put(): Can’t Open That File: No Such File Or Directory.</p>
-<p>原因是000webhost的Dashboard中的Inode Usage Quota用到100%.</p>
-<p>解決方法:刪除用不到的Plugin、佈景主題以及文章…來降低數量</p>
-]]></content>
-      <categories>
-        <category>Website</category>
-      </categories>
-      <tags>
-        <tag>Website</tag>
-        <tag>WordPress</tag>
-        <tag>FTP</tag>
-        <tag>000webhost</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>嘉信 Debit Card 出國前設定 Travel Notice</title>
-    <url>/posts/9a26f59f/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇介紹如何設定嘉信（Charles Schwab）的 Travel Notice。</p>
-<h3 id="出國需要使用Debit-Card領當地貨幣"><a href="#出國需要使用Debit-Card領當地貨幣" class="headerlink" title="出國需要使用Debit Card領當地貨幣"></a>出國需要使用Debit Card領當地貨幣</h3><p>需要先設定Travel Notice，來填寫出國的日期、國家。</p>
-<p>步驟:</p>
+<p>這篇介紹NOCOPYRIGHTSOUNDS (NCS)。</p>
+<h3 id="Intro"><a href="#Intro" class="headerlink" title="Intro"></a>Intro</h3><p>無版權音樂(NoCopyrightSounds)，由Billy Woodford 於2011年創立的一個唱片公司兼音樂組織。他最初成立該組織的原因是為了尋找在其遊戲影片中所要使用的無版權音樂。</p>
+<p>NCS上傳由不同的音樂家製作的各種音樂，主要是可以於各種服務和平台使用的免版權稅音樂。NCS只將音樂上傳到YouTube和Twitch平台。該組織主要上傳電子舞曲和其他種類的音樂。</p>
+<p>推薦一首熱血且振奮人心的無版權音樂:<br>Janji – Heroes Tonight</p>
+<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="使用-NCS-音樂要注意什麼？"><a href="#使用-NCS-音樂要注意什麼？" class="headerlink" title="使用 NCS 音樂要注意什麼？"></a>使用 NCS 音樂要注意什麼？</h3><p>NCS 的音樂可以免費用在 YouTube、Twitch 等影片和直播中，但不是完全沒有條件：</p>
 <ul>
-<li>先登入Charles Schwab網站，右上角Support-&gt; Debit Cards &amp; Checks-&gt; + Add Travel Notice</li>
-<li>跳出視窗填入出國的日期、國家。</li>
+<li><strong>要標註出處</strong>：通常需要在影片說明欄註明歌曲名稱、歌手，以及 NCS 提供的連結，格式可以參考 NCS 官網每首歌頁面上的說明。</li>
+<li><strong>使用範圍有限制</strong>：可以免費使用的情境主要是影片和直播；商業廣告、電視播出等其他用途，可能需要另外取得授權。</li>
+<li><strong>規定可能會更新</strong>：使用前請到 NCS 官網確認最新的使用條款。</li>
 </ul>
+<h3 id="為什麼創作者需要無版權音樂？"><a href="#為什麼創作者需要無版權音樂？" class="headerlink" title="為什麼創作者需要無版權音樂？"></a>為什麼創作者需要無版權音樂？</h3><p>在 YouTube 上使用有版權的音樂，影片可能被版權聲明、無法營利，甚至被下架。使用 NCS 這類有明確授權的音樂，可以避免這些問題，也是很多遊戲實況主和剪輯創作者常用的音樂來源。</p>
 ]]></content>
       <categories>
-        <category>Investment</category>
+        <category>Software</category>
       </categories>
       <tags>
-        <tag>Investment</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Ledger 冷錢包連接 MetaMask 教學</title>
-    <url>/posts/d15c396c/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇介紹如何把 Ledger 冷錢包連接到 MetaMask。</p>
-<h3 id="步驟"><a href="#步驟" class="headerlink" title="步驟"></a>步驟</h3><ul>
-<li>先購買冷錢包Ledger</li>
-<li>在Ledger Live上安裝Ethereum app -&gt; 開啟 app -&gt; Application is ready</li>
-<li>開啟Metamask on Chrome，點選右上小狐狸圖示 -&gt; 連結硬體錢包</li>
-<li>上述沒問題時會跳出Select an account畫面 -&gt; 選擇其中一個 -&gt; unlock</li>
-<li>即可連接至Ledger1帳號</li>
-</ul>
-]]></content>
-      <categories>
-        <category>Investment</category>
-      </categories>
-      <tags>
-        <tag>Ledger</tag>
-        <tag>Metamask</tag>
+        <tag>Music</tag>
       </tags>
   </entry>
   <entry>
@@ -736,26 +809,22 @@
       </tags>
   </entry>
   <entry>
-    <title>NCS 無版權音樂介紹 NoCopyrightSounds</title>
-    <url>/posts/cdcfcf86/</url>
+    <title>嘉信 Debit Card 出國前設定 Travel Notice</title>
+    <url>/posts/9a26f59f/</url>
     <content><![CDATA[<span id="more"></span>
-<p>這篇介紹NOCOPYRIGHTSOUNDS (NCS)。</p>
-<h3 id="Intro"><a href="#Intro" class="headerlink" title="Intro"></a>Intro</h3><p>無版權音樂(NoCopyrightSounds)，由Billy Woodford 於2011年創立的一個唱片公司兼音樂組織。他最初成立該組織的原因是為了尋找在其遊戲影片中所要使用的無版權音樂。</p>
-<p>NCS上傳由不同的音樂家製作的各種音樂，主要是可以於各種服務和平台使用的免版權稅音樂。NCS只將音樂上傳到YouTube和Twitch平台。該組織主要上傳電子舞曲和其他種類的音樂。</p>
-<p>推薦一首熱血且振奮人心的無版權音樂:<br>Janji – Heroes Tonight</p>
-<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="使用-NCS-音樂要注意什麼？"><a href="#使用-NCS-音樂要注意什麼？" class="headerlink" title="使用 NCS 音樂要注意什麼？"></a>使用 NCS 音樂要注意什麼？</h3><p>NCS 的音樂可以免費用在 YouTube、Twitch 等影片和直播中，但不是完全沒有條件：</p>
+<p>這篇介紹如何設定嘉信（Charles Schwab）的 Travel Notice。</p>
+<h3 id="出國需要使用Debit-Card領當地貨幣"><a href="#出國需要使用Debit-Card領當地貨幣" class="headerlink" title="出國需要使用Debit Card領當地貨幣"></a>出國需要使用Debit Card領當地貨幣</h3><p>需要先設定Travel Notice，來填寫出國的日期、國家。</p>
+<p>步驟:</p>
 <ul>
-<li><strong>要標註出處</strong>：通常需要在影片說明欄註明歌曲名稱、歌手，以及 NCS 提供的連結，格式可以參考 NCS 官網每首歌頁面上的說明。</li>
-<li><strong>使用範圍有限制</strong>：可以免費使用的情境主要是影片和直播；商業廣告、電視播出等其他用途，可能需要另外取得授權。</li>
-<li><strong>規定可能會更新</strong>：使用前請到 NCS 官網確認最新的使用條款。</li>
+<li>先登入Charles Schwab網站，右上角Support-&gt; Debit Cards &amp; Checks-&gt; + Add Travel Notice</li>
+<li>跳出視窗填入出國的日期、國家。</li>
 </ul>
-<h3 id="為什麼創作者需要無版權音樂？"><a href="#為什麼創作者需要無版權音樂？" class="headerlink" title="為什麼創作者需要無版權音樂？"></a>為什麼創作者需要無版權音樂？</h3><p>在 YouTube 上使用有版權的音樂，影片可能被版權聲明、無法營利，甚至被下架。使用 NCS 這類有明確授權的音樂，可以避免這些問題，也是很多遊戲實況主和剪輯創作者常用的音樂來源。</p>
 ]]></content>
       <categories>
-        <category>Software</category>
+        <category>Investment</category>
       </categories>
       <tags>
-        <tag>Music</tag>
+        <tag>Investment</tag>
       </tags>
   </entry>
   <entry>
@@ -831,49 +900,6 @@
       </tags>
   </entry>
   <entry>
-    <title>凱利公式：決定投資比例的方法</title>
-    <url>/posts/e4423a28/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇介紹凱利公式(Kelly Formula)。</p>
-<h3 id="Intro"><a href="#Intro" class="headerlink" title="Intro"></a>Intro</h3><p>凱利公式是在對自己有利的時候下大注，對自己不利的時候下小注或不下注。資金配置參考凱利公式，就有機會大賺小賠，讓長期獲利期望值最大化。這個公式主要根據賠率來計算最佳資金配置比例，計算公式如下：</p>
-<p>最佳資金配置比例 f&#x3D;(b*p-q)&#x2F;b&#x3D;p-q&#x2F;b，其中 f 為這次賭注占總資金的建議比例，b 為賠率，p 為獲利機率，q 為虧損機率。</p>
-<p>以擲硬幣為例，如果硬幣出現正面，你贏5倍賭注；出現反面，就輸掉這次賭注，代表賠率為5（b＝5&#x2F;1）。而且擲出正面硬幣，你有50%勝率（p＝0.5，q＝0.5），也就是「出現正面你大贏，出現反面你小輸」。遇到這種低風險高報酬的賭局，你就應該下注，而且應該下大注。根據凱利公式計算，如果你有1萬元，每次下注40%，就能獲得最大利益。</p>
-<p>計算式如下： f＝0.5－0.5&#x2F;5&#x3D;40%</p>
-<p>凱利公式應用在投資領域也是同樣的道理。如果你打算用100萬元投資股票，發現某一檔個股，有六成機率獲利50%、四成機率虧損25%，也就是賠率為2（b＝50% &#x2F; 25%），勝率為60%（p&#x3D;60%，q&#x3D;40%），理論上若要讓收益期望值最大化，就應該用40萬元買進此檔個股（f＝(2×0.6－0.4) &#x2F; 2＝40%）。</p>
-]]></content>
-      <categories>
-        <category>Investment</category>
-      </categories>
-      <tags>
-        <tag>Investment</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Mac mini 藍牙滑鼠每次重開機都要手動連線的原因</title>
-    <url>/posts/91fe3636/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>MacMini 藍芽滑鼠 每次重開機都要 手動連線原因</p>
-<p>在某次MacMini M4更新OS版本後,原本長連線的藍芽滑鼠變成每次重開機都需要再手動連線一次<br>經查詢後原因是系統設定-&gt;隱私權與安全性-&gt;檔案保險箱被開啟<br>遇到此問題可以試試關閉再重開機觀察還會不會發生<br>謝謝</p>
-<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="FileVault-是什麼？"><a href="#FileVault-是什麼？" class="headerlink" title="FileVault 是什麼？"></a>FileVault 是什麼？</h3><p>FileVault 是 macOS 內建的磁碟加密功能。開啟後，電腦開機時要先在解鎖畫面輸入密碼，系統才會解密磁碟並繼續開機。部分藍牙裝置在這個階段可能還沒有完整載入，因此開機後需要重新連線。</p>
-<h3 id="關閉前要考慮安全性"><a href="#關閉前要考慮安全性" class="headerlink" title="關閉前要考慮安全性"></a>關閉前要考慮安全性</h3><p>關閉 FileVault 可以解決藍牙重連的問題，但也代表磁碟沒有加密。如果電腦遺失或被拿走，裡面的資料比較容易被讀取。</p>
-<ul>
-<li><strong>桌上型電腦、放在家裡</strong>：遺失風險較低，可以依自己的需求決定。</li>
-<li><strong>筆記型電腦或有重要資料</strong>：建議保持 FileVault 開啟，改用有線滑鼠或其他方式處理開機時的操作。</li>
-</ul>
-<h3 id="其他可以嘗試的方法"><a href="#其他可以嘗試的方法" class="headerlink" title="其他可以嘗試的方法"></a>其他可以嘗試的方法</h3><ul>
-<li>更新到最新版本的 macOS，有時系統更新會修正藍牙問題。</li>
-<li>在藍牙設定中移除滑鼠後，重新配對一次。</li>
-</ul>
-]]></content>
-      <categories>
-        <category>Hardware</category>
-      </categories>
-      <tags>
-        <tag>MacMini</tag>
-        <tag>Bluetooth</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>《這一生，你想留下什麼？》史丹佛10堂領導課</title>
     <url>/posts/590a6cf2/</url>
     <content><![CDATA[<span id="more"></span>
@@ -895,6 +921,45 @@
       </categories>
       <tags>
         <tag>Book</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>凱利公式：決定投資比例的方法</title>
+    <url>/posts/e4423a28/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>這篇介紹凱利公式(Kelly Formula)。</p>
+<h3 id="Intro"><a href="#Intro" class="headerlink" title="Intro"></a>Intro</h3><p>凱利公式是在對自己有利的時候下大注，對自己不利的時候下小注或不下注。資金配置參考凱利公式，就有機會大賺小賠，讓長期獲利期望值最大化。這個公式主要根據賠率來計算最佳資金配置比例，計算公式如下：</p>
+<p>最佳資金配置比例 f&#x3D;(b*p-q)&#x2F;b&#x3D;p-q&#x2F;b，其中 f 為這次賭注占總資金的建議比例，b 為賠率，p 為獲利機率，q 為虧損機率。</p>
+<p>以擲硬幣為例，如果硬幣出現正面，你贏5倍賭注；出現反面，就輸掉這次賭注，代表賠率為5（b＝5&#x2F;1）。而且擲出正面硬幣，你有50%勝率（p＝0.5，q＝0.5），也就是「出現正面你大贏，出現反面你小輸」。遇到這種低風險高報酬的賭局，你就應該下注，而且應該下大注。根據凱利公式計算，如果你有1萬元，每次下注40%，就能獲得最大利益。</p>
+<p>計算式如下： f＝0.5－0.5&#x2F;5&#x3D;40%</p>
+<p>凱利公式應用在投資領域也是同樣的道理。如果你打算用100萬元投資股票，發現某一檔個股，有六成機率獲利50%、四成機率虧損25%，也就是賠率為2（b＝50% &#x2F; 25%），勝率為60%（p&#x3D;60%，q&#x3D;40%），理論上若要讓收益期望值最大化，就應該用40萬元買進此檔個股（f＝(2×0.6－0.4) &#x2F; 2＝40%）。</p>
+]]></content>
+      <categories>
+        <category>Investment</category>
+      </categories>
+      <tags>
+        <tag>Investment</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>升級家中中華電信小烏龜 Wi-Fi（ASUS RT-N18U）</title>
+    <url>/posts/753ea156/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>這篇介紹升級家中中華小烏龜WIFI(ASUS RT-N18U)。</p>
+<h3 id="升級步驟"><a href="#升級步驟" class="headerlink" title="升級步驟"></a>升級步驟</h3><p>前情提要: 居家上班後發現中華電信的小烏龜無線網路，只要隔一個牆就很差，且常常斷網。</p>
+<ol>
+<li>上網購買ASUS RT-N18U</li>
+<li>用一條網路線連接小烏龜的LAN -&gt; RT-N18U的WAN</li>
+<li>進入<span class="exturl" data-url="aHR0cDovL3JvdXRlci5hc3VzLmNvbS8=">http://router.asus.com/<i class="fa fa-external-link-alt"></i></span> 設定WIFI SSD 和 密碼</li>
+<li>進入小烏龜後台 <span class="exturl" data-url="aHR0cDovLzE5Mi4xNjguMS4yL2xvZ2luLmh0bWw=">http://192.168.1.2/login.html<i class="fa fa-external-link-alt"></i></span> 將無線網路隱藏</li>
+<li>可試用RT-N18U穩定的無線網路</li>
+</ol>
+]]></content>
+      <categories>
+        <category>Hardware</category>
+      </categories>
+      <tags>
+        <tag>Network</tag>
       </tags>
   </entry>
   <entry>
@@ -927,47 +992,6 @@
       </tags>
   </entry>
   <entry>
-    <title>升級家中中華電信小烏龜 Wi-Fi（ASUS RT-N18U）</title>
-    <url>/posts/753ea156/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇介紹升級家中中華小烏龜WIFI(ASUS RT-N18U)。</p>
-<h3 id="升級步驟"><a href="#升級步驟" class="headerlink" title="升級步驟"></a>升級步驟</h3><p>前情提要: 居家上班後發現中華電信的小烏龜無線網路，只要隔一個牆就很差，且常常斷網。</p>
-<ol>
-<li>上網購買ASUS RT-N18U</li>
-<li>用一條網路線連接小烏龜的LAN -&gt; RT-N18U的WAN</li>
-<li>進入<span class="exturl" data-url="aHR0cDovL3JvdXRlci5hc3VzLmNvbS8=">http://router.asus.com/<i class="fa fa-external-link-alt"></i></span> 設定WIFI SSD 和 密碼</li>
-<li>進入小烏龜後台 <span class="exturl" data-url="aHR0cDovLzE5Mi4xNjguMS4yL2xvZ2luLmh0bWw=">http://192.168.1.2/login.html<i class="fa fa-external-link-alt"></i></span> 將無線網路隱藏</li>
-<li>可試用RT-N18U穩定的無線網路</li>
-</ol>
-]]></content>
-      <categories>
-        <category>Hardware</category>
-      </categories>
-      <tags>
-        <tag>Network</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>羅技 M557 藍牙滑鼠按鍵失靈自行維修</title>
-    <url>/posts/beb6f7da/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇介紹羅技（Logitech）M557 藍牙滑鼠按鍵失靈的維修過程。</p>
-<h3 id="Repair過程"><a href="#Repair過程" class="headerlink" title="Repair過程"></a>Repair過程</h3><p>最近發現 2013年購入的 Logitech M557 Bluetooth Mouse 左右鍵點擊無法觸發動作</p>
-<p>主要有四顆螺絲，有兩顆在電池下方，另外兩顆在底部上方的止滑位置(可用手撕開一半)</p>
-<p>將四顆螺絲取下後，上方殼會有一條電線與主機板相接(上下方分開時，需小心不讓電線斷掉)</p>
-<p>微動開關聲音正常，先清灰塵。</p>
-<p>主因是上方殼接觸微動開關的部分，使用太久有個凹槽出現</p>
-<p>這邊解決方法是用白色雙面膠，左鍵貼一塊，右鍵貼兩塊。</p>
-<p>測試後，點擊目前可以正常使用!</p>
-]]></content>
-      <categories>
-        <category>Hardware</category>
-      </categories>
-      <tags>
-        <tag>Repair</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>蒙格誤判心理學：獎勵和懲罰超級反應傾向</title>
     <url>/posts/a7e43dcf/</url>
     <content><![CDATA[<span id="more"></span>
@@ -992,26 +1016,23 @@
       </tags>
   </entry>
   <entry>
-    <title>Sennheiser HD 4.50 BTNC 藍牙配對教學</title>
-    <url>/posts/abc0d298/</url>
+    <title>羅技 M557 藍牙滑鼠按鍵失靈自行維修</title>
+    <url>/posts/beb6f7da/</url>
     <content><![CDATA[<span id="more"></span>
-<p>這篇介紹SENNHEISER HD4point5 BTNC Connect By Bluetooth。</p>
-<p>先將無線藍芽耳機的開關關掉<br>將欲連接裝置的藍芽打開</p>
-<p>按住電源開關約4秒鐘，會看到藍光切換紅光模式出現代表可以在裝置上看到無線藍芽耳機的型號<br>以上是連結藍芽的過程記錄</p>
-<h2 id="補充說明：連不上時可以試試"><a href="#補充說明：連不上時可以試試" class="headerlink" title="補充說明：連不上時可以試試"></a>補充說明：連不上時可以試試</h2><ul>
-<li><strong>確認電量</strong>：電量太低時，耳機可能無法進入配對模式，先充電一段時間再試。</li>
-<li><strong>刪除舊的配對紀錄</strong>：在手機或電腦的藍牙設定中，先把舊的耳機紀錄刪除，再重新配對。</li>
-<li><strong>一次只連一台裝置</strong>：如果耳機同時記得多台裝置，可能會自動連到別的裝置上，配對時先關閉其他裝置的藍牙。</li>
-<li><strong>重新開機</strong>：把耳機和手機都關機再開機，常常就能解決連線不穩的問題。</li>
-</ul>
-<p>詳細的操作方式與重置步驟，請以 Sennheiser 官方說明書為準。</p>
+<p>這篇介紹羅技（Logitech）M557 藍牙滑鼠按鍵失靈的維修過程。</p>
+<h3 id="Repair過程"><a href="#Repair過程" class="headerlink" title="Repair過程"></a>Repair過程</h3><p>最近發現 2013年購入的 Logitech M557 Bluetooth Mouse 左右鍵點擊無法觸發動作</p>
+<p>主要有四顆螺絲，有兩顆在電池下方，另外兩顆在底部上方的止滑位置(可用手撕開一半)</p>
+<p>將四顆螺絲取下後，上方殼會有一條電線與主機板相接(上下方分開時，需小心不讓電線斷掉)</p>
+<p>微動開關聲音正常，先清灰塵。</p>
+<p>主因是上方殼接觸微動開關的部分，使用太久有個凹槽出現</p>
+<p>這邊解決方法是用白色雙面膠，左鍵貼一塊，右鍵貼兩塊。</p>
+<p>測試後，點擊目前可以正常使用!</p>
 ]]></content>
       <categories>
         <category>Hardware</category>
       </categories>
       <tags>
-        <tag>Bluetooth</tag>
-        <tag>SENNHEISER</tag>
+        <tag>Repair</tag>
       </tags>
   </entry>
   <entry>
@@ -1068,41 +1089,56 @@
         <category>Travel</category>
       </categories>
       <tags>
-        <tag>Travel</tag>
         <tag>Booking</tag>
+        <tag>Travel</tag>
       </tags>
   </entry>
   <entry>
-    <title>彼得原理是什麼？</title>
-    <url>/posts/20a6892d/</url>
+    <title>Sennheiser HD 4.50 BTNC 藍牙配對教學</title>
+    <url>/posts/abc0d298/</url>
     <content><![CDATA[<span id="more"></span>
-<p>這篇介紹彼得原理(The Peter Principle)。</p>
-<h2 id="Intro"><a href="#Intro" class="headerlink" title="Intro:"></a>Intro:</h2><p>在組織或企業中，人會因其某種特質或特殊技能，令他在被升級到不能勝任的地步，相反變成組織的障礙物（冗員）及負資產。</p>
-<p>The Peter Principle 理論是“每一個職位最終都將被一個不能勝任其工作的職工所占據。<br>層級組織的工作任務多半是由尚未達到不勝任階層的員工完成的。“</p>
-<p>層級組織學（Hierarchiolgy）。該科學是解開所有階層制度之謎的鑰匙，也是瞭解整個文明結構的關鍵所在。凡是置身於商業、工業、政治、行政、軍事、宗教、教育各界的每個人都和層級組織息息相關，亦都受彼得原理的控制。</p>
-]]></content>
-      <categories>
-        <category>Thinking</category>
-      </categories>
-      <tags>
-        <tag>Management</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>中華電信光世代升級 100M 流程</title>
-    <url>/posts/d9c7d267/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇介紹中華電信（CHT）家用光世代網路升級的流程。</p>
-<h3 id="Process"><a href="#Process" class="headerlink" title="Process"></a>Process</h3><p>網路原規格<br>20M &#x2F; 5M</p>
-<p>升級後規格<br>100M &#x2F; 40M</p>
-<p>先使用中華電信網路App提交申請看有沒有成功<br>沒有成功必須致電給客服並由申請人同意後施工人員才會開始排定工單跟預定日</p>
-<p>原本的小烏龜會回收，並安裝新的小烏龜<br>提供一台WIFI全屋通，如果有更好的WIFI機可取代中華電信提供的WIFI機!</p>
+<p>這篇介紹SENNHEISER HD4point5 BTNC Connect By Bluetooth。</p>
+<p>先將無線藍芽耳機的開關關掉<br>將欲連接裝置的藍芽打開</p>
+<p>按住電源開關約4秒鐘，會看到藍光切換紅光模式出現代表可以在裝置上看到無線藍芽耳機的型號<br>以上是連結藍芽的過程記錄</p>
+<h2 id="補充說明：連不上時可以試試"><a href="#補充說明：連不上時可以試試" class="headerlink" title="補充說明：連不上時可以試試"></a>補充說明：連不上時可以試試</h2><ul>
+<li><strong>確認電量</strong>：電量太低時，耳機可能無法進入配對模式，先充電一段時間再試。</li>
+<li><strong>刪除舊的配對紀錄</strong>：在手機或電腦的藍牙設定中，先把舊的耳機紀錄刪除，再重新配對。</li>
+<li><strong>一次只連一台裝置</strong>：如果耳機同時記得多台裝置，可能會自動連到別的裝置上，配對時先關閉其他裝置的藍牙。</li>
+<li><strong>重新開機</strong>：把耳機和手機都關機再開機，常常就能解決連線不穩的問題。</li>
+</ul>
+<p>詳細的操作方式與重置步驟，請以 Sennheiser 官方說明書為準。</p>
 ]]></content>
       <categories>
         <category>Hardware</category>
       </categories>
       <tags>
-        <tag>Network</tag>
+        <tag>SENNHEISER</tag>
+        <tag>Bluetooth</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Mac mini 藍牙滑鼠每次重開機都要手動連線的原因</title>
+    <url>/posts/91fe3636/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>MacMini 藍芽滑鼠 每次重開機都要 手動連線原因</p>
+<p>在某次MacMini M4更新OS版本後,原本長連線的藍芽滑鼠變成每次重開機都需要再手動連線一次<br>經查詢後原因是系統設定-&gt;隱私權與安全性-&gt;檔案保險箱被開啟<br>遇到此問題可以試試關閉再重開機觀察還會不會發生<br>謝謝</p>
+<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="FileVault-是什麼？"><a href="#FileVault-是什麼？" class="headerlink" title="FileVault 是什麼？"></a>FileVault 是什麼？</h3><p>FileVault 是 macOS 內建的磁碟加密功能。開啟後，電腦開機時要先在解鎖畫面輸入密碼，系統才會解密磁碟並繼續開機。部分藍牙裝置在這個階段可能還沒有完整載入，因此開機後需要重新連線。</p>
+<h3 id="關閉前要考慮安全性"><a href="#關閉前要考慮安全性" class="headerlink" title="關閉前要考慮安全性"></a>關閉前要考慮安全性</h3><p>關閉 FileVault 可以解決藍牙重連的問題，但也代表磁碟沒有加密。如果電腦遺失或被拿走，裡面的資料比較容易被讀取。</p>
+<ul>
+<li><strong>桌上型電腦、放在家裡</strong>：遺失風險較低，可以依自己的需求決定。</li>
+<li><strong>筆記型電腦或有重要資料</strong>：建議保持 FileVault 開啟，改用有線滑鼠或其他方式處理開機時的操作。</li>
+</ul>
+<h3 id="其他可以嘗試的方法"><a href="#其他可以嘗試的方法" class="headerlink" title="其他可以嘗試的方法"></a>其他可以嘗試的方法</h3><ul>
+<li>更新到最新版本的 macOS，有時系統更新會修正藍牙問題。</li>
+<li>在藍牙設定中移除滑鼠後，重新配對一次。</li>
+</ul>
+]]></content>
+      <categories>
+        <category>Hardware</category>
+      </categories>
+      <tags>
+        <tag>Bluetooth</tag>
+        <tag>MacMini</tag>
       </tags>
   </entry>
   <entry>
@@ -1130,19 +1166,19 @@
       </tags>
   </entry>
   <entry>
-    <title>蒙格誤判心理學：易取得性誤導傾向</title>
-    <url>/posts/4fbb1087/</url>
+    <title>彼得原理是什麼？</title>
+    <url>/posts/20a6892d/</url>
     <content><![CDATA[<span id="more"></span>
-<p>這篇介紹易取得性誤導傾向（Availability-Misweighing Tendency）。</p>
-<h2 id="Availability-Misweighing-Tendency"><a href="#Availability-Misweighing-Tendency" class="headerlink" title="Availability-Misweighing Tendency"></a>Availability-Misweighing Tendency</h2><p>人類的大腦是有限而不完美的，很容易滿足於容易到手的東西。大腦無法使用記不住或不認識的東西，因為大腦會受到一種或幾種心理傾向影響，所以對容易得到的東西，大腦會高估其重要性，因而表現出易取得性誤導傾向。</p>
-<p>避免受此傾向影響的主要對策，通常是按程序辦事，包括使用總是很有幫助的檢查清單。</p>
-<p>TIP:別因為一樣事實或一個點子很容易取得，就以為特別重要。</p>
+<p>這篇介紹彼得原理(The Peter Principle)。</p>
+<h2 id="Intro"><a href="#Intro" class="headerlink" title="Intro:"></a>Intro:</h2><p>在組織或企業中，人會因其某種特質或特殊技能，令他在被升級到不能勝任的地步，相反變成組織的障礙物（冗員）及負資產。</p>
+<p>The Peter Principle 理論是“每一個職位最終都將被一個不能勝任其工作的職工所占據。<br>層級組織的工作任務多半是由尚未達到不勝任階層的員工完成的。“</p>
+<p>層級組織學（Hierarchiolgy）。該科學是解開所有階層制度之謎的鑰匙，也是瞭解整個文明結構的關鍵所在。凡是置身於商業、工業、政治、行政、軍事、宗教、教育各界的每個人都和層級組織息息相關，亦都受彼得原理的控制。</p>
 ]]></content>
       <categories>
-        <category>Psychology</category>
+        <category>Thinking</category>
       </categories>
       <tags>
-        <tag>Psychology</tag>
+        <tag>Management</tag>
       </tags>
   </entry>
   <entry>
@@ -1205,20 +1241,6 @@
 <li><strong>重大決定放慢速度</strong>：情緒和直覺最容易讓偏誤發生，給自己一點冷靜時間。</li>
 </ul>
 <p>延伸閱讀：<a href="/posts/e727e019/">確認偏誤是什麼？</a>、<a href="/posts/9773facc/">倖存者偏差是什麼？</a>、<a href="/posts/7d7b93d3/">賭徒謬誤是什麼？</a></p>
-]]></content>
-      <categories>
-        <category>Psychology</category>
-      </categories>
-      <tags>
-        <tag>Psychology</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>蒙格誤判心理學：對照誤導傾向</title>
-    <url>/posts/258a46e7/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇介紹對照誤導傾向（Contrast-Misreaction Tendency）。</p>
-<h2 id="Contrast-Misreaction-Tendency"><a href="#Contrast-Misreaction-Tendency" class="headerlink" title="Contrast-Misreaction Tendency"></a>Contrast-Misreaction Tendency</h2><p>對照誤導傾向常被用於從購買商品或服務的顧客身上，賺取更多的錢。為了讓正常的價格顯得很低，商家通常會瞎編一個比正常價格高很多的假價格，然後在廣告中把他的售價標示為其偽造價格的折扣價。人們即使對這種操縱消費者的伎倆心知肚明，也往往忍不住會上當。這種現象解釋了報紙上有那麼多廣告的部分原因，這還證明一個道理:儘管能識破心理操縱伎倆，卻無法不受其操縱。</p>
 ]]></content>
       <categories>
         <category>Psychology</category>
@@ -1351,18 +1373,36 @@
       </tags>
   </entry>
   <entry>
-    <title>蒙格誤判心理學：被剝奪超級反應傾向</title>
-    <url>/posts/f63a7cda/</url>
+    <title>蒙格誤判心理學：易取得性誤導傾向</title>
+    <url>/posts/4fbb1087/</url>
     <content><![CDATA[<span id="more"></span>
-<p>這篇介紹被剝奪超級反應傾向（Deprival-Superreaction Tendency）。</p>
-<h2 id="Deprival-Superreaction-Tendency"><a href="#Deprival-Superreaction-Tendency" class="headerlink" title="Deprival-Superreaction Tendency"></a>Deprival-Superreaction Tendency</h2><p>一個人獲得10美元的快樂，並不會正好等於失去十美元的痛苦。也就是說，失去造成的傷害，比獲得帶來的快樂多得多。此外，如果有個人即將得到某樣他非常渴望的東西，那東西卻在最後一刻飛走了，那他的反應就會跟他已經擁有很久，卻被突然奪走一樣。不管是損失已有的，或損失即將擁有的。</p>
-<p>在被剝奪超級反應傾向中，人常會小題大做，對眼前的損失斤斤計較，而忘了真正重要的事。</p>
+<p>這篇介紹易取得性誤導傾向（Availability-Misweighing Tendency）。</p>
+<h2 id="Availability-Misweighing-Tendency"><a href="#Availability-Misweighing-Tendency" class="headerlink" title="Availability-Misweighing Tendency"></a>Availability-Misweighing Tendency</h2><p>人類的大腦是有限而不完美的，很容易滿足於容易到手的東西。大腦無法使用記不住或不認識的東西，因為大腦會受到一種或幾種心理傾向影響，所以對容易得到的東西，大腦會高估其重要性，因而表現出易取得性誤導傾向。</p>
+<p>避免受此傾向影響的主要對策，通常是按程序辦事，包括使用總是很有幫助的檢查清單。</p>
+<p>TIP:別因為一樣事實或一個點子很容易取得，就以為特別重要。</p>
 ]]></content>
       <categories>
         <category>Psychology</category>
       </categories>
       <tags>
         <tag>Psychology</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>中華電信光世代升級 100M 流程</title>
+    <url>/posts/d9c7d267/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>這篇介紹中華電信（CHT）家用光世代網路升級的流程。</p>
+<h3 id="Process"><a href="#Process" class="headerlink" title="Process"></a>Process</h3><p>網路原規格<br>20M &#x2F; 5M</p>
+<p>升級後規格<br>100M &#x2F; 40M</p>
+<p>先使用中華電信網路App提交申請看有沒有成功<br>沒有成功必須致電給客服並由申請人同意後施工人員才會開始排定工單跟預定日</p>
+<p>原本的小烏龜會回收，並安裝新的小烏龜<br>提供一台WIFI全屋通，如果有更好的WIFI機可取代中華電信提供的WIFI機!</p>
+]]></content>
+      <categories>
+        <category>Hardware</category>
+      </categories>
+      <tags>
+        <tag>Network</tag>
       </tags>
   </entry>
   <entry>
@@ -1381,11 +1421,11 @@
       </tags>
   </entry>
   <entry>
-    <title>蒙格誤判心理學：避免懷疑傾向</title>
-    <url>/posts/81571416/</url>
+    <title>蒙格誤判心理學：對照誤導傾向</title>
+    <url>/posts/258a46e7/</url>
     <content><![CDATA[<span id="more"></span>
-<p>這篇介紹避免懷疑傾向（Doubt-Avoidance Tendency）。</p>
-<h2 id="Doubt-Avoidance-Tendency"><a href="#Doubt-Avoidance-Tendency" class="headerlink" title="Doubt-Avoidance Tendency"></a>Doubt-Avoidance Tendency</h2><p>人類藉由盡快做出決定以消除懷疑的傾向十分明顯，所以法官和陪審團必須採用抵制這種傾向的行為。他們不能立刻做出判決，而是必須經過慎重的考慮。人在做決定之前，必須讓自己習慣戴上客觀的面具，這個面具能夠讓人客觀看待問題。</p>
+<p>這篇介紹對照誤導傾向（Contrast-Misreaction Tendency）。</p>
+<h2 id="Contrast-Misreaction-Tendency"><a href="#Contrast-Misreaction-Tendency" class="headerlink" title="Contrast-Misreaction Tendency"></a>Contrast-Misreaction Tendency</h2><p>對照誤導傾向常被用於從購買商品或服務的顧客身上，賺取更多的錢。為了讓正常的價格顯得很低，商家通常會瞎編一個比正常價格高很多的假價格，然後在廣告中把他的售價標示為其偽造價格的折扣價。人們即使對這種操縱消費者的伎倆心知肚明，也往往忍不住會上當。這種現象解釋了報紙上有那麼多廣告的部分原因，這還證明一個道理:儘管能識破心理操縱伎倆，卻無法不受其操縱。</p>
 ]]></content>
       <categories>
         <category>Psychology</category>
@@ -1395,11 +1435,26 @@
       </tags>
   </entry>
   <entry>
-    <title>蒙格誤判心理學：羨慕／嫉妒傾向</title>
-    <url>/posts/1deb2030/</url>
+    <title>蒙格誤判心理學：被剝奪超級反應傾向</title>
+    <url>/posts/f63a7cda/</url>
     <content><![CDATA[<span id="more"></span>
-<p>這篇介紹羨慕／嫉妒傾向（Envy&#x2F;Jealousy Tendency）。</p>
-<h2 id="Envy-Jealousy-Tendency"><a href="#Envy-Jealousy-Tendency" class="headerlink" title="Envy Jealousy Tendency"></a>Envy Jealousy Tendency</h2><p>現代生活中的忌妒無所不在。例如，當人拿到遠遠超出行情的薪水時，會引起人們的一片嘩然。而在投資銀行，律師事務所等組織的羨慕&#x2F;忌妒效應，通常更明顯。許多大型律師事務所擔心這種效應會造成混亂，所以付給資深合夥人的薪酬一向差不多，完全不管他們的貢獻如何。﹝驅動這世界的不是貪婪，而是忌妒﹞</p>
+<p>這篇介紹被剝奪超級反應傾向（Deprival-Superreaction Tendency）。</p>
+<h2 id="Deprival-Superreaction-Tendency"><a href="#Deprival-Superreaction-Tendency" class="headerlink" title="Deprival-Superreaction Tendency"></a>Deprival-Superreaction Tendency</h2><p>一個人獲得10美元的快樂，並不會正好等於失去十美元的痛苦。也就是說，失去造成的傷害，比獲得帶來的快樂多得多。此外，如果有個人即將得到某樣他非常渴望的東西，那東西卻在最後一刻飛走了，那他的反應就會跟他已經擁有很久，卻被突然奪走一樣。不管是損失已有的，或損失即將擁有的。</p>
+<p>在被剝奪超級反應傾向中，人常會小題大做，對眼前的損失斤斤計較，而忘了真正重要的事。</p>
+]]></content>
+      <categories>
+        <category>Psychology</category>
+      </categories>
+      <tags>
+        <tag>Psychology</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>蒙格誤判心理學：避免懷疑傾向</title>
+    <url>/posts/81571416/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>這篇介紹避免懷疑傾向（Doubt-Avoidance Tendency）。</p>
+<h2 id="Doubt-Avoidance-Tendency"><a href="#Doubt-Avoidance-Tendency" class="headerlink" title="Doubt-Avoidance Tendency"></a>Doubt-Avoidance Tendency</h2><p>人類藉由盡快做出決定以消除懷疑的傾向十分明顯，所以法官和陪審團必須採用抵制這種傾向的行為。他們不能立刻做出判決，而是必須經過慎重的考慮。人在做決定之前，必須讓自己習慣戴上客觀的面具，這個面具能夠讓人客觀看待問題。</p>
 ]]></content>
       <categories>
         <category>Psychology</category>
@@ -1425,6 +1480,20 @@
       </tags>
   </entry>
   <entry>
+    <title>蒙格誤判心理學：羨慕／嫉妒傾向</title>
+    <url>/posts/1deb2030/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>這篇介紹羨慕／嫉妒傾向（Envy&#x2F;Jealousy Tendency）。</p>
+<h2 id="Envy-Jealousy-Tendency"><a href="#Envy-Jealousy-Tendency" class="headerlink" title="Envy Jealousy Tendency"></a>Envy Jealousy Tendency</h2><p>現代生活中的忌妒無所不在。例如，當人拿到遠遠超出行情的薪水時，會引起人們的一片嘩然。而在投資銀行，律師事務所等組織的羨慕&#x2F;忌妒效應，通常更明顯。許多大型律師事務所擔心這種效應會造成混亂，所以付給資深合夥人的薪酬一向差不多，完全不管他們的貢獻如何。﹝驅動這世界的不是貪婪，而是忌妒﹞</p>
+]]></content>
+      <categories>
+        <category>Psychology</category>
+      </categories>
+      <tags>
+        <tag>Psychology</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>祖父悖論是什麼？</title>
     <url>/posts/485f1658/</url>
     <content><![CDATA[<span id="more"></span>
@@ -1438,23 +1507,6 @@
       </categories>
       <tags>
         <tag>Theory</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>賭徒謬誤是什麼？</title>
-    <url>/posts/7d7b93d3/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇介紹賭徒謬誤（Gambler’s Fallacy）。</p>
-<h3 id="Intro"><a href="#Intro" class="headerlink" title="Intro"></a>Intro</h3><p>賭徒謬誤（The Gambler’s Fallacy）亦稱為蒙地卡羅謬誤（The Monte Carlo Fallacy），是一種機率謬誤，主張由於某事發生了很多次，因此接下來不太可能發生；或者由於某事很久沒發生，因此接下來很可能會發生。</p>
-<p>賭徒謬誤的思維方式像是如此：拋一枚公平的硬幣，連續出現越多次正面朝上，下次拋出正面的機率就越小，拋出反面的機率就越大。</p>
-<p>最著名的案例是在蒙利卡羅的黑紅輪盤，當時已開出26次黑的結果，賭徒確信在第27次開出紅的結果機率遠大於黑，於是這些賭徒輸給賭場好幾百萬元。</p>
-<p>不管在輪盤是第幾次開結果，開出黑或紅的機率都是一樣為50%。</p>
-]]></content>
-      <categories>
-        <category>Psychology</category>
-      </categories>
-      <tags>
-        <tag>Psychology</tag>
       </tags>
   </entry>
   <entry>
@@ -1510,21 +1562,6 @@
       </tags>
   </entry>
   <entry>
-    <title>蒙格誤判心理學：單純聯想傾向</title>
-    <url>/posts/ba6f7102/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇介紹單純聯想傾向（Influence from Mere Association Tendency）。</p>
-<h2 id="Influence-from-Mere-Association-Tendency"><a href="#Influence-from-Mere-Association-Tendency" class="headerlink" title="Influence from Mere Association Tendency"></a>Influence from Mere Association Tendency</h2><p>有一種條件反射是由以前得到的獎勵直接引起的，ex:有個人買了一罐名牌鞋油，發現這種鞋油能把鞋擦得特別亮。由於這種獎勵，下次他在買鞋油時，還是會選擇這個牌子。</p>
-<p>另一種反射行為單純是由聯想引發的，ex:人會根據以前的經驗得到這種結論:同類商品中，價格最高的，品質最好。有的工業製品廠商知道這種心理，於是改變產品包裝，把價格提高許多。希望追求高品質的顧客上當，</p>
-]]></content>
-      <categories>
-        <category>Psychology</category>
-      </categories>
-      <tags>
-        <tag>Psychology</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>蒙格誤判心理學：康德式公平傾向</title>
     <url>/posts/edd9fd3d/</url>
     <content><![CDATA[<span id="more"></span>
@@ -1553,6 +1590,27 @@
       </tags>
   </entry>
   <entry>
+    <title>納許均衡是什麼？</title>
+    <url>/posts/a459370b/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>這篇介紹納許均衡（Nash Equilibrium）。</p>
+<h2 id="Nash-Equilibrium"><a href="#Nash-Equilibrium" class="headerlink" title="Nash Equilibrium"></a>Nash Equilibrium</h2><p>如果參與遊戲的各方都是老司機，每個人都非常聰明，誰也唬弄不了誰，那麼遊戲就會達到一個各方都滿意或者各方都無奈的局面，任何一方想要採取一個什麼行動讓自己的局面比現在更好都不可能了，這個局面就叫納許均衡。</p>
+<h2 id="延伸思考：經典例子"><a href="#延伸思考：經典例子" class="headerlink" title="延伸思考：經典例子"></a>延伸思考：經典例子</h2><p>納許均衡最有名的例子就是「囚犯困境」：兩個嫌犯各自選擇招供或不招供，雖然兩人都不招供對彼此最好，但在無法溝通的情況下，每個人最好的選擇都是招供，最後兩人都招供，達到一個大家都不想單獨改變的局面。</p>
+<h3 id="生活中的例子"><a href="#生活中的例子" class="headerlink" title="生活中的例子"></a>生活中的例子</h3><ul>
+<li><strong>同一條街上的兩家加油站</strong>：兩家同時降價搶客人，最後價格都很低、利潤都很薄，但誰先漲價誰就會失去客人，所以只好維持現狀。</li>
+<li><strong>廣告戰</strong>：兩家公司都花大錢打廣告，彼此抵消效果，但誰先停止誰就吃虧。</li>
+</ul>
+<p>納許均衡不一定是對大家最好的結果，只是在其他人不改變的情況下，沒有人有動機單獨改變。</p>
+<p>延伸閱讀：<a href="/posts/4f37cb56/">什麼是囚犯困境</a></p>
+]]></content>
+      <categories>
+        <category>Psychology</category>
+      </categories>
+      <tags>
+        <tag>Psychology</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>邊際效應是什麼？</title>
     <url>/posts/2c521d7f/</url>
     <content><![CDATA[<span id="more"></span>
@@ -1561,6 +1619,36 @@
 <p>通常聽到的邊際效應例子都是逐漸遞減，當投入成本越高獲得的回報會逐漸降低。邊際效應也可能等於零，一家五口去遊樂場玩，買門票時售票員說今天買五送一，第六張門票的邊際效應也是零。</p>
 <p>上述舉例中的邊際效應都是逐漸遞減，這在許多現實的經濟和社會行為裡都會出現，因此也被稱為「邊際效應遞減定律」。不過在現實生活中，邊際效應也是會遞增的：木匠要做一把椅子，第一和第二支椅腳的邊際效應是零，第三支椅腳的邊際效應最大，第四支椅腳也有正的邊際效應，因為能夠增加椅子的平穩度，但第五支和第六支椅腳的邊際效應又等於零了。</p>
 <p>同樣是分配，我們每天有24小時，要把這24小時分配在睡眠、工作、學習、運動和與家人朋友共處這5個項目上面，這些項目的效應可以用一個健康、快樂、成功的效應來量度。每一小時或每一分鐘花在每一個項目的邊際效應是不同的，粗略來說，大致上都是遞減，例如剛上床睡覺時又甜又香，可是睡夠了，邊際效應就逐漸趨向於零；剛開始工作時的邊際效應很高，若工作過了頭，邊際效應可能就變成負的。若能把花在這五個項目上的時間總效應算出來，就是健康、快樂和成功的指數，也就知道如何分配每天的二十四小時了。</p>
+]]></content>
+      <categories>
+        <category>Psychology</category>
+      </categories>
+      <tags>
+        <tag>Psychology</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>蒙格誤判心理學：重視理由傾向</title>
+    <url>/posts/d914076d/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>這篇介紹重視理由傾向（Reason-Respecting Tendency）。</p>
+<h2 id="Reason-Respecting-Tendency"><a href="#Reason-Respecting-Tendency" class="headerlink" title="Reason-Respecting Tendency"></a>Reason-Respecting Tendency</h2><p>人天生就熱愛追求準確的認知，以及在這過程中得到的快樂。<br>如果老師在傳授知識時解釋正確的原因，而非不做任何說明，只是高高在上地把知識條列出來，那麼學生往往會學得更好。</p>
+<p>因此，不僅在發布命令之前要想清楚原因，還應該把這些原因告訴命令的接收者，沒有什麼比這更明智的了。</p>
+]]></content>
+      <categories>
+        <category>Psychology</category>
+      </categories>
+      <tags>
+        <tag>Psychology</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>蒙格誤判心理學：單純聯想傾向</title>
+    <url>/posts/ba6f7102/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>這篇介紹單純聯想傾向（Influence from Mere Association Tendency）。</p>
+<h2 id="Influence-from-Mere-Association-Tendency"><a href="#Influence-from-Mere-Association-Tendency" class="headerlink" title="Influence from Mere Association Tendency"></a>Influence from Mere Association Tendency</h2><p>有一種條件反射是由以前得到的獎勵直接引起的，ex:有個人買了一罐名牌鞋油，發現這種鞋油能把鞋擦得特別亮。由於這種獎勵，下次他在買鞋油時，還是會選擇這個牌子。</p>
+<p>另一種反射行為單純是由聯想引發的，ex:人會根據以前的經驗得到這種結論:同類商品中，價格最高的，品質最好。有的工業製品廠商知道這種心理，於是改變產品包裝，把價格提高許多。希望追求高品質的顧客上當，</p>
 ]]></content>
       <categories>
         <category>Psychology</category>
@@ -1593,18 +1681,14 @@
       </tags>
   </entry>
   <entry>
-    <title>納許均衡是什麼？</title>
-    <url>/posts/a459370b/</url>
+    <title>賭徒謬誤是什麼？</title>
+    <url>/posts/7d7b93d3/</url>
     <content><![CDATA[<span id="more"></span>
-<p>這篇介紹納許均衡（Nash Equilibrium）。</p>
-<h2 id="Nash-Equilibrium"><a href="#Nash-Equilibrium" class="headerlink" title="Nash Equilibrium"></a>Nash Equilibrium</h2><p>如果參與遊戲的各方都是老司機，每個人都非常聰明，誰也唬弄不了誰，那麼遊戲就會達到一個各方都滿意或者各方都無奈的局面，任何一方想要採取一個什麼行動讓自己的局面比現在更好都不可能了，這個局面就叫納許均衡。</p>
-<h2 id="延伸思考：經典例子"><a href="#延伸思考：經典例子" class="headerlink" title="延伸思考：經典例子"></a>延伸思考：經典例子</h2><p>納許均衡最有名的例子就是「囚犯困境」：兩個嫌犯各自選擇招供或不招供，雖然兩人都不招供對彼此最好，但在無法溝通的情況下，每個人最好的選擇都是招供，最後兩人都招供，達到一個大家都不想單獨改變的局面。</p>
-<h3 id="生活中的例子"><a href="#生活中的例子" class="headerlink" title="生活中的例子"></a>生活中的例子</h3><ul>
-<li><strong>同一條街上的兩家加油站</strong>：兩家同時降價搶客人，最後價格都很低、利潤都很薄，但誰先漲價誰就會失去客人，所以只好維持現狀。</li>
-<li><strong>廣告戰</strong>：兩家公司都花大錢打廣告，彼此抵消效果，但誰先停止誰就吃虧。</li>
-</ul>
-<p>納許均衡不一定是對大家最好的結果，只是在其他人不改變的情況下，沒有人有動機單獨改變。</p>
-<p>延伸閱讀：<a href="/posts/4f37cb56/">什麼是囚犯困境</a></p>
+<p>這篇介紹賭徒謬誤（Gambler’s Fallacy）。</p>
+<h3 id="Intro"><a href="#Intro" class="headerlink" title="Intro"></a>Intro</h3><p>賭徒謬誤（The Gambler’s Fallacy）亦稱為蒙地卡羅謬誤（The Monte Carlo Fallacy），是一種機率謬誤，主張由於某事發生了很多次，因此接下來不太可能發生；或者由於某事很久沒發生，因此接下來很可能會發生。</p>
+<p>賭徒謬誤的思維方式像是如此：拋一枚公平的硬幣，連續出現越多次正面朝上，下次拋出正面的機率就越小，拋出反面的機率就越大。</p>
+<p>最著名的案例是在蒙利卡羅的黑紅輪盤，當時已開出26次黑的結果，賭徒確信在第27次開出紅的結果機率遠大於黑，於是這些賭徒輸給賭場好幾百萬元。</p>
+<p>不管在輪盤是第幾次開結果，開出黑或紅的機率都是一樣為50%。</p>
 ]]></content>
       <categories>
         <category>Psychology</category>
@@ -1631,21 +1715,6 @@
       </tags>
   </entry>
   <entry>
-    <title>蒙格誤判心理學：重視理由傾向</title>
-    <url>/posts/d914076d/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇介紹重視理由傾向（Reason-Respecting Tendency）。</p>
-<h2 id="Reason-Respecting-Tendency"><a href="#Reason-Respecting-Tendency" class="headerlink" title="Reason-Respecting Tendency"></a>Reason-Respecting Tendency</h2><p>人天生就熱愛追求準確的認知，以及在這過程中得到的快樂。<br>如果老師在傳授知識時解釋正確的原因，而非不做任何說明，只是高高在上地把知識條列出來，那麼學生往往會學得更好。</p>
-<p>因此，不僅在發布命令之前要想清楚原因，還應該把這些原因告訴命令的接收者，沒有什麼比這更明智的了。</p>
-]]></content>
-      <categories>
-        <category>Psychology</category>
-      </categories>
-      <tags>
-        <tag>Psychology</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>蒙格誤判心理學：回饋傾向</title>
     <url>/posts/cc66598a/</url>
     <content><![CDATA[<span id="more"></span>
@@ -1660,27 +1729,6 @@
 <li><strong>重要決定給自己一點時間</strong>：當場覺得不好意思拒絕時，可以先說要考慮一下。</li>
 </ul>
 <p>回饋傾向本身不是壞事，以善意回應善意能讓人際關係和團隊合作更順利，只是要留意別人刻意利用它。</p>
-]]></content>
-      <categories>
-        <category>Psychology</category>
-      </categories>
-      <tags>
-        <tag>Psychology</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>蒙格誤判心理學：衰老誤導傾向</title>
-    <url>/posts/869bdc39/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇介紹衰老誤導傾向（Senescence-Misinfluence Tendency）。</p>
-<h2 id="Senescence-Misinfluence-Tendency"><a href="#Senescence-Misinfluence-Tendency" class="headerlink" title="Senescence-Misinfluence Tendency"></a>Senescence-Misinfluence Tendency</h2><p>年齡增長自然會造成認知衰退，每個人認知衰退的時間早晚和速度快慢不盡相同。基本上沒有人已經很老還善於學習複雜的新技能</p>
-<p>持續快樂思考和學習，多少能夠延緩終將面對的衰老。</p>
-<h2 id="延伸思考：怎麼延緩"><a href="#延伸思考：怎麼延緩" class="headerlink" title="延伸思考：怎麼延緩"></a>延伸思考：怎麼延緩</h2><ul>
-<li><strong>持續學習新事物</strong>：學新語言、新技能或新樂器，讓大腦持續接受挑戰。</li>
-<li><strong>規律運動</strong>：運動有助於維持身體與大腦的健康，也能改善睡眠品質。</li>
-<li><strong>保持社交與好奇心</strong>：和不同的人交流、對新事物保持好奇，都有助於維持思考的靈活度。</li>
-<li><strong>趁早累積重要技能</strong>：既然年紀越大學新東西越吃力，越重要的技能越要趁早學、持續練。</li>
-</ul>
 ]]></content>
       <categories>
         <category>Psychology</category>
@@ -1732,16 +1780,15 @@
       </tags>
   </entry>
   <entry>
-    <title>倖存者偏差是什麼？</title>
-    <url>/posts/9773facc/</url>
+    <title>隧道效應是什麼？</title>
+    <url>/posts/67680182/</url>
     <content><![CDATA[<span id="more"></span>
-<p>這篇介紹倖存者偏差(What Is Survivorship Bias)。</p>
-<h3 id="Survivorship-Bias"><a href="#Survivorship-Bias" class="headerlink" title="Survivorship Bias"></a>Survivorship Bias</h3><p>倖存者偏差所指的就是過度關注倖存的資料（可以被觀察到的人事物），而忽略了可能無法觀察到的資料，導致了錯誤的認知與結論。</p>
-<ol>
-<li>A 公司採用了某種新的促銷策略，使得營收增長了200%（但是又有多少公司嘗試了同樣的策略，卻是以失敗收場）</li>
-<li>這間廟很靈驗！出海回來，沒有遇難的船員都有到這間廟拜拜（但是又有多少人有拜神卻淹死的呢？）</li>
-<li>OOO吃了某種減肥藥，一下子就瘦了10公斤（但是又有多少比例的人吃這種減肥藥是無效的呢？）</li>
-<li>勵志書籍常常說只要吃苦耐勞、有創意就會成功（但還有一堆擁有同樣特質的失敗者默默無聞不被我們發現）</li>
+<p>這篇介紹隧道效應（Tunnel Effect）。</p>
+<h3 id="Intro"><a href="#Intro" class="headerlink" title="Intro"></a>Intro</h3><ol>
+<li>隧道效應指的是，人在有壓力和困難的情況下，通常只能看見很立即、短淺的事物上，難有中長期考量。 面對燃眉之急，我們的認知資源一旦被某件事情占據，就會產生所謂的「隧道視野」，讓人在做決策時沒辦法想得全面，最後做出不利的決定。</li>
+<li>貧窮之所以難脫身，其實和隧道效應有關。掙錢過度疲累，眼前可想到立即紓壓的事情常是抽菸、喝酒；也因為沒任何存款，只要一點小意外就得去借錢，因此以債養債下去。</li>
+<li>賈伯斯、歐巴馬每天穿類似的衣服，就是透過減少生活選項避免隧道效應，為生活製造寬鬆，把心力留在最重要的地方。</li>
+<li>麥當勞之所以能從一間漢堡餐館，變成速食帝國，都得歸功於一位患糖尿病的50歲失業大叔，他懂得放棄微小利益，在未來換取更可觀的利益。</li>
 </ol>
 ]]></content>
       <categories>
@@ -1767,15 +1814,16 @@
       </tags>
   </entry>
   <entry>
-    <title>隧道效應是什麼？</title>
-    <url>/posts/67680182/</url>
+    <title>倖存者偏差是什麼？</title>
+    <url>/posts/9773facc/</url>
     <content><![CDATA[<span id="more"></span>
-<p>這篇介紹隧道效應（Tunnel Effect）。</p>
-<h3 id="Intro"><a href="#Intro" class="headerlink" title="Intro"></a>Intro</h3><ol>
-<li>隧道效應指的是，人在有壓力和困難的情況下，通常只能看見很立即、短淺的事物上，難有中長期考量。 面對燃眉之急，我們的認知資源一旦被某件事情占據，就會產生所謂的「隧道視野」，讓人在做決策時沒辦法想得全面，最後做出不利的決定。</li>
-<li>貧窮之所以難脫身，其實和隧道效應有關。掙錢過度疲累，眼前可想到立即紓壓的事情常是抽菸、喝酒；也因為沒任何存款，只要一點小意外就得去借錢，因此以債養債下去。</li>
-<li>賈伯斯、歐巴馬每天穿類似的衣服，就是透過減少生活選項避免隧道效應，為生活製造寬鬆，把心力留在最重要的地方。</li>
-<li>麥當勞之所以能從一間漢堡餐館，變成速食帝國，都得歸功於一位患糖尿病的50歲失業大叔，他懂得放棄微小利益，在未來換取更可觀的利益。</li>
+<p>這篇介紹倖存者偏差(What Is Survivorship Bias)。</p>
+<h3 id="Survivorship-Bias"><a href="#Survivorship-Bias" class="headerlink" title="Survivorship Bias"></a>Survivorship Bias</h3><p>倖存者偏差所指的就是過度關注倖存的資料（可以被觀察到的人事物），而忽略了可能無法觀察到的資料，導致了錯誤的認知與結論。</p>
+<ol>
+<li>A 公司採用了某種新的促銷策略，使得營收增長了200%（但是又有多少公司嘗試了同樣的策略，卻是以失敗收場）</li>
+<li>這間廟很靈驗！出海回來，沒有遇難的船員都有到這間廟拜拜（但是又有多少人有拜神卻淹死的呢？）</li>
+<li>OOO吃了某種減肥藥，一下子就瘦了10公斤（但是又有多少比例的人吃這種減肥藥是無效的呢？）</li>
+<li>勵志書籍常常說只要吃苦耐勞、有創意就會成功（但還有一堆擁有同樣特質的失敗者默默無聞不被我們發現）</li>
 </ol>
 ]]></content>
       <categories>
@@ -1786,47 +1834,24 @@
       </tags>
   </entry>
   <entry>
-    <title>ASTRA佈景主題套用</title>
-    <url>/posts/ebf5813d/</url>
+    <title>蒙格誤判心理學：衰老誤導傾向</title>
+    <url>/posts/869bdc39/</url>
     <content><![CDATA[<span id="more"></span>
-<p>這篇介紹ASTRA佈景主題套用。</p>
-<h3 id="How-to-use"><a href="#How-to-use" class="headerlink" title="How to use"></a>How to use</h3><ol>
-<li>安裝Starter Templates外掛</li>
-<li>點選see library -&gt; 選擇想要的佈景主題</li>
-<li>安裝Elementor編輯器</li>
-</ol>
-<h2 id="補充說明：完整步驟"><a href="#補充說明：完整步驟" class="headerlink" title="補充說明：完整步驟"></a>補充說明：完整步驟</h2><p>Astra 是 WordPress 上很受歡迎的輕量佈景主題，搭配官方的 Starter Templates 外掛，可以一鍵匯入整套設計好的網站範本。</p>
-<h3 id="1-安裝並啟用-Astra"><a href="#1-安裝並啟用-Astra" class="headerlink" title="1. 安裝並啟用 Astra"></a>1. 安裝並啟用 Astra</h3><p>到 WordPress 後台的「外觀 → 佈景主題 → 安裝佈景主題」，搜尋 Astra，安裝後按「啟用」。</p>
-<h3 id="2-安裝-Starter-Templates-外掛"><a href="#2-安裝-Starter-Templates-外掛" class="headerlink" title="2. 安裝 Starter Templates 外掛"></a>2. 安裝 Starter Templates 外掛</h3><p>到「外掛 → 安裝外掛」，搜尋 Starter Templates，安裝並啟用。啟用後在「外觀」底下會多出 Starter Templates 的選項。</p>
-<h3 id="3-選擇頁面編輯器與範本"><a href="#3-選擇頁面編輯器與範本" class="headerlink" title="3. 選擇頁面編輯器與範本"></a>3. 選擇頁面編輯器與範本</h3><p>進入 Starter Templates 後，先選擇要使用的頁面編輯器（例如 Elementor 或 WordPress 內建的區塊編輯器），再從範本庫挑選喜歡的網站範本。範本分成免費與付費兩種，付費範本會有標示。</p>
-<h3 id="4-匯入範本"><a href="#4-匯入範本" class="headerlink" title="4. 匯入範本"></a>4. 匯入範本</h3><p>選好範本後按匯入，外掛會自動安裝需要的外掛（例如 Elementor），並匯入示範頁面、圖片與樣式設定。</p>
-<h3 id="注意事項"><a href="#注意事項" class="headerlink" title="注意事項"></a>注意事項</h3><ul>
-<li><strong>建議在新網站使用</strong>：匯入範本會覆蓋原本的佈景主題自訂設定，已經有內容的網站請先備份。</li>
-<li><strong>匯入後再修改</strong>：把示範文字和圖片換成自己的內容，再刪掉用不到的示範頁面。</li>
+<p>這篇介紹衰老誤導傾向（Senescence-Misinfluence Tendency）。</p>
+<h2 id="Senescence-Misinfluence-Tendency"><a href="#Senescence-Misinfluence-Tendency" class="headerlink" title="Senescence-Misinfluence Tendency"></a>Senescence-Misinfluence Tendency</h2><p>年齡增長自然會造成認知衰退，每個人認知衰退的時間早晚和速度快慢不盡相同。基本上沒有人已經很老還善於學習複雜的新技能</p>
+<p>持續快樂思考和學習，多少能夠延緩終將面對的衰老。</p>
+<h2 id="延伸思考：怎麼延緩"><a href="#延伸思考：怎麼延緩" class="headerlink" title="延伸思考：怎麼延緩"></a>延伸思考：怎麼延緩</h2><ul>
+<li><strong>持續學習新事物</strong>：學新語言、新技能或新樂器，讓大腦持續接受挑戰。</li>
+<li><strong>規律運動</strong>：運動有助於維持身體與大腦的健康，也能改善睡眠品質。</li>
+<li><strong>保持社交與好奇心</strong>：和不同的人交流、對新事物保持好奇，都有助於維持思考的靈活度。</li>
+<li><strong>趁早累積重要技能</strong>：既然年紀越大學新東西越吃力，越重要的技能越要趁早學、持續練。</li>
 </ul>
 ]]></content>
       <categories>
-        <category>Website</category>
+        <category>Psychology</category>
       </categories>
       <tags>
-        <tag>Website</tag>
-        <tag>WordPress</tag>
-        <tag>Astra</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>零和遊戲是什麼？</title>
-    <url>/posts/3a0c4326/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇介紹零和遊戲(ZERO-SUM GAME)。</p>
-<h3 id="Intro"><a href="#Intro" class="headerlink" title="Intro"></a>Intro</h3><p>源於數學的博弈論（Game Theory）概念，主要指雙方博弈時，一方的得益必然會造成另一方的損失，因而雙方對峙結果的總和永遠等如零。</p>
-<p>屬非合作賽局。零和賽局表示所有賽局方的利益之和為零或一個常數，即一方有所得，其他方必有所失。在零和賽局中，賽局各方是不合作的。非零和賽局表示在不同策略組合下各賽局方的得益之和是不確定的變數，故又稱之為變和賽局。</p>
-]]></content>
-      <categories>
-        <category>Investment</category>
-      </categories>
-      <tags>
-        <tag>Investment</tag>
+        <tag>Psychology</tag>
       </tags>
   </entry>
   <entry>
@@ -1861,17 +1886,18 @@
       </tags>
   </entry>
   <entry>
-    <title>iPhone 登入Telegram 步驟紀錄</title>
-    <url>/posts/12f8afee/</url>
+    <title>零和遊戲是什麼？</title>
+    <url>/posts/3a0c4326/</url>
     <content><![CDATA[<span id="more"></span>
-<p>iPhone 登入Telegram 步驟紀錄</p>
-<p>iPhone恢復原廠設定後，要如何連結桌面版已登入的Telegram帳號<br>1.下載Telegram後，會需要輸入門號資訊<br>2.接著輸入email後，email會收到6碼數字<br>3.Key完6碼數字後，在桌面版Telegram會收到5碼數字<br>4.輸入完5碼數字即可驗證成功並登入</p>
+<p>這篇介紹零和遊戲(ZERO-SUM GAME)。</p>
+<h3 id="Intro"><a href="#Intro" class="headerlink" title="Intro"></a>Intro</h3><p>源於數學的博弈論（Game Theory）概念，主要指雙方博弈時，一方的得益必然會造成另一方的損失，因而雙方對峙結果的總和永遠等如零。</p>
+<p>屬非合作賽局。零和賽局表示所有賽局方的利益之和為零或一個常數，即一方有所得，其他方必有所失。在零和賽局中，賽局各方是不合作的。非零和賽局表示在不同策略組合下各賽局方的得益之和是不確定的變數，故又稱之為變和賽局。</p>
 ]]></content>
       <categories>
-        <category>Software</category>
+        <category>Investment</category>
       </categories>
       <tags>
-        <tag>Telegram</tag>
+        <tag>Investment</tag>
       </tags>
   </entry>
   <entry>
@@ -1919,6 +1945,65 @@
       </tags>
   </entry>
   <entry>
+    <title>ASTRA佈景主題套用</title>
+    <url>/posts/ebf5813d/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>這篇介紹ASTRA佈景主題套用。</p>
+<h3 id="How-to-use"><a href="#How-to-use" class="headerlink" title="How to use"></a>How to use</h3><ol>
+<li>安裝Starter Templates外掛</li>
+<li>點選see library -&gt; 選擇想要的佈景主題</li>
+<li>安裝Elementor編輯器</li>
+</ol>
+<h2 id="補充說明：完整步驟"><a href="#補充說明：完整步驟" class="headerlink" title="補充說明：完整步驟"></a>補充說明：完整步驟</h2><p>Astra 是 WordPress 上很受歡迎的輕量佈景主題，搭配官方的 Starter Templates 外掛，可以一鍵匯入整套設計好的網站範本。</p>
+<h3 id="1-安裝並啟用-Astra"><a href="#1-安裝並啟用-Astra" class="headerlink" title="1. 安裝並啟用 Astra"></a>1. 安裝並啟用 Astra</h3><p>到 WordPress 後台的「外觀 → 佈景主題 → 安裝佈景主題」，搜尋 Astra，安裝後按「啟用」。</p>
+<h3 id="2-安裝-Starter-Templates-外掛"><a href="#2-安裝-Starter-Templates-外掛" class="headerlink" title="2. 安裝 Starter Templates 外掛"></a>2. 安裝 Starter Templates 外掛</h3><p>到「外掛 → 安裝外掛」，搜尋 Starter Templates，安裝並啟用。啟用後在「外觀」底下會多出 Starter Templates 的選項。</p>
+<h3 id="3-選擇頁面編輯器與範本"><a href="#3-選擇頁面編輯器與範本" class="headerlink" title="3. 選擇頁面編輯器與範本"></a>3. 選擇頁面編輯器與範本</h3><p>進入 Starter Templates 後，先選擇要使用的頁面編輯器（例如 Elementor 或 WordPress 內建的區塊編輯器），再從範本庫挑選喜歡的網站範本。範本分成免費與付費兩種，付費範本會有標示。</p>
+<h3 id="4-匯入範本"><a href="#4-匯入範本" class="headerlink" title="4. 匯入範本"></a>4. 匯入範本</h3><p>選好範本後按匯入，外掛會自動安裝需要的外掛（例如 Elementor），並匯入示範頁面、圖片與樣式設定。</p>
+<h3 id="注意事項"><a href="#注意事項" class="headerlink" title="注意事項"></a>注意事項</h3><ul>
+<li><strong>建議在新網站使用</strong>：匯入範本會覆蓋原本的佈景主題自訂設定，已經有內容的網站請先備份。</li>
+<li><strong>匯入後再修改</strong>：把示範文字和圖片換成自己的內容，再刪掉用不到的示範頁面。</li>
+</ul>
+]]></content>
+      <categories>
+        <category>Website</category>
+      </categories>
+      <tags>
+        <tag>Website</tag>
+        <tag>WordPress</tag>
+        <tag>Astra</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>HyRead 電子書使用心得</title>
+    <url>/posts/48e2ff70/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>這篇介紹HyRead電子書使用心得。</p>
+<h2 id="HyRead電子書"><a href="#HyRead電子書" class="headerlink" title="HyRead電子書"></a>HyRead電子書</h2><p>解析度:1072*1448 (300 ppi)<br>重量(g):約195g<br>裝置尺寸(mm):161x120x8.5mm<br>儲存容量:32G(Micro SD最高可擴充至1TB)<br>翻頁:觸控螢幕翻頁／按鍵翻頁<br>實體按鍵:開機鍵、上下頁、返回及長按刷新鍵<br>螢幕光源:前置光（搭載色溫調整功能）<br>連接埠:Type-C（支援OTG）<br>CPU:四核處理器 1.8GHz<br>RAM:3G<br>Wi-Fi:Wi-Fi 2.4G+5G<br>陀螺儀:是<br>作業系統:Android 11<br>藍牙:藍牙 5.0<br>電池容量:2200mAh 充飽只要 2.5小時<br>支援檔案格式:EPUB、PDF、MOBI、DOC、TXT、FB2、RTF、HTML&#x2F;HTM、DJVU&#x2F;DJV，支援圖片壓縮格式：ZIP、RAR、CBZ<br>圖片格式:JPEG、PNG透過傳輸線或下載<br>電源供應&#x2F;變壓器:建議使用Adapter規格：輸入110V&#x2F;60Hz、輸出5V&#x2F;2A<br>使用環境溫度:5°C~45°C<br>音訊:內建喇叭及麥克風</p>
+<h2 id="開放式系統"><a href="#開放式系統" class="headerlink" title="開放式系統"></a>開放式系統</h2><p>最大優點是可以使用借書功能，有在使用實體借書的夥伴可以先下載HyRead APP試用看看!<br>推薦使用所在地市立圖書館和國立公共資訊圖書館(電子書服務平台)<br>第二個優點是方便攜帶，出遊或出國很方便，輕巧便利!</p>
+<p>目前感受到缺點是如果借的書是pdf檔，字體大小不太能調整，眼睛不好的看字體小很吃力!<br>常調整需要一直移動畫面，會犧牲許多閱讀時間!<br>如果是EPUB檔案就沒有這個問題。<br>目前實測閱讀12小時需要充電，僅供參考。</p>
+]]></content>
+      <categories>
+        <category>Book</category>
+      </categories>
+      <tags>
+        <tag>Ebook</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>iPhone 登入Telegram 步驟紀錄</title>
+    <url>/posts/12f8afee/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>iPhone 登入Telegram 步驟紀錄</p>
+<p>iPhone恢復原廠設定後，要如何連結桌面版已登入的Telegram帳號<br>1.下載Telegram後，會需要輸入門號資訊<br>2.接著輸入email後，email會收到6碼數字<br>3.Key完6碼數字後，在桌面版Telegram會收到5碼數字<br>4.輸入完5碼數字即可驗證成功並登入</p>
+]]></content>
+      <categories>
+        <category>Software</category>
+      </categories>
+      <tags>
+        <tag>Telegram</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>主機板B250M更換H110M-K</title>
     <url>/posts/fd800bac/</url>
     <content><![CDATA[<span id="more"></span>
@@ -1954,44 +2039,6 @@
       </tags>
   </entry>
   <entry>
-    <title>HyRead 電子書使用心得</title>
-    <url>/posts/48e2ff70/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇介紹HyRead電子書使用心得。</p>
-<h2 id="HyRead電子書"><a href="#HyRead電子書" class="headerlink" title="HyRead電子書"></a>HyRead電子書</h2><p>解析度:1072*1448 (300 ppi)<br>重量(g):約195g<br>裝置尺寸(mm):161x120x8.5mm<br>儲存容量:32G(Micro SD最高可擴充至1TB)<br>翻頁:觸控螢幕翻頁／按鍵翻頁<br>實體按鍵:開機鍵、上下頁、返回及長按刷新鍵<br>螢幕光源:前置光（搭載色溫調整功能）<br>連接埠:Type-C（支援OTG）<br>CPU:四核處理器 1.8GHz<br>RAM:3G<br>Wi-Fi:Wi-Fi 2.4G+5G<br>陀螺儀:是<br>作業系統:Android 11<br>藍牙:藍牙 5.0<br>電池容量:2200mAh 充飽只要 2.5小時<br>支援檔案格式:EPUB、PDF、MOBI、DOC、TXT、FB2、RTF、HTML&#x2F;HTM、DJVU&#x2F;DJV，支援圖片壓縮格式：ZIP、RAR、CBZ<br>圖片格式:JPEG、PNG透過傳輸線或下載<br>電源供應&#x2F;變壓器:建議使用Adapter規格：輸入110V&#x2F;60Hz、輸出5V&#x2F;2A<br>使用環境溫度:5°C~45°C<br>音訊:內建喇叭及麥克風</p>
-<h2 id="開放式系統"><a href="#開放式系統" class="headerlink" title="開放式系統"></a>開放式系統</h2><p>最大優點是可以使用借書功能，有在使用實體借書的夥伴可以先下載HyRead APP試用看看!<br>推薦使用所在地市立圖書館和國立公共資訊圖書館(電子書服務平台)<br>第二個優點是方便攜帶，出遊或出國很方便，輕巧便利!</p>
-<p>目前感受到缺點是如果借的書是pdf檔，字體大小不太能調整，眼睛不好的看字體小很吃力!<br>常調整需要一直移動畫面，會犧牲許多閱讀時間!<br>如果是EPUB檔案就沒有這個問題。<br>目前實測閱讀12小時需要充電，僅供參考。</p>
-]]></content>
-      <categories>
-        <category>Book</category>
-      </categories>
-      <tags>
-        <tag>Ebook</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>介紹 APPLE ID 詐騙</title>
-    <url>/posts/6b99881a/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇介紹APPLE ID 詐騙</p>
-<h3 id="過程"><a href="#過程" class="headerlink" title="過程"></a>過程</h3><p>hotmail.com收到一封Email如下:</p>
-<blockquote>
-<p>寄件者: Apple支援 <code>&lt;ztuvyogjnk@outlook.com&gt;</code><br>寄件日期: 2023年10月8日 下午 06:05<br>收件者: aaa<br>主旨: 您的 Apple ID（aaa） 帳戶有一筆交易目前受到限制#UL9QWJZ0OQ</p>
-<p>您的 Apple ID 帳戶有一筆交易目前受到限制</p>
-<p>您好：</p>
-<p>您的 Apple ID 已於2023年10月8日18:05:35 GMT+8 購買了以下內容：<br>….</p>
-</blockquote>
-<p>首先寄信來的Email不是使用<code>xxx@apple.com</code>信箱，該信箱也很隨便<br>Email裡面有一些個人資料但地址是錯誤的(非台灣，在大陸)<br>信件有很多超連結! 這邊千萬不要點進去!</p>
-<p>再來可以將信轉寄給<code>reportphishing@apple.com</code></p>
-]]></content>
-      <categories>
-        <category>Software</category>
-      </categories>
-      <tags>
-        <tag>Scam</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>介紹水肺氣瓶 大小支的差異</title>
     <url>/posts/5a48e763/</url>
     <content><![CDATA[<span id="more"></span>
@@ -2015,6 +2062,28 @@
       </categories>
       <tags>
         <tag>Dive</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>介紹 APPLE ID 詐騙</title>
+    <url>/posts/6b99881a/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>這篇介紹APPLE ID 詐騙</p>
+<h3 id="過程"><a href="#過程" class="headerlink" title="過程"></a>過程</h3><p>hotmail.com收到一封Email如下:</p>
+<blockquote>
+<p>寄件者: Apple支援 <code>&lt;ztuvyogjnk@outlook.com&gt;</code><br>寄件日期: 2023年10月8日 下午 06:05<br>收件者: aaa<br>主旨: 您的 Apple ID（aaa） 帳戶有一筆交易目前受到限制#UL9QWJZ0OQ</p>
+<p>您的 Apple ID 帳戶有一筆交易目前受到限制</p>
+<p>您好：</p>
+<p>您的 Apple ID 已於2023年10月8日18:05:35 GMT+8 購買了以下內容：<br>….</p>
+</blockquote>
+<p>首先寄信來的Email不是使用<code>xxx@apple.com</code>信箱，該信箱也很隨便<br>Email裡面有一些個人資料但地址是錯誤的(非台灣，在大陸)<br>信件有很多超連結! 這邊千萬不要點進去!</p>
+<p>再來可以將信轉寄給<code>reportphishing@apple.com</code></p>
+]]></content>
+      <categories>
+        <category>Software</category>
+      </categories>
+      <tags>
+        <tag>Scam</tag>
       </tags>
   </entry>
   <entry>
@@ -2068,6 +2137,81 @@
       <tags>
         <tag>PlaneTicket</tag>
         <tag>VietjetAir</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>介紹自組 SSD外接硬碟</title>
+    <url>/posts/db76f4a5/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>介紹自組 SSD外接硬碟</p>
+<h2 id="Process"><a href="#Process" class="headerlink" title="Process:"></a>Process:</h2><p>最近有隨身硬碟的需求，因手中有三顆隨身硬碟了。想找一個工具是可以替代以前小容量的USB隨身碟且接口是TypeC較符合目前筆記型電腦的唯一接口。</p>
+<p>爬文章看到ASUS TUF Gaming A1<br>規格軍規級的MIL-STD-810H 防摔和 IP68 防水、防塵標準，確保裡面硬碟能夠毫髮無傷，支援SATA &#x2F; PCIe 雙介面M.2 SSD，採用USB-C 3.2 Gen 2×1介面，讀寫速度提供最高 10 Gbps，SATA 讀寫速度最高 6 Gbps。</p>
+<p>SSD挑選規格如下<br>PCIe Gen3 M.2 2280 2TB 五年保為標準下去挑M.2 SSD，以SSD外接盒的最高讀寫10 Gbps，代表讀寫最高為 1000MB &#x2F; s，SSD讀寫挑高於這個數值即可。</p>
+<p>目前測讀寫速度大約 800MB &#x2F; s，相較一般外接硬碟或USB隨身碟速度真的是快很多!<br>有需求的可以依照這篇來挑選自己想要的規格來自組SSD外接硬碟。</p>
+]]></content>
+      <categories>
+        <category>Hardware</category>
+      </categories>
+      <tags>
+        <tag>SSD</tag>
+        <tag>USB</tag>
+        <tag>TypeC</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>介紹 決策過程 的指導思想</title>
+    <url>/posts/236b328d/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>介紹 決策過程 的指導思想</p>
+<h2 id="Intro"><a href="#Intro" class="headerlink" title="Intro"></a>Intro</h2><p>1.擴充你的選項<br>2.用現實檢驗你的觀點<br>3.從長遠考慮<br>4.為決策錯誤做好準備</p>
+<h2 id="補充說明：四個原則怎麼用"><a href="#補充說明：四個原則怎麼用" class="headerlink" title="補充說明：四個原則怎麼用"></a>補充說明：四個原則怎麼用</h2><p>這四個原則出自 Chip Heath 與 Dan Heath 的《零偏見決斷法》（Decisive），常用英文字首簡稱為 WRAP 流程，用來對抗做決定時常見的四種偏誤。</p>
+<h3 id="1-擴充你的選項（Widen-your-options）"><a href="#1-擴充你的選項（Widen-your-options）" class="headerlink" title="1. 擴充你的選項（Widen your options）"></a>1. 擴充你的選項（Widen your options）</h3><p>很多決定一開始就被框成「要或不要」的二選一，例如「要不要換工作」。試著問自己：「如果現在這兩個選項都不能選，我還能怎麼做？」通常就會發現第三、第四條路。</p>
+<h3 id="2-用現實檢驗你的觀點（Reality-test-your-assumptions）"><a href="#2-用現實檢驗你的觀點（Reality-test-your-assumptions）" class="headerlink" title="2. 用現實檢驗你的觀點（Reality-test your assumptions）"></a>2. 用現實檢驗你的觀點（Reality-test your assumptions）</h3><p>人很容易只找支持自己想法的證據（確認偏誤）。可以刻意找反對意見，或先用小規模的方式試試看，例如換跑道前先接一個兼職專案，用真實結果取代想像。</p>
+<h3 id="3-從長遠考慮（Attain-distance-before-deciding）"><a href="#3-從長遠考慮（Attain-distance-before-deciding）" class="headerlink" title="3. 從長遠考慮（Attain distance before deciding）"></a>3. 從長遠考慮（Attain distance before deciding）</h3><p>當下的情緒常會放大短期的得失。可以用「10&#x2F;10&#x2F;10 法則」問自己：這個決定在 10 分鐘後、10 個月後、10 年後，我會怎麼看它？拉開距離後，真正重要的事情會比較清楚。</p>
+<h3 id="4-為決策錯誤做好準備（Prepare-to-be-wrong）"><a href="#4-為決策錯誤做好準備（Prepare-to-be-wrong）" class="headerlink" title="4. 為決策錯誤做好準備（Prepare to be wrong）"></a>4. 為決策錯誤做好準備（Prepare to be wrong）</h3><p>沒有人能保證決定一定正確。事先想好最好與最壞的情況，並設定「停損點」，例如「三個月內沒有達到某個目標就重新評估」，讓自己在出錯時能及早調整，而不是硬撐到底。</p>
+]]></content>
+      <categories>
+        <category>Psychology</category>
+      </categories>
+      <tags>
+        <tag>Psychology</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>從A到A+：以科技為加速器</title>
+    <url>/posts/e6fafc64/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>以科技為 加速器</p>
+<p>每一家從優秀到卓越的公司和表現平平的公司對於科技和科技變遷有不同</p>
+<p>的想法。</p>
+<p>從優秀到卓越的公司在科技發展上不喜歡趕時髦，但他們總是能率先應用</p>
+<p>精挑細選出來的技術。</p>
+<p>關於科技的關鍵問題是：這項科技是否直接符合你們的刺蝟原則？如果符合</p>
+<p>的話，那麼你們必須在這方面成為科技應用的先鋒。如果不符合的話，那麼</p>
+<p>你們只需要差不多的科技就可以了，或乾脆置之不理也無妨。</p>
+<p>從優秀到卓越的公司把科技當做動力加速器，而不是啟動器。沒有一家從優秀</p>
+<p>到卓越的公司以科技創新來啟動轉型的變革，然而一旦公司開始展現突破性的</p>
+<p>績效，並且了解如何結合科技與三個圓圈的概念之後，這些公司都成為科技</p>
+<p>應用的開路先鋒。</p>
+<p>我們可以把從優秀到卓越的公司率先採用的尖端科技，免費奉送給對照公司使用，</p>
+<p>而對照公司仍舊無法產生同樣的營運績效。</p>
+<p>從企業如何因應科技的變遷，可以看出他們是否具備追求卓越的內在驅動力，</p>
+<p>還是安於平庸。面對科技變遷，卓越的企業通常都經過審慎評估後，採取極富</p>
+<p>創意的方式來因應，渴望充分發揮潛力，創造非凡的績效；平庸的公司則是被動</p>
+<p>反映，因為害怕落後而病急亂投醫。</p>
+<p>我們得到的證據並不支持曾經風光一時的卓越企業之所以沒落，是因為追不上</p>
+<p>科技的變遷這樣的說法。當然，企業不可能一直技術落後，卻奢望可以變成卓越</p>
+<p>企業，但科技本身從來就不是企業興衰的主因。</p>
+<p>訪問過八十四位從優秀到卓越的公司高階主管中，有八成甚至沒有把科技列為</p>
+<p>轉型成功的五個關鍵因素之一。即使是在開創性的科技應用上享有盛名的公司</p>
+<p>亦是如此。</p>
+<p>即使在科技日新月異的時代，先爬、再走、然後跑步，仍然是非常有效的方法。</p>
+]]></content>
+      <categories>
+        <category>GoodToGreat</category>
+      </categories>
+      <tags>
+        <tag>GoodToGreat</tag>
       </tags>
   </entry>
   <entry>
@@ -2126,78 +2270,39 @@
       </tags>
   </entry>
   <entry>
-    <title>介紹 決策過程 的指導思想</title>
-    <url>/posts/236b328d/</url>
+    <title>分享多個 Gmail 搜尋信件指令</title>
+    <url>/posts/b1468c1b/</url>
     <content><![CDATA[<span id="more"></span>
-<p>介紹 決策過程 的指導思想</p>
-<h2 id="Intro"><a href="#Intro" class="headerlink" title="Intro"></a>Intro</h2><p>1.擴充你的選項<br>2.用現實檢驗你的觀點<br>3.從長遠考慮<br>4.為決策錯誤做好準備</p>
-<h2 id="補充說明：四個原則怎麼用"><a href="#補充說明：四個原則怎麼用" class="headerlink" title="補充說明：四個原則怎麼用"></a>補充說明：四個原則怎麼用</h2><p>這四個原則出自 Chip Heath 與 Dan Heath 的《零偏見決斷法》（Decisive），常用英文字首簡稱為 WRAP 流程，用來對抗做決定時常見的四種偏誤。</p>
-<h3 id="1-擴充你的選項（Widen-your-options）"><a href="#1-擴充你的選項（Widen-your-options）" class="headerlink" title="1. 擴充你的選項（Widen your options）"></a>1. 擴充你的選項（Widen your options）</h3><p>很多決定一開始就被框成「要或不要」的二選一，例如「要不要換工作」。試著問自己：「如果現在這兩個選項都不能選，我還能怎麼做？」通常就會發現第三、第四條路。</p>
-<h3 id="2-用現實檢驗你的觀點（Reality-test-your-assumptions）"><a href="#2-用現實檢驗你的觀點（Reality-test-your-assumptions）" class="headerlink" title="2. 用現實檢驗你的觀點（Reality-test your assumptions）"></a>2. 用現實檢驗你的觀點（Reality-test your assumptions）</h3><p>人很容易只找支持自己想法的證據（確認偏誤）。可以刻意找反對意見，或先用小規模的方式試試看，例如換跑道前先接一個兼職專案，用真實結果取代想像。</p>
-<h3 id="3-從長遠考慮（Attain-distance-before-deciding）"><a href="#3-從長遠考慮（Attain-distance-before-deciding）" class="headerlink" title="3. 從長遠考慮（Attain distance before deciding）"></a>3. 從長遠考慮（Attain distance before deciding）</h3><p>當下的情緒常會放大短期的得失。可以用「10&#x2F;10&#x2F;10 法則」問自己：這個決定在 10 分鐘後、10 個月後、10 年後，我會怎麼看它？拉開距離後，真正重要的事情會比較清楚。</p>
-<h3 id="4-為決策錯誤做好準備（Prepare-to-be-wrong）"><a href="#4-為決策錯誤做好準備（Prepare-to-be-wrong）" class="headerlink" title="4. 為決策錯誤做好準備（Prepare to be wrong）"></a>4. 為決策錯誤做好準備（Prepare to be wrong）</h3><p>沒有人能保證決定一定正確。事先想好最好與最壞的情況，並設定「停損點」，例如「三個月內沒有達到某個目標就重新評估」，讓自己在出錯時能及早調整，而不是硬撐到底。</p>
+<p>分享多個 GMAIL找出 信件指令</p>
+<h2 id="Instructions"><a href="#Instructions" class="headerlink" title="Instructions:"></a>Instructions:</h2><p>1.找出未讀信件<br>label:unread</p>
+<p>2.找出重要信件<br>is:important</p>
+<p>3.找出未讀且重要信件<br>is:important label:unread</p>
+<p>4.找出特定年份以前信件 (找出2023年以前信件，不包含2023年)<br>older:2023</p>
+<p>5.找出特定日期信件<br>before:yyyy&#x2F;mm&#x2F;dd<br>example : before:2024&#x2F;01&#x2F;01</p>
+<p>6.找出特定檔案容量信件 (語法中的「xx」指的是檔案大小，由於 Gmail 的附件檔案容量上限是 25MB，所以 1MB~25MB 都可以輸入。)<br>size:xxmb<br>larger:xxMB<br>smaller:xxMB</p>
+<p>7.找出特定寄信者或收信者信件<br>from:(<span class="exturl" data-url="bWFpbHRvOiYjMTIwOyYjMTIwOyYjMTIwOyYjNjQ7JiN4Nzg7JiN4Nzg7JiMxMjA7JiM0NjsmI3g2MzsmI3g2ZjsmI3g2ZDs=">&#120;&#120;&#120;&#64;&#x78;&#x78;&#120;&#46;&#x63;&#x6f;&#x6d;<i class="fa fa-external-link-alt"></i></span>)<br>to:(<span class="exturl" data-url="bWFpbHRvOiYjeDc5OyYjeDc5OyYjMTIxOyYjNjQ7JiN4Nzk7JiMxMjE7JiMxMjE7JiM0NjsmI3g2MzsmIzExMTsmIzEwOTs=">&#x79;&#x79;&#121;&#64;&#x79;&#121;&#121;&#46;&#x63;&#111;&#109;<i class="fa fa-external-link-alt"></i></span>)</p>
+<p>example : from:google</p>
+<p>8.刪除促銷內容<br>點選促銷內容視窗 -&gt; 左上全選 -&gt; 中間選取促銷內容全部 -&gt; 刪除 -&gt; 會慢慢刪除需等待</p>
 ]]></content>
       <categories>
-        <category>Psychology</category>
+        <category>Software</category>
       </categories>
       <tags>
-        <tag>Psychology</tag>
+        <tag>GMAIL</tag>
       </tags>
   </entry>
   <entry>
-    <title>介紹自組 SSD外接硬碟</title>
-    <url>/posts/db76f4a5/</url>
+    <title>ATM 領錢退卡時故障的經驗分享</title>
+    <url>/posts/36ca54ae/</url>
     <content><![CDATA[<span id="more"></span>
-<p>介紹自組 SSD外接硬碟</p>
-<h2 id="Process"><a href="#Process" class="headerlink" title="Process:"></a>Process:</h2><p>最近有隨身硬碟的需求，因手中有三顆隨身硬碟了。想找一個工具是可以替代以前小容量的USB隨身碟且接口是TypeC較符合目前筆記型電腦的唯一接口。</p>
-<p>爬文章看到ASUS TUF Gaming A1<br>規格軍規級的MIL-STD-810H 防摔和 IP68 防水、防塵標準，確保裡面硬碟能夠毫髮無傷，支援SATA &#x2F; PCIe 雙介面M.2 SSD，採用USB-C 3.2 Gen 2×1介面，讀寫速度提供最高 10 Gbps，SATA 讀寫速度最高 6 Gbps。</p>
-<p>SSD挑選規格如下<br>PCIe Gen3 M.2 2280 2TB 五年保為標準下去挑M.2 SSD，以SSD外接盒的最高讀寫10 Gbps，代表讀寫最高為 1000MB &#x2F; s，SSD讀寫挑高於這個數值即可。</p>
-<p>目前測讀寫速度大約 800MB &#x2F; s，相較一般外接硬碟或USB隨身碟速度真的是快很多!<br>有需求的可以依照這篇來挑選自己想要的規格來自組SSD外接硬碟。</p>
+<p>分享ATM 領錢 退出卡片時 故障經驗</p>
+<h2 id="Process"><a href="#Process" class="headerlink" title="Process:"></a>Process:</h2><p>某天去ATM領錢，最後卡片出來之前卡住，倒數45秒後~<br>畫面出現請聯絡客服，旁邊有分機可以打進去分行內。<br>有人員出來協助，請我稍等一下，他們去把卡片取出來(領取卡片需要核對身份資料)<br>原因可能是卡片有折到，新的機器有高機率會卡住出不來!<br>換一台舊型的領就可以了!</p>
 ]]></content>
       <categories>
-        <category>Hardware</category>
+        <category>Life</category>
       </categories>
       <tags>
-        <tag>SSD</tag>
-        <tag>USB</tag>
-        <tag>TypeC</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>從A到A+：以科技為加速器</title>
-    <url>/posts/e6fafc64/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>以科技為 加速器</p>
-<p>每一家從優秀到卓越的公司和表現平平的公司對於科技和科技變遷有不同</p>
-<p>的想法。</p>
-<p>從優秀到卓越的公司在科技發展上不喜歡趕時髦，但他們總是能率先應用</p>
-<p>精挑細選出來的技術。</p>
-<p>關於科技的關鍵問題是：這項科技是否直接符合你們的刺蝟原則？如果符合</p>
-<p>的話，那麼你們必須在這方面成為科技應用的先鋒。如果不符合的話，那麼</p>
-<p>你們只需要差不多的科技就可以了，或乾脆置之不理也無妨。</p>
-<p>從優秀到卓越的公司把科技當做動力加速器，而不是啟動器。沒有一家從優秀</p>
-<p>到卓越的公司以科技創新來啟動轉型的變革，然而一旦公司開始展現突破性的</p>
-<p>績效，並且了解如何結合科技與三個圓圈的概念之後，這些公司都成為科技</p>
-<p>應用的開路先鋒。</p>
-<p>我們可以把從優秀到卓越的公司率先採用的尖端科技，免費奉送給對照公司使用，</p>
-<p>而對照公司仍舊無法產生同樣的營運績效。</p>
-<p>從企業如何因應科技的變遷，可以看出他們是否具備追求卓越的內在驅動力，</p>
-<p>還是安於平庸。面對科技變遷，卓越的企業通常都經過審慎評估後，採取極富</p>
-<p>創意的方式來因應，渴望充分發揮潛力，創造非凡的績效；平庸的公司則是被動</p>
-<p>反映，因為害怕落後而病急亂投醫。</p>
-<p>我們得到的證據並不支持曾經風光一時的卓越企業之所以沒落，是因為追不上</p>
-<p>科技的變遷這樣的說法。當然，企業不可能一直技術落後，卻奢望可以變成卓越</p>
-<p>企業，但科技本身從來就不是企業興衰的主因。</p>
-<p>訪問過八十四位從優秀到卓越的公司高階主管中，有八成甚至沒有把科技列為</p>
-<p>轉型成功的五個關鍵因素之一。即使是在開創性的科技應用上享有盛名的公司</p>
-<p>亦是如此。</p>
-<p>即使在科技日新月異的時代，先爬、再走、然後跑步，仍然是非常有效的方法。</p>
-]]></content>
-      <categories>
-        <category>GoodToGreat</category>
-      </categories>
-      <tags>
-        <tag>GoodToGreat</tag>
+        <tag>ATM</tag>
       </tags>
   </entry>
   <entry>
@@ -2229,24 +2334,6 @@
       </tags>
   </entry>
   <entry>
-    <title>內湖至 貓空單車路線</title>
-    <url>/posts/8a359b61/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇介紹內湖至貓空單車路線。</p>
-<h3 id="路線"><a href="#路線" class="headerlink" title="路線"></a>路線</h3><p>從內湖出發走民權東路一路往下騎到大稻埕五號水門，延著河濱往下騎會經過景美橋和景美溪橋。</p>
-<p>繼續往下到新店，木柵後到政治大學附近籃球場往左上過橋至對面即可通過政治大學側門。</p>
-<p>繼續往指南路騎到三段經過7-11往右騎往貓空山上，一條路會直接到貓空纜車站後，三岔路往左繼續騎~</p>
-<p>騎到靠近深坑後會有涼亭，往右往上騎就是碎心坡，到頂往下騎就是天南宮(阿柔洋山)</p>
-<p>回程往台北方向騎，就會回到政治大學。回程走原路或河濱都可以回到內湖。</p>
-]]></content>
-      <categories>
-        <category>Sports</category>
-      </categories>
-      <tags>
-        <tag>Bike</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>八里到淡水漁人碼頭</title>
     <url>/posts/83df165d/</url>
     <content><![CDATA[<span id="more"></span>
@@ -2274,20 +2361,6 @@
       </tags>
   </entry>
   <entry>
-    <title>ATM 領錢退卡時故障的經驗分享</title>
-    <url>/posts/36ca54ae/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>分享ATM 領錢 退出卡片時 故障經驗</p>
-<h2 id="Process"><a href="#Process" class="headerlink" title="Process:"></a>Process:</h2><p>某天去ATM領錢，最後卡片出來之前卡住，倒數45秒後~<br>畫面出現請聯絡客服，旁邊有分機可以打進去分行內。<br>有人員出來協助，請我稍等一下，他們去把卡片取出來(領取卡片需要核對身份資料)<br>原因可能是卡片有折到，新的機器有高機率會卡住出不來!<br>換一台舊型的領就可以了!</p>
-]]></content>
-      <categories>
-        <category>Life</category>
-      </categories>
-      <tags>
-        <tag>ATM</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>分享 舒肥 雞胸肉 經驗</title>
     <url>/posts/fb9f8bb6/</url>
     <content><![CDATA[<span id="more"></span>
@@ -2306,6 +2379,51 @@
       <tags>
         <tag>舒肥</tag>
         <tag>雞胸肉</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>內湖至 貓空單車路線</title>
+    <url>/posts/8a359b61/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>這篇介紹內湖至貓空單車路線。</p>
+<h3 id="路線"><a href="#路線" class="headerlink" title="路線"></a>路線</h3><p>從內湖出發走民權東路一路往下騎到大稻埕五號水門，延著河濱往下騎會經過景美橋和景美溪橋。</p>
+<p>繼續往下到新店，木柵後到政治大學附近籃球場往左上過橋至對面即可通過政治大學側門。</p>
+<p>繼續往指南路騎到三段經過7-11往右騎往貓空山上，一條路會直接到貓空纜車站後，三岔路往左繼續騎~</p>
+<p>騎到靠近深坑後會有涼亭，往右往上騎就是碎心坡，到頂往下騎就是天南宮(阿柔洋山)</p>
+<p>回程往台北方向騎，就會回到政治大學。回程走原路或河濱都可以回到內湖。</p>
+]]></content>
+      <categories>
+        <category>Sports</category>
+      </categories>
+      <tags>
+        <tag>Bike</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>分享 切藥 的兩種方法</title>
+    <url>/posts/2c54dd50/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>這篇分享切藥的兩種方法。</p>
+<h2 id="第一種"><a href="#第一種" class="headerlink" title="第一種:"></a>第一種:</h2><p>買切藥器或切藥剪刀來切，適用較大顆藥丸。<br>小顆藥丸切的時候易碎，不好使用!</p>
+<h2 id="第二種"><a href="#第二種" class="headerlink" title="第二種:"></a>第二種:</h2><p>拿一個湯匙，湯匙要有弧度~<br>適合切小顆且中間有一條線的藥丸，經實測後不易碎。</p>
+<h2 id="補充說明：哪些藥可以切？"><a href="#補充說明：哪些藥可以切？" class="headerlink" title="補充說明：哪些藥可以切？"></a>補充說明：哪些藥可以切？</h2><p>切藥之前，最重要的是先確認這顆藥<strong>能不能切</strong>：</p>
+<ul>
+<li><strong>有刻痕的藥錠</strong>：中間有一條線的藥，通常是設計成可以剝半的，但仍建議先問藥師。</li>
+<li><strong>不能切的藥</strong>：長效型（緩釋型）藥錠、腸溶錠、膠囊等，切開可能會讓藥效一次釋放太快，或在胃裡被破壞，不可以自行切開或磨粉。</li>
+<li><strong>不確定時</strong>：看藥袋上的說明，或直接詢問開藥的醫師、藥局的藥師。</li>
+</ul>
+<h3 id="切藥的小提醒"><a href="#切藥的小提醒" class="headerlink" title="切藥的小提醒"></a>切藥的小提醒</h3><ul>
+<li><strong>切藥器要保持乾淨</strong>：每次使用後擦乾淨，避免不同的藥粉互相沾染。</li>
+<li><strong>剩下的半顆要妥善保存</strong>：放回原本的藥袋或密封盒，避免受潮，並盡快在下次服用時吃完。</li>
+<li><strong>切不平均時</strong>：如果切出來大小差很多，建議請藥師協助，或詢問是否有較小劑量的藥可以替代。</li>
+</ul>
+<p>以上僅為一般性的提醒，用藥方式請以醫師與藥師的指示為準。</p>
+]]></content>
+      <categories>
+        <category>Health</category>
+      </categories>
+      <tags>
+        <tag>Medicine</tag>
       </tags>
   </entry>
   <entry>
@@ -2351,66 +2469,33 @@
       </tags>
   </entry>
   <entry>
-    <title>分享 切藥 的兩種方法</title>
-    <url>/posts/2c54dd50/</url>
+    <title>唯潔雅 抽取式 衛生紙 小發現</title>
+    <url>/posts/ac3729c9/</url>
     <content><![CDATA[<span id="more"></span>
-<p>這篇分享切藥的兩種方法。</p>
-<h2 id="第一種"><a href="#第一種" class="headerlink" title="第一種:"></a>第一種:</h2><p>買切藥器或切藥剪刀來切，適用較大顆藥丸。<br>小顆藥丸切的時候易碎，不好使用!</p>
-<h2 id="第二種"><a href="#第二種" class="headerlink" title="第二種:"></a>第二種:</h2><p>拿一個湯匙，湯匙要有弧度~<br>適合切小顆且中間有一條線的藥丸，經實測後不易碎。</p>
-<h2 id="補充說明：哪些藥可以切？"><a href="#補充說明：哪些藥可以切？" class="headerlink" title="補充說明：哪些藥可以切？"></a>補充說明：哪些藥可以切？</h2><p>切藥之前，最重要的是先確認這顆藥<strong>能不能切</strong>：</p>
-<ul>
-<li><strong>有刻痕的藥錠</strong>：中間有一條線的藥，通常是設計成可以剝半的，但仍建議先問藥師。</li>
-<li><strong>不能切的藥</strong>：長效型（緩釋型）藥錠、腸溶錠、膠囊等，切開可能會讓藥效一次釋放太快，或在胃裡被破壞，不可以自行切開或磨粉。</li>
-<li><strong>不確定時</strong>：看藥袋上的說明，或直接詢問開藥的醫師、藥局的藥師。</li>
-</ul>
-<h3 id="切藥的小提醒"><a href="#切藥的小提醒" class="headerlink" title="切藥的小提醒"></a>切藥的小提醒</h3><ul>
-<li><strong>切藥器要保持乾淨</strong>：每次使用後擦乾淨，避免不同的藥粉互相沾染。</li>
-<li><strong>剩下的半顆要妥善保存</strong>：放回原本的藥袋或密封盒，避免受潮，並盡快在下次服用時吃完。</li>
-<li><strong>切不平均時</strong>：如果切出來大小差很多，建議請藥師協助，或詢問是否有較小劑量的藥可以替代。</li>
-</ul>
-<p>以上僅為一般性的提醒，用藥方式請以醫師與藥師的指示為準。</p>
+<p>唯潔雅 抽取式 衛生紙 小發現</p>
+<h2 id="Process"><a href="#Process" class="headerlink" title="Process:"></a>Process:</h2><p>某天要去補貨衛生紙，去逛了自由聯盟跟全聯，發現唯潔雅衛生紙看起來一樣外表但兩家有不同價格。<br>一包121元，一包139元，139元外表看起來比較大包，121元的較小包。<br>但仔細一看121元是10包140抽，139元是14包100抽，總數都是1400抽，只是14包用比較多包裝材料。<br>建議可以買10包140抽，比較便宜也比較環保。</p>
 ]]></content>
       <categories>
-        <category>Health</category>
+        <category>Life</category>
       </categories>
       <tags>
-        <tag>Medicine</tag>
+        <tag>Tissue</tag>
       </tags>
   </entry>
   <entry>
-    <title>分享多個 Gmail 搜尋信件指令</title>
-    <url>/posts/b1468c1b/</url>
+    <title>國外刷卡頻繁被鎖卡的處理過程與漫遊通話費注意事項</title>
+    <url>/posts/bb97d94f/</url>
     <content><![CDATA[<span id="more"></span>
-<p>分享多個 GMAIL找出 信件指令</p>
-<h2 id="Instructions"><a href="#Instructions" class="headerlink" title="Instructions:"></a>Instructions:</h2><p>1.找出未讀信件<br>label:unread</p>
-<p>2.找出重要信件<br>is:important</p>
-<p>3.找出未讀且重要信件<br>is:important label:unread</p>
-<p>4.找出特定年份以前信件 (找出2023年以前信件，不包含2023年)<br>older:2023</p>
-<p>5.找出特定日期信件<br>before:yyyy&#x2F;mm&#x2F;dd<br>example : before:2024&#x2F;01&#x2F;01</p>
-<p>6.找出特定檔案容量信件 (語法中的「xx」指的是檔案大小，由於 Gmail 的附件檔案容量上限是 25MB，所以 1MB~25MB 都可以輸入。)<br>size:xxmb<br>larger:xxMB<br>smaller:xxMB</p>
-<p>7.找出特定寄信者或收信者信件<br>from:(<span class="exturl" data-url="bWFpbHRvOiYjMTIwOyYjMTIwOyYjeDc4OyYjNjQ7JiN4Nzg7JiN4Nzg7JiN4Nzg7JiN4MmU7JiN4NjM7JiMxMTE7JiMxMDk7">&#120;&#120;&#x78;&#64;&#x78;&#x78;&#x78;&#x2e;&#x63;&#111;&#109;<i class="fa fa-external-link-alt"></i></span>)<br>to:(<span class="exturl" data-url="bWFpbHRvOiYjMTIxOyYjeDc5OyYjMTIxOyYjNjQ7JiMxMjE7JiMxMjE7JiMxMjE7JiN4MmU7JiN4NjM7JiMxMTE7JiMxMDk7">&#121;&#x79;&#121;&#64;&#121;&#121;&#121;&#x2e;&#x63;&#111;&#109;<i class="fa fa-external-link-alt"></i></span>)</p>
-<p>example : from:google</p>
-<p>8.刪除促銷內容<br>點選促銷內容視窗 -&gt; 左上全選 -&gt; 中間選取促銷內容全部 -&gt; 刪除 -&gt; 會慢慢刪除需等待</p>
+<p>這篇簡介國外刷卡次數頻繁鎖卡解決過程及漫遊通話費注意事項</p>
+<h2 id="Process"><a href="#Process" class="headerlink" title="Process:"></a>Process:</h2><p>去國外過年搭Grab因叫車頻繁刷卡導致銀行信用卡風控鎖卡，先去官網留言此問題，等待客服處理~<br>客服來電因交易頻繁被自動鎖卡，直接請客服設定國外期間一萬元台幣以下無此限制。因客服來電台灣門號，收到電信帳單時看到有一筆漫遊通話費<br>查了之後才知道漫遊通話費只要人在國外，不管是打電話方或是受話方。<br>都要付一分鐘50幾元的漫遊通話費!</p>
+<p>備註:以後出國刷的主力卡請出國前致電信用卡公司預先做好設定來避免此種狀況發生!</p>
 ]]></content>
       <categories>
-        <category>Software</category>
+        <category>Travel</category>
       </categories>
       <tags>
-        <tag>GMAIL</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>原則-PrinciplesLifeAndWork</title>
-    <url>/posts/8f898476/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇紀錄原則-PrinciplesLifeAndWork。</p>
-<h3 id="Intro"><a href="#Intro" class="headerlink" title="Intro"></a>Intro</h3><p>作者是橋水基金的創辦人Ray Dalio，本書介紹他的成長過程以及從創業歷經失敗到慢慢成功。可以從Ray Dalio身上學到該避開哪些可能會失敗的決策過程。如何創造創意擇優，極其公開透明的企業文化。皆是本書的重點，非常推薦及期待Ray Dalio的下一本著作。</p>
-]]></content>
-      <categories>
-        <category>Book</category>
-      </categories>
-      <tags>
-        <tag>Book</tag>
+        <tag>CreditCard</tag>
+        <tag>Roaming</tag>
       </tags>
   </entry>
   <entry>
@@ -2433,59 +2518,33 @@
       </tags>
   </entry>
   <entry>
-    <title>台灣 國內線航班 訂票注意事項</title>
-    <url>/posts/d92f717/</url>
+    <title>原則-PrinciplesLifeAndWork</title>
+    <url>/posts/8f898476/</url>
     <content><![CDATA[<span id="more"></span>
-<p>這篇介紹台灣 國內線航班 訂票注意事項。</p>
-<h3 id="松山飛台東"><a href="#松山飛台東" class="headerlink" title="松山飛台東"></a>松山飛台東</h3><p>台灣國內線訂票請使用中文名字訂票，因國內線取票是用身分證或健保卡。若使用護照英文名子訂購的話，須出示護照證明會相對麻煩。</p>
-<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="為什麼一定要用中文姓名？"><a href="#為什麼一定要用中文姓名？" class="headerlink" title="為什麼一定要用中文姓名？"></a>為什麼一定要用中文姓名？</h3><p>國內線的報到與登機，是用有照片的身分證件來核對姓名，最常用的就是身分證或健保卡，上面都是中文姓名。如果訂票時用了護照上的英文姓名，就只能拿護照來核對，忘了帶護照就會很麻煩。</p>
-<h3 id="搭國內線要帶的證件"><a href="#搭國內線要帶的證件" class="headerlink" title="搭國內線要帶的證件"></a>搭國內線要帶的證件</h3><ul>
-<li>成人：身分證、健保卡（有照片）、駕照或護照等有照片的有效證件正本。</li>
-<li>兒童：可使用戶口名簿、健保卡等證件。</li>
-<li>實際可接受的證件種類，請以航空公司公告為準。</li>
-</ul>
-<h3 id="其他小提醒"><a href="#其他小提醒" class="headerlink" title="其他小提醒"></a>其他小提醒</h3><ul>
-<li><strong>提早報到</strong>：國內線通常在起飛前 30 分鐘左右截止報到，建議至少提前 1 小時到機場。</li>
-<li><strong>離島航線</strong>：飛金門、馬祖、澎湖等離島航線，設籍當地的居民有票價優惠，需要出示可證明戶籍的證件。</li>
-<li><strong>訂票姓名要和證件一致</strong>：多一個字、少一個字都可能無法報到，訂票送出前再確認一次。</li>
-</ul>
+<p>這篇紀錄原則-PrinciplesLifeAndWork。</p>
+<h3 id="Intro"><a href="#Intro" class="headerlink" title="Intro"></a>Intro</h3><p>作者是橋水基金的創辦人Ray Dalio，本書介紹他的成長過程以及從創業歷經失敗到慢慢成功。可以從Ray Dalio身上學到該避開哪些可能會失敗的決策過程。如何創造創意擇優，極其公開透明的企業文化。皆是本書的重點，非常推薦及期待Ray Dalio的下一本著作。</p>
 ]]></content>
       <categories>
-        <category>Airline</category>
+        <category>Book</category>
       </categories>
       <tags>
-        <tag>Flight</tag>
-        <tag>Domestic</tag>
+        <tag>Book</tag>
       </tags>
   </entry>
   <entry>
-    <title>國外刷卡頻繁被鎖卡的處理過程與漫遊通話費注意事項</title>
-    <url>/posts/bb97d94f/</url>
+    <title>在Cebu 使用嘉信 Debit Card 在HSBC atm 領piso</title>
+    <url>/posts/bfc1a346/</url>
     <content><![CDATA[<span id="more"></span>
-<p>這篇簡介國外刷卡次數頻繁鎖卡解決過程及漫遊通話費注意事項</p>
-<h2 id="Process"><a href="#Process" class="headerlink" title="Process:"></a>Process:</h2><p>去國外過年搭Grab因叫車頻繁刷卡導致銀行信用卡風控鎖卡，先去官網留言此問題，等待客服處理~<br>客服來電因交易頻繁被自動鎖卡，直接請客服設定國外期間一萬元台幣以下無此限制。因客服來電台灣門號，收到電信帳單時看到有一筆漫遊通話費<br>查了之後才知道漫遊通話費只要人在國外，不管是打電話方或是受話方。<br>都要付一分鐘50幾元的漫遊通話費!</p>
-<p>備註:以後出國刷的主力卡請出國前致電信用卡公司預先做好設定來避免此種狀況發生!</p>
+<p>這篇介紹在Cebu使用嘉信DebitCard在HSBCatm領piso</p>
+<h3 id="過程"><a href="#過程" class="headerlink" title="過程"></a>過程</h3><p>在Ayala mall旁邊有HSBC ATM<br>使用嘉信Debit Card輸入PIN code後選擇 cash withdraw 再下一步選擇Current<br>匯率的部分選 without HSBC rate (以嘉信內部rate為主)</p>
+<p>用多少美金兌換要在2天後才能在APP看到明細<br>通常會優於當時現金匯率</p>
 ]]></content>
       <categories>
         <category>Travel</category>
       </categories>
       <tags>
-        <tag>CreditCard</tag>
-        <tag>Roaming</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>唯潔雅 抽取式 衛生紙 小發現</title>
-    <url>/posts/ac3729c9/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>唯潔雅 抽取式 衛生紙 小發現</p>
-<h2 id="Process"><a href="#Process" class="headerlink" title="Process:"></a>Process:</h2><p>某天要去補貨衛生紙，去逛了自由聯盟跟全聯，發現唯潔雅衛生紙看起來一樣外表但兩家有不同價格。<br>一包121元，一包139元，139元外表看起來比較大包，121元的較小包。<br>但仔細一看121元是10包140抽，139元是14包100抽，總數都是1400抽，只是14包用比較多包裝材料。<br>建議可以買10包140抽，比較便宜也比較環保。</p>
-]]></content>
-      <categories>
-        <category>Life</category>
-      </categories>
-      <tags>
-        <tag>Tissue</tag>
+        <tag>ATM</tag>
+        <tag>DebitCard</tag>
       </tags>
   </entry>
   <entry>
@@ -2507,92 +2566,6 @@
       <tags>
         <tag>國泰人壽</tag>
         <tag>意外實支實付</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>國泰航空 班機延誤 處理流程</title>
-    <url>/posts/8e1d76bb/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇介紹國泰航空 班機延誤 處理流程。</p>
-<h3 id="過程"><a href="#過程" class="headerlink" title="過程"></a>過程</h3><p>TPE -&gt; HKG -&gt; HKT</p>
-<p>HKG延誤造成HKT搭不上，通常班機delay會有登機門地勤人員來帶領有機會趕上下一班飛機的乘客~</p>
-<p>如果下飛機沒有看到自己牌子的轉機資訊，請先跟現場工作人員確認，真的沒人帶請直接去轉機櫃檯會有櫃台地勤人員協助改票</p>
-<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="延誤時可以做的事"><a href="#延誤時可以做的事" class="headerlink" title="延誤時可以做的事"></a>延誤時可以做的事</h3><ul>
-<li><strong>留意 APP 和簡訊通知</strong>：航空公司常會主動透過 APP 或簡訊通知改簽後的新航班。</li>
-<li><strong>保留所有單據</strong>：登機證、延誤證明、因延誤產生的餐費或住宿收據都要留著。</li>
-<li><strong>向航空公司索取延誤證明</strong>：如果有投保旅遊不便險，申請班機延誤理賠時通常需要航空公司開立的延誤證明。</li>
-<li><strong>詢問餐券或住宿安排</strong>：延誤時間較長時，可以詢問航空公司是否提供餐券，或安排過夜住宿。</li>
-</ul>
-<h3 id="出發前的準備"><a href="#出發前的準備" class="headerlink" title="出發前的準備"></a>出發前的準備</h3><p>轉機行程盡量選擇轉機時間較充裕的航班，並在出發前投保包含班機延誤保障的旅遊不便險，遇到延誤時比較有保障。</p>
-<p>延伸閱讀：<a href="/posts/c617a7ad/">旅平險身故繼承人</a></p>
-]]></content>
-      <categories>
-        <category>Airline</category>
-      </categories>
-      <tags>
-        <tag>Airline</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>國泰航空 買明年的 機票</title>
-    <url>/posts/2b00de1b/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>國泰航空 買明年的 機票</p>
-<p>ex:2024年要買2025年4月25日的國泰航空機票<br>實際上官網APP在2024年5月25日才會看到，11個月後才會開放機票訂購。</p>
-<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="航空公司多早開放訂票？"><a href="#航空公司多早開放訂票？" class="headerlink" title="航空公司多早開放訂票？"></a>航空公司多早開放訂票？</h3><p>大多數航空公司大約在出發前 11 個月左右開放訂位，國泰航空也是類似的做法。所以如果想訂很久以後的機票，在官網或 APP 上搜尋不到航班是正常的，不是沒有航班，而是還沒開放。</p>
-<h3 id="想早點搶到好價格的小技巧"><a href="#想早點搶到好價格的小技巧" class="headerlink" title="想早點搶到好價格的小技巧"></a>想早點搶到好價格的小技巧</h3><ul>
-<li><strong>記下開放日</strong>：用出發日往前推算約 11 個月，在行事曆設提醒，開放當天再上去查。</li>
-<li><strong>里程兌換也一樣</strong>：用亞洲萬里通里程兌換機票，通常也要等航班開放後才能兌換，熱門日期的獎勵機位很快就會被換完，越早越好。</li>
-<li><strong>注意票種規則</strong>：越便宜的票種，改票與退票的限制通常越多。提早很久訂票時，行程變動的機率比較高，可以考慮選擇能改期的票種。</li>
-</ul>
-<p>實際開放時間仍以國泰航空官網顯示為準。如果遇到班機延誤，可以參考 <a href="/posts/8e1d76bb/">國泰航空班機延誤處理流程</a>。</p>
-]]></content>
-      <categories>
-        <category>Airline</category>
-      </categories>
-      <tags>
-        <tag>CathayPacific</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>國賓影城 A+ 卡退卡流程</title>
-    <url>/posts/34099507/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>國賓影城 A+卡 退卡流程</p>
-<h2 id="Process"><a href="#Process" class="headerlink" title="Process:"></a>Process:</h2><p>國賓影城A+卡會員當初辦的時候是需要押保證金1000元，國賓影城在開始推訂閱會員制後~<br>國賓A+卡的權益一直遞減，好處幾乎比一般會員差不多，就打算把A+卡給退了，拿回保證金!<br>帶身分證件去離家最近的國賓影城，如果A+卡內有儲值金要退的話會被多收3%手續費。<br>是退現金!</p>
-<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="退卡前的檢查清單"><a href="#退卡前的檢查清單" class="headerlink" title="退卡前的檢查清單"></a>退卡前的檢查清單</h3><ul>
-<li><strong>攜帶證件與卡片</strong>：帶本人身分證件和 A+ 卡到國賓影城櫃檯辦理。</li>
-<li><strong>先確認卡內餘額</strong>：保證金和卡內儲值金是分開計算的。依本文經驗，保證金 1000 元可以全額退回現金，但儲值金退款會被收取 3% 手續費，所以退卡前可以先把儲值金用完，或算一下手續費是否划算。</li>
-<li><strong>用完其他權益</strong>：卡內如果還有未使用的票券或點數，退卡後可能就無法使用，建議先確認。</li>
-</ul>
-<h3 id="要不要退-A-卡？"><a href="#要不要退-A-卡？" class="headerlink" title="要不要退 A+ 卡？"></a>要不要退 A+ 卡？</h3><p>可以從自己的觀影頻率來判斷：</p>
-<ul>
-<li>如果一年只看幾次電影，A+ 卡的權益用不到，把保證金拿回來比較實際。</li>
-<li>如果常看電影，可以比較 A+ 卡、一般會員和訂閱會員的權益與費用，再決定要保留哪一種。</li>
-</ul>
-<p>國賓的會員方案、訂閱制內容與費用會隨時調整，退卡規定和手續費也可能改變，辦理前請以國賓影城官網、APP 或現場櫃檯的公告為準。</p>
-]]></content>
-      <categories>
-        <category>Life</category>
-      </categories>
-      <tags>
-        <tag>Ambassador</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>在Cebu 使用嘉信 Debit Card 在HSBC atm 領piso</title>
-    <url>/posts/bfc1a346/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇介紹在Cebu使用嘉信DebitCard在HSBCatm領piso</p>
-<h3 id="過程"><a href="#過程" class="headerlink" title="過程"></a>過程</h3><p>在Ayala mall旁邊有HSBC ATM<br>使用嘉信Debit Card輸入PIN code後選擇 cash withdraw 再下一步選擇Current<br>匯率的部分選 without HSBC rate (以嘉信內部rate為主)</p>
-<p>用多少美金兌換要在2天後才能在APP看到明細<br>通常會優於當時現金匯率</p>
-]]></content>
-      <categories>
-        <category>Travel</category>
-      </categories>
-      <tags>
-        <tag>ATM</tag>
-        <tag>DebitCard</tag>
       </tags>
   </entry>
   <entry>
@@ -2623,18 +2596,53 @@
       </tags>
   </entry>
   <entry>
-    <title>壞膽固醇 會造成 心血管風險</title>
-    <url>/posts/3fc0c83f/</url>
+    <title>台灣 國內線航班 訂票注意事項</title>
+    <url>/posts/d92f717/</url>
     <content><![CDATA[<span id="more"></span>
-<p>壞膽固醇 會造成 心血管風險</p>
-<p>健康檢查一直出現壞膽固醇的紅字，但以為可以靠飲食和運動改善。<br>後來才知道飲食和運動最多只能改善20%，有80%是先天基因決定好的。<br>看完醫生後，建議開始服用降膽固醇藥物，目前還在持續服用中~<br>等三個月後抽血檢查看報告才知道有沒有降</p>
-<p>壞膽固醇高可能會引起動脈粥狀硬化導致心臟疾病<br>建議即早發現即早治療</p>
+<p>這篇介紹台灣 國內線航班 訂票注意事項。</p>
+<h3 id="松山飛台東"><a href="#松山飛台東" class="headerlink" title="松山飛台東"></a>松山飛台東</h3><p>台灣國內線訂票請使用中文名字訂票，因國內線取票是用身分證或健保卡。若使用護照英文名子訂購的話，須出示護照證明會相對麻煩。</p>
+<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="為什麼一定要用中文姓名？"><a href="#為什麼一定要用中文姓名？" class="headerlink" title="為什麼一定要用中文姓名？"></a>為什麼一定要用中文姓名？</h3><p>國內線的報到與登機，是用有照片的身分證件來核對姓名，最常用的就是身分證或健保卡，上面都是中文姓名。如果訂票時用了護照上的英文姓名，就只能拿護照來核對，忘了帶護照就會很麻煩。</p>
+<h3 id="搭國內線要帶的證件"><a href="#搭國內線要帶的證件" class="headerlink" title="搭國內線要帶的證件"></a>搭國內線要帶的證件</h3><ul>
+<li>成人：身分證、健保卡（有照片）、駕照或護照等有照片的有效證件正本。</li>
+<li>兒童：可使用戶口名簿、健保卡等證件。</li>
+<li>實際可接受的證件種類，請以航空公司公告為準。</li>
+</ul>
+<h3 id="其他小提醒"><a href="#其他小提醒" class="headerlink" title="其他小提醒"></a>其他小提醒</h3><ul>
+<li><strong>提早報到</strong>：國內線通常在起飛前 30 分鐘左右截止報到，建議至少提前 1 小時到機場。</li>
+<li><strong>離島航線</strong>：飛金門、馬祖、澎湖等離島航線，設籍當地的居民有票價優惠，需要出示可證明戶籍的證件。</li>
+<li><strong>訂票姓名要和證件一致</strong>：多一個字、少一個字都可能無法報到，訂票送出前再確認一次。</li>
+</ul>
 ]]></content>
       <categories>
-        <category>Health</category>
+        <category>Airline</category>
       </categories>
       <tags>
-        <tag>LDL</tag>
+        <tag>Flight</tag>
+        <tag>Domestic</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>國泰航空 班機延誤 處理流程</title>
+    <url>/posts/8e1d76bb/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>這篇介紹國泰航空 班機延誤 處理流程。</p>
+<h3 id="過程"><a href="#過程" class="headerlink" title="過程"></a>過程</h3><p>TPE -&gt; HKG -&gt; HKT</p>
+<p>HKG延誤造成HKT搭不上，通常班機delay會有登機門地勤人員來帶領有機會趕上下一班飛機的乘客~</p>
+<p>如果下飛機沒有看到自己牌子的轉機資訊，請先跟現場工作人員確認，真的沒人帶請直接去轉機櫃檯會有櫃台地勤人員協助改票</p>
+<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="延誤時可以做的事"><a href="#延誤時可以做的事" class="headerlink" title="延誤時可以做的事"></a>延誤時可以做的事</h3><ul>
+<li><strong>留意 APP 和簡訊通知</strong>：航空公司常會主動透過 APP 或簡訊通知改簽後的新航班。</li>
+<li><strong>保留所有單據</strong>：登機證、延誤證明、因延誤產生的餐費或住宿收據都要留著。</li>
+<li><strong>向航空公司索取延誤證明</strong>：如果有投保旅遊不便險，申請班機延誤理賠時通常需要航空公司開立的延誤證明。</li>
+<li><strong>詢問餐券或住宿安排</strong>：延誤時間較長時，可以詢問航空公司是否提供餐券，或安排過夜住宿。</li>
+</ul>
+<h3 id="出發前的準備"><a href="#出發前的準備" class="headerlink" title="出發前的準備"></a>出發前的準備</h3><p>轉機行程盡量選擇轉機時間較充裕的航班，並在出發前投保包含班機延誤保障的旅遊不便險，遇到延誤時比較有保障。</p>
+<p>延伸閱讀：<a href="/posts/c617a7ad/">旅平險身故繼承人</a></p>
+]]></content>
+      <categories>
+        <category>Airline</category>
+      </categories>
+      <tags>
+        <tag>Airline</tag>
       </tags>
   </entry>
   <entry>
@@ -2654,6 +2662,90 @@
       <tags>
         <tag>Chrome</tag>
         <tag>Google</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>壞膽固醇 會造成 心血管風險</title>
+    <url>/posts/3fc0c83f/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>壞膽固醇 會造成 心血管風險</p>
+<p>健康檢查一直出現壞膽固醇的紅字，但以為可以靠飲食和運動改善。<br>後來才知道飲食和運動最多只能改善20%，有80%是先天基因決定好的。<br>看完醫生後，建議開始服用降膽固醇藥物，目前還在持續服用中~<br>等三個月後抽血檢查看報告才知道有沒有降</p>
+<p>壞膽固醇高可能會引起動脈粥狀硬化導致心臟疾病<br>建議即早發現即早治療</p>
+]]></content>
+      <categories>
+        <category>Health</category>
+      </categories>
+      <tags>
+        <tag>LDL</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>國賓影城 A+ 卡退卡流程</title>
+    <url>/posts/34099507/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>國賓影城 A+卡 退卡流程</p>
+<h2 id="Process"><a href="#Process" class="headerlink" title="Process:"></a>Process:</h2><p>國賓影城A+卡會員當初辦的時候是需要押保證金1000元，國賓影城在開始推訂閱會員制後~<br>國賓A+卡的權益一直遞減，好處幾乎比一般會員差不多，就打算把A+卡給退了，拿回保證金!<br>帶身分證件去離家最近的國賓影城，如果A+卡內有儲值金要退的話會被多收3%手續費。<br>是退現金!</p>
+<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="退卡前的檢查清單"><a href="#退卡前的檢查清單" class="headerlink" title="退卡前的檢查清單"></a>退卡前的檢查清單</h3><ul>
+<li><strong>攜帶證件與卡片</strong>：帶本人身分證件和 A+ 卡到國賓影城櫃檯辦理。</li>
+<li><strong>先確認卡內餘額</strong>：保證金和卡內儲值金是分開計算的。依本文經驗，保證金 1000 元可以全額退回現金，但儲值金退款會被收取 3% 手續費，所以退卡前可以先把儲值金用完，或算一下手續費是否划算。</li>
+<li><strong>用完其他權益</strong>：卡內如果還有未使用的票券或點數，退卡後可能就無法使用，建議先確認。</li>
+</ul>
+<h3 id="要不要退-A-卡？"><a href="#要不要退-A-卡？" class="headerlink" title="要不要退 A+ 卡？"></a>要不要退 A+ 卡？</h3><p>可以從自己的觀影頻率來判斷：</p>
+<ul>
+<li>如果一年只看幾次電影，A+ 卡的權益用不到，把保證金拿回來比較實際。</li>
+<li>如果常看電影，可以比較 A+ 卡、一般會員和訂閱會員的權益與費用，再決定要保留哪一種。</li>
+</ul>
+<p>國賓的會員方案、訂閱制內容與費用會隨時調整，退卡規定和手續費也可能改變，辦理前請以國賓影城官網、APP 或現場櫃檯的公告為準。</p>
+]]></content>
+      <categories>
+        <category>Life</category>
+      </categories>
+      <tags>
+        <tag>Ambassador</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>國泰航空 買明年的 機票</title>
+    <url>/posts/2b00de1b/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>國泰航空 買明年的 機票</p>
+<p>ex:2024年要買2025年4月25日的國泰航空機票<br>實際上官網APP在2024年5月25日才會看到，11個月後才會開放機票訂購。</p>
+<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="航空公司多早開放訂票？"><a href="#航空公司多早開放訂票？" class="headerlink" title="航空公司多早開放訂票？"></a>航空公司多早開放訂票？</h3><p>大多數航空公司大約在出發前 11 個月左右開放訂位，國泰航空也是類似的做法。所以如果想訂很久以後的機票，在官網或 APP 上搜尋不到航班是正常的，不是沒有航班，而是還沒開放。</p>
+<h3 id="想早點搶到好價格的小技巧"><a href="#想早點搶到好價格的小技巧" class="headerlink" title="想早點搶到好價格的小技巧"></a>想早點搶到好價格的小技巧</h3><ul>
+<li><strong>記下開放日</strong>：用出發日往前推算約 11 個月，在行事曆設提醒，開放當天再上去查。</li>
+<li><strong>里程兌換也一樣</strong>：用亞洲萬里通里程兌換機票，通常也要等航班開放後才能兌換，熱門日期的獎勵機位很快就會被換完，越早越好。</li>
+<li><strong>注意票種規則</strong>：越便宜的票種，改票與退票的限制通常越多。提早很久訂票時，行程變動的機率比較高，可以考慮選擇能改期的票種。</li>
+</ul>
+<p>實際開放時間仍以國泰航空官網顯示為準。如果遇到班機延誤，可以參考 <a href="/posts/8e1d76bb/">國泰航空班機延誤處理流程</a>。</p>
+]]></content>
+      <categories>
+        <category>Airline</category>
+      </categories>
+      <tags>
+        <tag>CathayPacific</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>如何在馬尼拉辦 Globe 門號及網路</title>
+    <url>/posts/54c5a15/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>這篇介紹如何在馬尼拉辦Globe門號及網路。</p>
+<h2 id="馬尼拉機場"><a href="#馬尼拉機場" class="headerlink" title="馬尼拉機場"></a>馬尼拉機場</h2><p>T3販售點最低資費是1000 peso，流量20幾G。通常短期旅遊用不到這麼多流量，資費太高不符需求。</p>
+<h2 id="馬尼拉市區"><a href="#馬尼拉市區" class="headerlink" title="馬尼拉市區"></a>馬尼拉市區</h2><p>LAWSON跟店員買Sim Card 50 peso，下載Globe One註冊帳號，即可開通儲值使用。</p>
+<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="菲律賓-SIM-卡需要實名登記"><a href="#菲律賓-SIM-卡需要實名登記" class="headerlink" title="菲律賓 SIM 卡需要實名登記"></a>菲律賓 SIM 卡需要實名登記</h3><p>菲律賓自 2022 年起實施 SIM 卡實名登記制度，買了新的 SIM 卡之後，需要在一定期限內完成登記，否則門號會被停用。外國旅客通常需要準備護照，以及在菲律賓的住宿地址等資料，可以透過 Globe 的官方網站或 APP 完成登記。</p>
+<h3 id="其他選擇"><a href="#其他選擇" class="headerlink" title="其他選擇"></a>其他選擇</h3><ul>
+<li><strong>eSIM</strong>：如果手機支援 eSIM，可以出發前在網路上購買旅遊 eSIM，落地開機就能上網，不用另外換卡。</li>
+<li><strong>國際漫遊</strong>：短天數的旅行，也可以比較台灣電信公司的漫遊方案。</li>
+</ul>
+<p>各方案的價格與流量會經常調整，請以 Globe 官方公告為準。</p>
+]]></content>
+      <categories>
+        <category>Travel</category>
+      </categories>
+      <tags>
+        <tag>Globe</tag>
+        <tag>Manila</tag>
+        <tag>SimCard</tag>
       </tags>
   </entry>
   <entry>
@@ -2680,6 +2772,112 @@
       </tags>
   </entry>
   <entry>
+    <title>《從0到1》創業思維讀後心得</title>
+    <url>/posts/78e40a6a/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>從0到1的創業思維 讀後心得</p>
+<p>經營企業和做生意的差別是企業必須要有願景和目標，<br>CEO要的不是在單個專業領域很強的人，而是要各領域都懂的通才，整合能力很強。<br>組織層級越高的職位，學習力必須要更強。<br>建議創業要找大企業因看不到需求而不做的事業，並做出與其它人的差異化，這就是好的開局選擇。<br>有感的是企業如何保持成熟期還能創新自身產品的競爭力，<br>保持第二曲線讓企業不進入衰退期是這本書給我最好的反思。</p>
+]]></content>
+      <categories>
+        <category>Book</category>
+      </categories>
+      <tags>
+        <tag>Book</tag>
+        <tag>Thoughts</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>捷克 Global Blue 退稅失敗後續</title>
+    <url>/posts/888141f3/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>捷克 Global Bule Tax Free 退稅 失敗後續</p>
+<h2 id="Process"><a href="#Process" class="headerlink" title="Process"></a>Process</h2><p>繼上一篇<br><a href="https://davidchenlab.com/posts/1c574984/#more">https://davidchenlab.com/posts/1c574984/#more</a><br>告知對方收據不見了~</p>
+<p>對方回覆:<br>Hi, </p>
+<p>Thank you for your email </p>
+<p>In this case, I suggest contacting the shop directly and asking them to reissue an original receipt.<br>Once it’s issued, the shop needs to send the original receipt along with a filled-in cover letter(see attached) via post to the address mentioned in my previous email </p>
+<p>Note that envelopes sent via standard mail are untraceable. For faster delivery and tracking purposes of your documents, you may ask the shop to use registered mail or courier. </p>
+<p>As soon as we get the requested documents, your refund will be processed accordingly. </p>
+<p>An approved Czech Republic form is valid for 6 months </p>
+<p>Thank you for understanding</p>
+<p>結論:原收據遺失需聯絡當初的店家要求將原收據及填上附件表格後再郵寄或掛號給Global Blue才能進行退款流程。<br>時效在六個月內 :(</p>
+]]></content>
+      <categories>
+        <category>Travel</category>
+      </categories>
+      <tags>
+        <tag>TaxFree</tag>
+        <tag>GlobalBlue</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>從A到A+ Good To Great 讀書筆記總整理</title>
+    <url>/posts/8555e8a7/</url>
+    <content><![CDATA[<p>這篇把《從A到A+》（Good to Great）的 16 則讀書筆記整理在一起。前九則是研究中發現「不是」讓公司從優秀變卓越的因素，後七則是真正推動轉變的核心觀念。</p>
+<span id="more"></span>
+
+<h2 id="不是讓公司變卓越的九個迷思"><a href="#不是讓公司變卓越的九個迷思" class="headerlink" title="不是讓公司變卓越的九個迷思"></a>不是讓公司變卓越的九個迷思</h2><h3 id="Good-To-Great-I｜迷思：空降的企業明星"><a href="#Good-To-Great-I｜迷思：空降的企業明星" class="headerlink" title="Good To Great I｜迷思：空降的企業明星"></a>Good To Great I｜迷思：空降的企業明星</h3><p>空降的企業明星不能領導公司從優秀變成卓越，十一家從優秀到卓越的公司中，有十家公司的執行長都是經由內部升遷而坐上這個位子，反之，對照公司選用空降部隊擔任執行長的頻率則有六倍之多。</p>
+<h3 id="Good-To-Great-II｜迷思：主管的酬勞"><a href="#Good-To-Great-II｜迷思：主管的酬勞" class="headerlink" title="Good To Great II｜迷思：主管的酬勞"></a>Good To Great II｜迷思：主管的酬勞</h3><p>經發現主管酬勞多寡和優秀公司變得卓越沒有系統化的關聯。數據並不支持業界流行的看法：高階主管的薪酬結構是促使公司提升績效的主要驅動力。</p>
+<h3 id="Good-To-Great-III｜迷思：策略規劃"><a href="#Good-To-Great-III｜迷思：策略規劃" class="headerlink" title="Good To Great III｜迷思：策略規劃"></a>Good To Great III｜迷思：策略規劃</h3><p>從優秀到卓越的公司和對照公司在策略上並無太大差異。兩組公司都有清楚的策略，沒有證據顯示從優秀到卓越的公司，比對照公司花更多時間在長程的策略規劃上。</p>
+<h3 id="Good-To-Great-IV｜迷思：只專注在變卓越"><a href="#Good-To-Great-IV｜迷思：只專注在變卓越" class="headerlink" title="Good To Great IV｜迷思：只專注在變卓越"></a>Good To Great IV｜迷思：只專注在變卓越</h3><p>從優秀到卓越的公司並沒有把焦點全放在如何成為一家卓越的公司；他們也花時間思考應該做什麼事，以及應該停止做哪些事。</p>
+<h3 id="Good-To-Great-V｜迷思：科技帶動變遷"><a href="#Good-To-Great-V｜迷思：科技帶動變遷" class="headerlink" title="Good To Great V｜迷思：科技帶動變遷"></a>Good To Great V｜迷思：科技帶動變遷</h3><p>科技帶動的變遷無法引爆從優秀到卓越的轉變過程。科技能加速改變，但是單憑科技本身，無法引發改變。</p>
+<h3 id="Good-To-Great-VI｜迷思：併購"><a href="#Good-To-Great-VI｜迷思：併購" class="headerlink" title="Good To Great VI｜迷思：併購"></a>Good To Great VI｜迷思：併購</h3><p>併購無法帶動從優秀到卓越的轉變；兩家平庸的大企業聯姻之後，仍然無法變成一家卓越公司。</p>
+<h3 id="Good-To-Great-VII｜迷思：管理變革與激勵員工"><a href="#Good-To-Great-VII｜迷思：管理變革與激勵員工" class="headerlink" title="Good To Great VII｜迷思：管理變革與激勵員工"></a>Good To Great VII｜迷思：管理變革與激勵員工</h3><p>從優秀到卓越的公司不怎麼在意管理變動、激勵員工，或營造團結的氣氛。當具備了充分條件時，忠誠、團結、激勵和改變的問題都不再是問題。</p>
+<h3 id="Good-To-Great-VIII｜迷思：轉型口號與活動"><a href="#Good-To-Great-VIII｜迷思：轉型口號與活動" class="headerlink" title="Good To Great VIII｜迷思：轉型口號與活動"></a>Good To Great VIII｜迷思：轉型口號與活動</h3><p>從優秀到卓越的公司不會特別取個名子或舉辦活動來象徵轉變的過程。的確，根據報導，有的公司在當時甚至完全沒有意識到轉變的幅度，直到事後回顧時，才看清楚轉變有多大。他們透過非革命性的過程，促成了革命性的改變。</p>
+<h3 id="Good-To-Great-IX｜迷思：身處熱門產業"><a href="#Good-To-Great-IX｜迷思：身處熱門產業" class="headerlink" title="Good To Great IX｜迷思：身處熱門產業"></a>Good To Great IX｜迷思：身處熱門產業</h3><p>從優秀到卓越的公司大半並非從事卓越的行業，有些產業甚至狀況很糟。沒有一家公司是搭順風車、在火箭一飛沖天的時候，恰好坐在上面。卓越不是靠環境造成的，卓越多半都是有意識選擇的結果。</p>
+<h2 id="推動從優秀到卓越的核心觀念"><a href="#推動從優秀到卓越的核心觀念" class="headerlink" title="推動從優秀到卓越的核心觀念"></a>推動從優秀到卓越的核心觀念</h2><h3 id="Good-To-Great-X｜第五級領導"><a href="#Good-To-Great-X｜第五級領導" class="headerlink" title="Good To Great X｜第五級領導"></a>Good To Great X｜第五級領導</h3><p>當發現了推動改變所需的領導風格時，感到十分訝異，說得更貼切一點，覺得非常震驚。和鋒芒畢露、身兼媒體寵兒及社會名流的企業領導人比起來，這幾位執行長簡直像外星人。他們通常沉默內斂、不愛出風頭，甚至有點害羞，謙沖為懷的個人特質和不屈不撓的專業堅持齊集於一身。他們的風格比較接近林肯和蘇格拉底，而不像巴頓將軍或凱薩大帝。</p>
+<p>延伸閱讀：<a href="/posts/c3a30c76/">第五級領導</a></p>
+<h3 id="Good-To-Great-XI｜先找對人，再決定要做什麼"><a href="#Good-To-Great-XI｜先找對人，再決定要做什麼" class="headerlink" title="Good To Great XI｜先找對人，再決定要做什麼"></a>Good To Great XI｜先找對人，再決定要做什麼</h3><p>原以為從優秀到卓越的領導人新官上任之初，一定先提出新願景，擬定新策略，結果卻發現他們忙著找到適合的人上車，請不適任的人下車，並且把對的人放在對的位子上，然後才釐清該把車子開往哪個方向。企業界有句老生常談：員工是你最重要的資產。這句話其實說的不對，員工不是你最重要的資產，適合的人才才是你最重要的資產。</p>
+<p>延伸閱讀：<a href="/posts/80fd268d/">第五級領導人：意外的發現</a></p>
+<h3 id="Good-To-Great-XII｜面對殘酷的現實，但絕不喪失信心"><a href="#Good-To-Great-XII｜面對殘酷的現實，但絕不喪失信心" class="headerlink" title="Good To Great XII｜面對殘酷的現實，但絕不喪失信心"></a>Good To Great XII｜面對殘酷的現實，但絕不喪失信心</h3><p>關於如何追求卓越，從當過戰俘的人身上學到的教訓，可能遠勝於討論公司策略的商業書籍所教導的內容。每個從優秀到卓越的公司都抱持所謂的史托克戴爾弔詭，一方面有充分的紀律，勇於面對眼前最殘酷的現實，但同時抱著絕不動搖的堅強信念，不管遭遇多大的橫逆，都相信自己一定能堅持到最後。</p>
+<h3 id="Good-To-Great-XIII｜刺蝟原則"><a href="#Good-To-Great-XIII｜刺蝟原則" class="headerlink" title="Good To Great XIII｜刺蝟原則"></a>Good To Great XIII｜刺蝟原則</h3><p>要從優秀公司蛻變為卓越公司，必須先克服能力的詛咒。只不過因為這是你們的核心事業，不見得表示你們一定做得比別人優秀。如果核心事業無法成為世界頂尖，公司就絕對不可能躍升為卓越企業，因此必須以能反映三個圓圈的交集的簡單概念來取代核心事業這種概念。</p>
+<p>延伸閱讀：<a href="/posts/4836ab41/">刺蝟原則</a></p>
+<h3 id="Good-To-Great-XIV｜強調紀律的文化"><a href="#Good-To-Great-XIV｜強調紀律的文化" class="headerlink" title="Good To Great XIV｜強調紀律的文化"></a>Good To Great XIV｜強調紀律的文化</h3><p>每一家公司都有自己的文化，有些公司則訂下紀律，但在文化中強調紀律的公司寥寥無幾。當員工有紀律的時候，就不再需要層層管轄；當思考有紀律的時候，就不再需要官僚制度的約束；當行動有紀律的時候，就不再需要過多的掌控。結合了強調紀律的文化和創業精神，你就得到了激發卓越績效的神奇力量。</p>
+<p>延伸閱讀：<a href="/posts/6e997221/">強調紀律的文化</a></p>
+<h3 id="Good-To-Great-XV｜以科技為加速器"><a href="#Good-To-Great-XV｜以科技為加速器" class="headerlink" title="Good To Great XV｜以科技為加速器"></a>Good To Great XV｜以科技為加速器</h3><p>對於科技所扮演的角色，從優秀到卓越的公司有著與眾不同的想法。他們從不把科技當成驅動改變的主要力量，弔詭的是，他們往往能開風氣之先，率先應用精選的科技。我們發現，單單科技本身，永遠不是企業卓越或衰敗的主要原因或根源。</p>
+<p>延伸閱讀：<a href="/posts/e6fafc64/">以科技為加速器</a></p>
+<h3 id="Good-To-Great-XVI｜飛輪與命運環路"><a href="#Good-To-Great-XVI｜飛輪與命運環路" class="headerlink" title="Good To Great XVI｜飛輪與命運環路"></a>Good To Great XVI｜飛輪與命運環路</h3><p>發動戲劇性變革和組織重整的人，幾乎無法成功推動優秀公司躍升為卓越公司。無論改革的成果多麼令人刮目相看，從優秀到卓越的蛻變過程絕對不是一蹴可幾。卓越公司不是靠一次決定性的行動、一個偉大的計畫、一個殺手級創新構想、一次好運氣或靈光一閃而造就，相反的，轉變的過程好像無休止地推著巨輪朝一個方向前進，輪子不停轉動，累積的動能愈來愈大，終於在轉折點有所突破，一躍而過。</p>
+<p>延伸閱讀：<a href="/posts/f62cc603/">飛輪與命運環路</a></p>
+]]></content>
+      <categories>
+        <category>GoodToGreat</category>
+      </categories>
+      <tags>
+        <tag>Book</tag>
+        <tag>GoodToGreat</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>捷克 Global Blue 退稅失敗經驗</title>
+    <url>/posts/1c574984/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>捷克 Global Bule Tax Free 退稅 失敗經驗</p>
+<h2 id="Process"><a href="#Process" class="headerlink" title="Process"></a>Process</h2><p>2024&#x2F;06捷克旅行，買當地手工皂牌子滿KC 2000可申請退稅。<br>單子由領隊填寫，回程需過機器及投遞退稅單。<br>回國再一個月後被Global Blue刷卡一筆金額，寫Email詢問後回覆如下:<br>Hi,</p>
+<p>Thank you for contacting Global Blue.</p>
+<p>We have not yet received the receipt of your purchase.</p>
+<p>I’d like to ask you to send the correct original invoice&#x2F;receipt along with a filled-in cover letter(see attached) via post to my attention and to either of the following addresses:</p>
+<p>Standard and registered mail:<br>Attention to:<br>全球 Blue C&#x2F;O [CS Michal, CaseID 01693702]<br>POBOX 363<br>810 00 Bratislava<br>Slovakia</p>
+<p>Courier*:<br>Attention to: Global Blue C&#x2F;O [CS Michal, CaseID 01693702]<br>Mlynske Nivy 55<br>821 09 Bratislava<br>Slovakia</p>
+<p>結論:以後Tax Free刷退信用卡，有可能會碰到退稅單投遞後遺失!<br>必須保留收據再填一次表格郵寄給Global Blue。</p>
+<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="為什麼會被反向扣款？"><a href="#為什麼會被反向扣款？" class="headerlink" title="為什麼會被反向扣款？"></a>為什麼會被反向扣款？</h3><p>選擇「退到信用卡」的退稅，如果 Global Blue 最後沒有收到經過海關驗證的退稅單和收據，就會把已經退給你的金額再從信用卡扣回去。本文遇到的就是這個狀況：退稅單投遞後對方沒有收到，回國一個月後才被扣款。</p>
+<h3 id="避免退稅失敗的做法"><a href="#避免退稅失敗的做法" class="headerlink" title="避免退稅失敗的做法"></a>避免退稅失敗的做法</h3><ol>
+<li><strong>退稅單要蓋章或驗證</strong>：離開歐盟的最後一站，要先讓海關驗證退稅單（依機場不同，可能是人工蓋章或使用電子驗證機器），再投遞或交給退稅櫃檯。</li>
+<li><strong>投遞前全部拍照</strong>：退稅單、購物收據、海關驗證紀錄都拍照留存，萬一遺失才有證明。</li>
+<li><strong>收據正本要保管好</strong>：像本文的情況，Global Blue 要求寄回收據正本，所以收據不要隨手丟掉。</li>
+<li><strong>回國後追蹤進度</strong>：可以用退稅單上的編號，到 Global Blue 官網查詢退稅進度，發現異常盡早聯繫。</li>
+<li><strong>補寄文件用掛號或快遞</strong>：依對方信件指示的地址寄送，保留寄件證明。</li>
+</ol>
+<p>退稅門檻、驗證方式與處理流程會依國家和時間調整，出發前請以 Global Blue 官網和當地海關的公告為準。</p>
+<p>後續處理經過：<a href="/posts/888141f3/">捷克 Global Blue 退稅失敗後續</a></p>
+]]></content>
+      <categories>
+        <category>Travel</category>
+      </categories>
+      <tags>
+        <tag>TaxFree</tag>
+        <tag>GlobalBlue</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>如何選擇登山包容量</title>
     <url>/posts/88cc88e7/</url>
     <content><![CDATA[<span id="more"></span>
@@ -2698,29 +2896,6 @@
       </categories>
       <tags>
         <tag>BackPack</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>如何在馬尼拉辦 Globe 門號及網路</title>
-    <url>/posts/54c5a15/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇介紹如何在馬尼拉辦Globe門號及網路。</p>
-<h2 id="馬尼拉機場"><a href="#馬尼拉機場" class="headerlink" title="馬尼拉機場"></a>馬尼拉機場</h2><p>T3販售點最低資費是1000 peso，流量20幾G。通常短期旅遊用不到這麼多流量，資費太高不符需求。</p>
-<h2 id="馬尼拉市區"><a href="#馬尼拉市區" class="headerlink" title="馬尼拉市區"></a>馬尼拉市區</h2><p>LAWSON跟店員買Sim Card 50 peso，下載Globe One註冊帳號，即可開通儲值使用。</p>
-<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="菲律賓-SIM-卡需要實名登記"><a href="#菲律賓-SIM-卡需要實名登記" class="headerlink" title="菲律賓 SIM 卡需要實名登記"></a>菲律賓 SIM 卡需要實名登記</h3><p>菲律賓自 2022 年起實施 SIM 卡實名登記制度，買了新的 SIM 卡之後，需要在一定期限內完成登記，否則門號會被停用。外國旅客通常需要準備護照，以及在菲律賓的住宿地址等資料，可以透過 Globe 的官方網站或 APP 完成登記。</p>
-<h3 id="其他選擇"><a href="#其他選擇" class="headerlink" title="其他選擇"></a>其他選擇</h3><ul>
-<li><strong>eSIM</strong>：如果手機支援 eSIM，可以出發前在網路上購買旅遊 eSIM，落地開機就能上網，不用另外換卡。</li>
-<li><strong>國際漫遊</strong>：短天數的旅行，也可以比較台灣電信公司的漫遊方案。</li>
-</ul>
-<p>各方案的價格與流量會經常調整，請以 Globe 官方公告為準。</p>
-]]></content>
-      <categories>
-        <category>Travel</category>
-      </categories>
-      <tags>
-        <tag>Globe</tag>
-        <tag>Manila</tag>
-        <tag>SimCard</tag>
       </tags>
   </entry>
   <entry>
@@ -2762,133 +2937,6 @@
       </tags>
   </entry>
   <entry>
-    <title>《從0到1》創業思維讀後心得</title>
-    <url>/posts/78e40a6a/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>從0到1的創業思維 讀後心得</p>
-<p>經營企業和做生意的差別是企業必須要有願景和目標，<br>CEO要的不是在單個專業領域很強的人，而是要各領域都懂的通才，整合能力很強。<br>組織層級越高的職位，學習力必須要更強。<br>建議創業要找大企業因看不到需求而不做的事業，並做出與其它人的差異化，這就是好的開局選擇。<br>有感的是企業如何保持成熟期還能創新自身產品的競爭力，<br>保持第二曲線讓企業不進入衰退期是這本書給我最好的反思。</p>
-]]></content>
-      <categories>
-        <category>Book</category>
-      </categories>
-      <tags>
-        <tag>Book</tag>
-        <tag>Thoughts</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>從A到A+ Good To Great 讀書筆記總整理</title>
-    <url>/posts/8555e8a7/</url>
-    <content><![CDATA[<p>這篇把《從A到A+》（Good to Great）的 16 則讀書筆記整理在一起。前九則是研究中發現「不是」讓公司從優秀變卓越的因素，後七則是真正推動轉變的核心觀念。</p>
-<span id="more"></span>
-
-<h2 id="不是讓公司變卓越的九個迷思"><a href="#不是讓公司變卓越的九個迷思" class="headerlink" title="不是讓公司變卓越的九個迷思"></a>不是讓公司變卓越的九個迷思</h2><h3 id="Good-To-Great-I｜迷思：空降的企業明星"><a href="#Good-To-Great-I｜迷思：空降的企業明星" class="headerlink" title="Good To Great I｜迷思：空降的企業明星"></a>Good To Great I｜迷思：空降的企業明星</h3><p>空降的企業明星不能領導公司從優秀變成卓越，十一家從優秀到卓越的公司中，有十家公司的執行長都是經由內部升遷而坐上這個位子，反之，對照公司選用空降部隊擔任執行長的頻率則有六倍之多。</p>
-<h3 id="Good-To-Great-II｜迷思：主管的酬勞"><a href="#Good-To-Great-II｜迷思：主管的酬勞" class="headerlink" title="Good To Great II｜迷思：主管的酬勞"></a>Good To Great II｜迷思：主管的酬勞</h3><p>經發現主管酬勞多寡和優秀公司變得卓越沒有系統化的關聯。數據並不支持業界流行的看法：高階主管的薪酬結構是促使公司提升績效的主要驅動力。</p>
-<h3 id="Good-To-Great-III｜迷思：策略規劃"><a href="#Good-To-Great-III｜迷思：策略規劃" class="headerlink" title="Good To Great III｜迷思：策略規劃"></a>Good To Great III｜迷思：策略規劃</h3><p>從優秀到卓越的公司和對照公司在策略上並無太大差異。兩組公司都有清楚的策略，沒有證據顯示從優秀到卓越的公司，比對照公司花更多時間在長程的策略規劃上。</p>
-<h3 id="Good-To-Great-IV｜迷思：只專注在變卓越"><a href="#Good-To-Great-IV｜迷思：只專注在變卓越" class="headerlink" title="Good To Great IV｜迷思：只專注在變卓越"></a>Good To Great IV｜迷思：只專注在變卓越</h3><p>從優秀到卓越的公司並沒有把焦點全放在如何成為一家卓越的公司；他們也花時間思考應該做什麼事，以及應該停止做哪些事。</p>
-<h3 id="Good-To-Great-V｜迷思：科技帶動變遷"><a href="#Good-To-Great-V｜迷思：科技帶動變遷" class="headerlink" title="Good To Great V｜迷思：科技帶動變遷"></a>Good To Great V｜迷思：科技帶動變遷</h3><p>科技帶動的變遷無法引爆從優秀到卓越的轉變過程。科技能加速改變，但是單憑科技本身，無法引發改變。</p>
-<h3 id="Good-To-Great-VI｜迷思：併購"><a href="#Good-To-Great-VI｜迷思：併購" class="headerlink" title="Good To Great VI｜迷思：併購"></a>Good To Great VI｜迷思：併購</h3><p>併購無法帶動從優秀到卓越的轉變；兩家平庸的大企業聯姻之後，仍然無法變成一家卓越公司。</p>
-<h3 id="Good-To-Great-VII｜迷思：管理變革與激勵員工"><a href="#Good-To-Great-VII｜迷思：管理變革與激勵員工" class="headerlink" title="Good To Great VII｜迷思：管理變革與激勵員工"></a>Good To Great VII｜迷思：管理變革與激勵員工</h3><p>從優秀到卓越的公司不怎麼在意管理變動、激勵員工，或營造團結的氣氛。當具備了充分條件時，忠誠、團結、激勵和改變的問題都不再是問題。</p>
-<h3 id="Good-To-Great-VIII｜迷思：轉型口號與活動"><a href="#Good-To-Great-VIII｜迷思：轉型口號與活動" class="headerlink" title="Good To Great VIII｜迷思：轉型口號與活動"></a>Good To Great VIII｜迷思：轉型口號與活動</h3><p>從優秀到卓越的公司不會特別取個名子或舉辦活動來象徵轉變的過程。的確，根據報導，有的公司在當時甚至完全沒有意識到轉變的幅度，直到事後回顧時，才看清楚轉變有多大。他們透過非革命性的過程，促成了革命性的改變。</p>
-<h3 id="Good-To-Great-IX｜迷思：身處熱門產業"><a href="#Good-To-Great-IX｜迷思：身處熱門產業" class="headerlink" title="Good To Great IX｜迷思：身處熱門產業"></a>Good To Great IX｜迷思：身處熱門產業</h3><p>從優秀到卓越的公司大半並非從事卓越的行業，有些產業甚至狀況很糟。沒有一家公司是搭順風車、在火箭一飛沖天的時候，恰好坐在上面。卓越不是靠環境造成的，卓越多半都是有意識選擇的結果。</p>
-<h2 id="推動從優秀到卓越的核心觀念"><a href="#推動從優秀到卓越的核心觀念" class="headerlink" title="推動從優秀到卓越的核心觀念"></a>推動從優秀到卓越的核心觀念</h2><h3 id="Good-To-Great-X｜第五級領導"><a href="#Good-To-Great-X｜第五級領導" class="headerlink" title="Good To Great X｜第五級領導"></a>Good To Great X｜第五級領導</h3><p>當發現了推動改變所需的領導風格時，感到十分訝異，說得更貼切一點，覺得非常震驚。和鋒芒畢露、身兼媒體寵兒及社會名流的企業領導人比起來，這幾位執行長簡直像外星人。他們通常沉默內斂、不愛出風頭，甚至有點害羞，謙沖為懷的個人特質和不屈不撓的專業堅持齊集於一身。他們的風格比較接近林肯和蘇格拉底，而不像巴頓將軍或凱薩大帝。</p>
-<p>延伸閱讀：<a href="/posts/c3a30c76/">第五級領導</a></p>
-<h3 id="Good-To-Great-XI｜先找對人，再決定要做什麼"><a href="#Good-To-Great-XI｜先找對人，再決定要做什麼" class="headerlink" title="Good To Great XI｜先找對人，再決定要做什麼"></a>Good To Great XI｜先找對人，再決定要做什麼</h3><p>原以為從優秀到卓越的領導人新官上任之初，一定先提出新願景，擬定新策略，結果卻發現他們忙著找到適合的人上車，請不適任的人下車，並且把對的人放在對的位子上，然後才釐清該把車子開往哪個方向。企業界有句老生常談：員工是你最重要的資產。這句話其實說的不對，員工不是你最重要的資產，適合的人才才是你最重要的資產。</p>
-<p>延伸閱讀：<a href="/posts/80fd268d/">第五級領導人：意外的發現</a></p>
-<h3 id="Good-To-Great-XII｜面對殘酷的現實，但絕不喪失信心"><a href="#Good-To-Great-XII｜面對殘酷的現實，但絕不喪失信心" class="headerlink" title="Good To Great XII｜面對殘酷的現實，但絕不喪失信心"></a>Good To Great XII｜面對殘酷的現實，但絕不喪失信心</h3><p>關於如何追求卓越，從當過戰俘的人身上學到的教訓，可能遠勝於討論公司策略的商業書籍所教導的內容。每個從優秀到卓越的公司都抱持所謂的史托克戴爾弔詭，一方面有充分的紀律，勇於面對眼前最殘酷的現實，但同時抱著絕不動搖的堅強信念，不管遭遇多大的橫逆，都相信自己一定能堅持到最後。</p>
-<h3 id="Good-To-Great-XIII｜刺蝟原則"><a href="#Good-To-Great-XIII｜刺蝟原則" class="headerlink" title="Good To Great XIII｜刺蝟原則"></a>Good To Great XIII｜刺蝟原則</h3><p>要從優秀公司蛻變為卓越公司，必須先克服能力的詛咒。只不過因為這是你們的核心事業，不見得表示你們一定做得比別人優秀。如果核心事業無法成為世界頂尖，公司就絕對不可能躍升為卓越企業，因此必須以能反映三個圓圈的交集的簡單概念來取代核心事業這種概念。</p>
-<p>延伸閱讀：<a href="/posts/4836ab41/">刺蝟原則</a></p>
-<h3 id="Good-To-Great-XIV｜強調紀律的文化"><a href="#Good-To-Great-XIV｜強調紀律的文化" class="headerlink" title="Good To Great XIV｜強調紀律的文化"></a>Good To Great XIV｜強調紀律的文化</h3><p>每一家公司都有自己的文化，有些公司則訂下紀律，但在文化中強調紀律的公司寥寥無幾。當員工有紀律的時候，就不再需要層層管轄；當思考有紀律的時候，就不再需要官僚制度的約束；當行動有紀律的時候，就不再需要過多的掌控。結合了強調紀律的文化和創業精神，你就得到了激發卓越績效的神奇力量。</p>
-<p>延伸閱讀：<a href="/posts/6e997221/">強調紀律的文化</a></p>
-<h3 id="Good-To-Great-XV｜以科技為加速器"><a href="#Good-To-Great-XV｜以科技為加速器" class="headerlink" title="Good To Great XV｜以科技為加速器"></a>Good To Great XV｜以科技為加速器</h3><p>對於科技所扮演的角色，從優秀到卓越的公司有著與眾不同的想法。他們從不把科技當成驅動改變的主要力量，弔詭的是，他們往往能開風氣之先，率先應用精選的科技。我們發現，單單科技本身，永遠不是企業卓越或衰敗的主要原因或根源。</p>
-<p>延伸閱讀：<a href="/posts/e6fafc64/">以科技為加速器</a></p>
-<h3 id="Good-To-Great-XVI｜飛輪與命運環路"><a href="#Good-To-Great-XVI｜飛輪與命運環路" class="headerlink" title="Good To Great XVI｜飛輪與命運環路"></a>Good To Great XVI｜飛輪與命運環路</h3><p>發動戲劇性變革和組織重整的人，幾乎無法成功推動優秀公司躍升為卓越公司。無論改革的成果多麼令人刮目相看，從優秀到卓越的蛻變過程絕對不是一蹴可幾。卓越公司不是靠一次決定性的行動、一個偉大的計畫、一個殺手級創新構想、一次好運氣或靈光一閃而造就，相反的，轉變的過程好像無休止地推著巨輪朝一個方向前進，輪子不停轉動，累積的動能愈來愈大，終於在轉折點有所突破，一躍而過。</p>
-<p>延伸閱讀：<a href="/posts/f62cc603/">飛輪與命運環路</a></p>
-]]></content>
-      <categories>
-        <category>GoodToGreat</category>
-      </categories>
-      <tags>
-        <tag>Book</tag>
-        <tag>GoodToGreat</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>捷克 Global Blue 退稅失敗後續</title>
-    <url>/posts/888141f3/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>捷克 Global Bule Tax Free 退稅 失敗後續</p>
-<h2 id="Process"><a href="#Process" class="headerlink" title="Process"></a>Process</h2><p>繼上一篇<br><a href="https://davidchenlab.com/posts/1c574984/#more">https://davidchenlab.com/posts/1c574984/#more</a><br>告知對方收據不見了~</p>
-<p>對方回覆:<br>Hi, </p>
-<p>Thank you for your email </p>
-<p>In this case, I suggest contacting the shop directly and asking them to reissue an original receipt.<br>Once it’s issued, the shop needs to send the original receipt along with a filled-in cover letter(see attached) via post to the address mentioned in my previous email </p>
-<p>Note that envelopes sent via standard mail are untraceable. For faster delivery and tracking purposes of your documents, you may ask the shop to use registered mail or courier. </p>
-<p>As soon as we get the requested documents, your refund will be processed accordingly. </p>
-<p>An approved Czech Republic form is valid for 6 months </p>
-<p>Thank you for understanding</p>
-<p>結論:原收據遺失需聯絡當初的店家要求將原收據及填上附件表格後再郵寄或掛號給Global Blue才能進行退款流程。<br>時效在六個月內 :(</p>
-]]></content>
-      <categories>
-        <category>Travel</category>
-      </categories>
-      <tags>
-        <tag>TaxFree</tag>
-        <tag>GlobalBlue</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>捷克 Global Blue 退稅失敗經驗</title>
-    <url>/posts/1c574984/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>捷克 Global Bule Tax Free 退稅 失敗經驗</p>
-<h2 id="Process"><a href="#Process" class="headerlink" title="Process"></a>Process</h2><p>2024&#x2F;06捷克旅行，買當地手工皂牌子滿KC 2000可申請退稅。<br>單子由領隊填寫，回程需過機器及投遞退稅單。<br>回國再一個月後被Global Blue刷卡一筆金額，寫Email詢問後回覆如下:<br>Hi,</p>
-<p>Thank you for contacting Global Blue.</p>
-<p>We have not yet received the receipt of your purchase.</p>
-<p>I’d like to ask you to send the correct original invoice&#x2F;receipt along with a filled-in cover letter(see attached) via post to my attention and to either of the following addresses:</p>
-<p>Standard and registered mail:<br>Attention to:<br>全球 Blue C&#x2F;O [CS Michal, CaseID 01693702]<br>POBOX 363<br>810 00 Bratislava<br>Slovakia</p>
-<p>Courier*:<br>Attention to: Global Blue C&#x2F;O [CS Michal, CaseID 01693702]<br>Mlynske Nivy 55<br>821 09 Bratislava<br>Slovakia</p>
-<p>結論:以後Tax Free刷退信用卡，有可能會碰到退稅單投遞後遺失!<br>必須保留收據再填一次表格郵寄給Global Blue。</p>
-<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="為什麼會被反向扣款？"><a href="#為什麼會被反向扣款？" class="headerlink" title="為什麼會被反向扣款？"></a>為什麼會被反向扣款？</h3><p>選擇「退到信用卡」的退稅，如果 Global Blue 最後沒有收到經過海關驗證的退稅單和收據，就會把已經退給你的金額再從信用卡扣回去。本文遇到的就是這個狀況：退稅單投遞後對方沒有收到，回國一個月後才被扣款。</p>
-<h3 id="避免退稅失敗的做法"><a href="#避免退稅失敗的做法" class="headerlink" title="避免退稅失敗的做法"></a>避免退稅失敗的做法</h3><ol>
-<li><strong>退稅單要蓋章或驗證</strong>：離開歐盟的最後一站，要先讓海關驗證退稅單（依機場不同，可能是人工蓋章或使用電子驗證機器），再投遞或交給退稅櫃檯。</li>
-<li><strong>投遞前全部拍照</strong>：退稅單、購物收據、海關驗證紀錄都拍照留存，萬一遺失才有證明。</li>
-<li><strong>收據正本要保管好</strong>：像本文的情況，Global Blue 要求寄回收據正本，所以收據不要隨手丟掉。</li>
-<li><strong>回國後追蹤進度</strong>：可以用退稅單上的編號，到 Global Blue 官網查詢退稅進度，發現異常盡早聯繫。</li>
-<li><strong>補寄文件用掛號或快遞</strong>：依對方信件指示的地址寄送，保留寄件證明。</li>
-</ol>
-<p>退稅門檻、驗證方式與處理流程會依國家和時間調整，出發前請以 Global Blue 官網和當地海關的公告為準。</p>
-<p>後續處理經過：<a href="/posts/888141f3/">捷克 Global Blue 退稅失敗後續</a></p>
-]]></content>
-      <categories>
-        <category>Travel</category>
-      </categories>
-      <tags>
-        <tag>TaxFree</tag>
-        <tag>GlobalBlue</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>推薦 黏塑膠 黏著劑</title>
-    <url>/posts/c19426bb/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇推薦黏塑膠黏著劑。</p>
-<h3 id="過程"><a href="#過程" class="headerlink" title="過程"></a>過程</h3><p>有黏塑膠與塑膠間的需求，原本是用快乾黏。但撐不久~後來在找有沒有其它能黏更牢靠的黏著劑。聽說速利康和AB膠都可以，振宇五金買的AB膠。需將A膠和B膠混合，因很快就黏固所以要趁還有黏性時，將兩者用AB膠固定黏起來，並放置24小時。</p>
-<h2 id="補充說明：讓-AB-膠黏得更牢"><a href="#補充說明：讓-AB-膠黏得更牢" class="headerlink" title="補充說明：讓 AB 膠黏得更牢"></a>補充說明：讓 AB 膠黏得更牢</h2><ul>
-<li><strong>先清潔表面</strong>：把要黏合的地方擦乾淨，去除油污和灰塵。表面太光滑時，可以用砂紙稍微磨粗，增加接觸面積。</li>
-<li><strong>照比例混合</strong>：大部分 AB 膠是 A、B 兩劑 1:1 混合，要攪拌均勻，比例不對會影響硬化效果。</li>
-<li><strong>注意工作時間</strong>：有些 AB 膠幾分鐘就開始硬化，有些需要較長時間，購買時可以看包裝上的說明，挑選適合的類型。</li>
-<li><strong>保持通風</strong>：使用時注意通風，避免皮膚直接接觸。</li>
-</ul>
-<h3 id="有些塑膠特別難黏"><a href="#有些塑膠特別難黏" class="headerlink" title="有些塑膠特別難黏"></a>有些塑膠特別難黏</h3><p>PE（聚乙烯）和 PP（聚丙烯）這兩種塑膠表面很難附著，一般的快乾膠和 AB 膠效果都不好。可以先看看塑膠製品上的回收標誌，如果是 PE 或 PP，建議找專門標示可黏 PE、PP 的黏著劑。</p>
-]]></content>
-      <categories>
-        <category>Life</category>
-      </categories>
-      <tags>
-        <tag>Adhesive</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>新加坡航空官網 刷卡幣別 注意事項</title>
     <url>/posts/c52c2f19/</url>
     <content><![CDATA[<span id="more"></span>
@@ -2912,27 +2960,6 @@
       </tags>
   </entry>
   <entry>
-    <title>推薦咖啡豆保存方式</title>
-    <url>/posts/9e2e358a/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇介紹推薦咖啡豆保存方式。</p>
-<h2 id="保存方式"><a href="#保存方式" class="headerlink" title="保存方式:"></a>保存方式:</h2><p>一般保存的方式是用咖啡豆密封罐保存在陰涼、通風、沒有陽光的地方。</p>
-<p>但往往咖啡豆放久會出油，導致風味不佳。</p>
-<p>這邊推薦的咖啡豆保存方式是放冰箱冷凍庫保存，有一篇論文研究提到如下。</p>
-<p>針對冷凍咖啡豆和保存豆香關係的論文。這是由美國賓州州立大學農業科學院一個大四生柯特（Andrew Cotter）所做的實驗，研究方法嚴謹，數據分析高竿（高科技儀器都用上了），統計比對清楚明瞭。</p>
-<p>他把實驗分成兩部份。首先，他做了六種咖啡樣本的化學分析，分別是淺度城市烘焙豆和深度維也納式烘焙豆，再區分為剛出爐、冷凍9週及置放常溫九週，即兩種深淺不同的咖啡豆，搭配3種不同溫度條件所構成的六種咖啡樣本。</p>
-<p>實驗的關鍵是如何找到咖啡留香的化學成份，柯特利用氣相層析質譜分析法進行篩檢，從中找出帶有咖啡香味的分子，然後比較六種咖啡樣本，在烘焙程度、儲存時間和儲存溫度的不同條件下，哪一種樣本最能保留風味？結果顯示城市烘焙豆，冷凍和常溫並沒有留香分子數的差別，但維也納式烘焙豆，冷凍確實可以有效留香。</p>
-<p>這個化學檢驗的結果，和實際品嚐的結果是否一致呢？柯特找來48位咖啡饕客，實際聞聞六種樣本豆煮出來的咖啡，比對的結果完全相同。食品公司對這個研究大為激賞，提供柯特獎學金，保送他到美國加州大學戴維斯分校（擁有全世界最有名的農學院）攻讀食品科學博士學位。</p>
-<p>有科學的實驗論證下，推薦大家把咖啡豆放冰箱冷凍保存會比放在陰涼、通風、沒有陽光的地方會更佳</p>
-]]></content>
-      <categories>
-        <category>Coffee</category>
-      </categories>
-      <tags>
-        <tag>Coffee</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>旅平險身故繼承人</title>
     <url>/posts/c617a7ad/</url>
     <content><![CDATA[<span id="more"></span>
@@ -2952,6 +2979,27 @@
       </categories>
       <tags>
         <tag>Insurance</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>推薦咖啡豆保存方式</title>
+    <url>/posts/9e2e358a/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>這篇介紹推薦咖啡豆保存方式。</p>
+<h2 id="保存方式"><a href="#保存方式" class="headerlink" title="保存方式:"></a>保存方式:</h2><p>一般保存的方式是用咖啡豆密封罐保存在陰涼、通風、沒有陽光的地方。</p>
+<p>但往往咖啡豆放久會出油，導致風味不佳。</p>
+<p>這邊推薦的咖啡豆保存方式是放冰箱冷凍庫保存，有一篇論文研究提到如下。</p>
+<p>針對冷凍咖啡豆和保存豆香關係的論文。這是由美國賓州州立大學農業科學院一個大四生柯特（Andrew Cotter）所做的實驗，研究方法嚴謹，數據分析高竿（高科技儀器都用上了），統計比對清楚明瞭。</p>
+<p>他把實驗分成兩部份。首先，他做了六種咖啡樣本的化學分析，分別是淺度城市烘焙豆和深度維也納式烘焙豆，再區分為剛出爐、冷凍9週及置放常溫九週，即兩種深淺不同的咖啡豆，搭配3種不同溫度條件所構成的六種咖啡樣本。</p>
+<p>實驗的關鍵是如何找到咖啡留香的化學成份，柯特利用氣相層析質譜分析法進行篩檢，從中找出帶有咖啡香味的分子，然後比較六種咖啡樣本，在烘焙程度、儲存時間和儲存溫度的不同條件下，哪一種樣本最能保留風味？結果顯示城市烘焙豆，冷凍和常溫並沒有留香分子數的差別，但維也納式烘焙豆，冷凍確實可以有效留香。</p>
+<p>這個化學檢驗的結果，和實際品嚐的結果是否一致呢？柯特找來48位咖啡饕客，實際聞聞六種樣本豆煮出來的咖啡，比對的結果完全相同。食品公司對這個研究大為激賞，提供柯特獎學金，保送他到美國加州大學戴維斯分校（擁有全世界最有名的農學院）攻讀食品科學博士學位。</p>
+<p>有科學的實驗論證下，推薦大家把咖啡豆放冰箱冷凍保存會比放在陰涼、通風、沒有陽光的地方會更佳</p>
+]]></content>
+      <categories>
+        <category>Coffee</category>
+      </categories>
+      <tags>
+        <tag>Coffee</tag>
       </tags>
   </entry>
   <entry>
@@ -3032,6 +3080,27 @@
       </tags>
   </entry>
   <entry>
+    <title>推薦 黏塑膠 黏著劑</title>
+    <url>/posts/c19426bb/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>這篇推薦黏塑膠黏著劑。</p>
+<h3 id="過程"><a href="#過程" class="headerlink" title="過程"></a>過程</h3><p>有黏塑膠與塑膠間的需求，原本是用快乾黏。但撐不久~後來在找有沒有其它能黏更牢靠的黏著劑。聽說速利康和AB膠都可以，振宇五金買的AB膠。需將A膠和B膠混合，因很快就黏固所以要趁還有黏性時，將兩者用AB膠固定黏起來，並放置24小時。</p>
+<h2 id="補充說明：讓-AB-膠黏得更牢"><a href="#補充說明：讓-AB-膠黏得更牢" class="headerlink" title="補充說明：讓 AB 膠黏得更牢"></a>補充說明：讓 AB 膠黏得更牢</h2><ul>
+<li><strong>先清潔表面</strong>：把要黏合的地方擦乾淨，去除油污和灰塵。表面太光滑時，可以用砂紙稍微磨粗，增加接觸面積。</li>
+<li><strong>照比例混合</strong>：大部分 AB 膠是 A、B 兩劑 1:1 混合，要攪拌均勻，比例不對會影響硬化效果。</li>
+<li><strong>注意工作時間</strong>：有些 AB 膠幾分鐘就開始硬化，有些需要較長時間，購買時可以看包裝上的說明，挑選適合的類型。</li>
+<li><strong>保持通風</strong>：使用時注意通風，避免皮膚直接接觸。</li>
+</ul>
+<h3 id="有些塑膠特別難黏"><a href="#有些塑膠特別難黏" class="headerlink" title="有些塑膠特別難黏"></a>有些塑膠特別難黏</h3><p>PE（聚乙烯）和 PP（聚丙烯）這兩種塑膠表面很難附著，一般的快乾膠和 AB 膠效果都不好。可以先看看塑膠製品上的回收標誌，如果是 PE 或 PP，建議找專門標示可黏 PE、PP 的黏著劑。</p>
+]]></content>
+      <categories>
+        <category>Life</category>
+      </categories>
+      <tags>
+        <tag>Adhesive</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>沙發 選購心得</title>
     <url>/posts/a742fa52/</url>
     <content><![CDATA[<span id="more"></span>
@@ -3047,81 +3116,6 @@
       <tags>
         <tag>Sofa</tag>
         <tag>Home</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>桌電檢測</title>
-    <url>/posts/9541a16a/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇介紹桌電檢測。</p>
-<h3 id="發生過程與檢測"><a href="#發生過程與檢測" class="headerlink" title="發生過程與檢測"></a>發生過程與檢測</h3><p>某天早上發現桌電關機並聞到燒焦味<br>重新開機但桌電無反應 主機板開始閃紅燈<br>代表電源供應器沒有掛掉(但不確定功能正不正常)<br>開始拔顯示卡 記憶體 硬碟，將主機板上排線全部拔掉重新插一次，仍然還是無法開機。<br>研判主機板或電源供應器故障，如果手邊有電源供應器就可以交叉測試來確定是不是主機板掛了。</p>
-]]></content>
-      <categories>
-        <category>Hardware</category>
-      </categories>
-      <tags>
-        <tag>PersonalComputer</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>泡湯地點推薦</title>
-    <url>/posts/5f25ee2c/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇介紹泡湯地點推薦。</p>
-<h3 id="地點推薦"><a href="#地點推薦" class="headerlink" title="地點推薦"></a>地點推薦</h3><p><strong>北投</strong></p>
-<p>皇池溫泉御膳館<br>地址:112台北市北投區行義路402巷42-1號<br>半露天，需自備毛巾，泡湯時間較短<br>1~5顆星，推薦3.8顆星</p>
-<p><strong>陽明山</strong></p>
-<p>馬槽花藝村<br>地址:111台北市士林區竹子湖路251巷20號<br>半露天，需自備毛巾，泡湯一小時<br>1~5顆星，推薦4.1顆星</p>
-<h2 id="補充說明：泡湯小叮嚀"><a href="#補充說明：泡湯小叮嚀" class="headerlink" title="補充說明：泡湯小叮嚀"></a>補充說明：泡湯小叮嚀</h2><ul>
-<li><strong>先淋浴再入池</strong>：進入湯池前先把身體沖洗乾淨，是基本的泡湯禮儀。</li>
-<li><strong>不要泡太久</strong>：每次泡 10 到 15 分鐘就起來休息一下，避免頭暈或脫水。</li>
-<li><strong>記得補充水分</strong>：泡湯會大量流汗，泡完要多喝水。</li>
-<li><strong>避免空腹或剛吃飽</strong>：空腹泡湯容易頭暈，剛吃飽也不建議馬上泡。</li>
-<li><strong>特殊族群要注意</strong>：有心血管疾病、高血壓或孕婦，泡湯前最好先詢問醫師的建議，並避免水溫過高。</li>
-</ul>
-<p>營業時間與價格可能會調整，出發前建議先打電話或查詢官方資訊確認。</p>
-]]></content>
-      <categories>
-        <category>Travel</category>
-      </categories>
-      <tags>
-        <tag>Onsen</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>泰國旅遊簽證開戶被拒的過程</title>
-    <url>/posts/58457369/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>泰國 旅遊簽證 開戶被 拒絕過程</p>
-<h2 id="Process"><a href="#Process" class="headerlink" title="Process"></a>Process</h2><p>2024&#x2F;04去泰國曼谷試著用旅遊簽證開Saving account。去了盤谷銀行總行及對面的開泰銀行分行，都被告知旅遊簽證無法開戶，只有學生簽證、工作簽證、菁英簽證以上才能開戶。</p>
-<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="為什麼旅遊簽證很難開戶？"><a href="#為什麼旅遊簽證很難開戶？" class="headerlink" title="為什麼旅遊簽證很難開戶？"></a>為什麼旅遊簽證很難開戶？</h3><p>泰國的銀行為了防範洗錢與詐騙，對外國人開戶的審核越來越嚴格。一般來說，銀行會希望看到申請人和泰國有長期的連結，例如工作證、學生簽證、長期居留簽證，或是當地的住址證明。</p>
-<h3 id="出發前可以先做的事"><a href="#出發前可以先做的事" class="headerlink" title="出發前可以先做的事"></a>出發前可以先做的事</h3><ul>
-<li><strong>先打電話或寫信詢問</strong>：每家銀行、甚至每家分行的規定都可能不同，先問清楚需要哪些文件。</li>
-<li><strong>評估是否真的需要當地帳戶</strong>：如果只是旅遊或短期停留，用海外提款免手續費的金融卡，或在當地直接刷卡，通常就足夠了。</li>
-</ul>
-<p>實際規定會隨銀行政策調整，請以銀行最新說明為準。</p>
-]]></content>
-      <categories>
-        <category>Travel</category>
-      </categories>
-      <tags>
-        <tag>OpenSavingAccount</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>測試 有條件式 線上申請 護照系統</title>
-    <url>/posts/9701d302/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>測試 有條件式 線上申請 護照系統</p>
-<h2 id="Process"><a href="#Process" class="headerlink" title="Process"></a>Process</h2><p>網站:<span class="exturl" data-url="aHR0cHM6Ly9lcGFzcy5ib2NhLmdvdi50dy9EZWZhdWx0Lmh0bWw=">https://epass.boca.gov.tw/Default.html<i class="fa fa-external-link-alt"></i></span></p>
-<p>測試即將到期六個月內，是否能用此系統申請護照。<br>在第三步驟，連線至MyData平臺時，出現以下訊息</p>
-<p>2024-09-05 07:31 已於MyData平臺取得資料<br>很抱歉，您的資格不符<br>請參考國內申辦護照相關資訊辦理送件<br>所持護照未逾期<br>如有任何疑問，請洽客服專線：(02)2343-3100，服務時間為週一至週五 上午08:30-下午17:00(週六、週日及國定假日不上班)。</p>
-]]></content>
-      <categories>
-        <category>Travel</category>
-      </categories>
-      <tags>
-        <tag>Passport</tag>
       </tags>
   </entry>
   <entry>
@@ -3234,6 +3228,74 @@
       </tags>
   </entry>
   <entry>
+    <title>《無路之路》讀後心得</title>
+    <url>/posts/f89986b2/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>無路之路 讀後心得</p>
+<p>作者一開始追求預設之路，朝著學業 ，工作一路往上爬。工作十年後開始覺得職業倦怠，開始問自己每分每秒投入在工作上在這一生是值得的嗎？<br>答案是不值得！</p>
+<p>工作若找到是自己熱情所在且可持續一生的事業，是這本書一直傳達的觀念和價值觀。<br>傾聽自己內在的聲音，先行動後學習。</p>
+<p>禮物經濟是一個慷慨的價值觀，當別人有需要幫助時伸出援手，打破只能捐給公益團體的概念，援助真正有需要的人，打破現代預設思維的方式。<br>將重新打開對世界的好奇心、創造力，人與人之間的真實連結。</p>
+<p>本書分享十點值得思考總結<br>1.質疑預設<br>2.反省深思<br>3.釐清你可以貢獻什麼<br>4.停下腳步，與工作脫鉤<br>5.去交朋友<br>6.去創作<br>7.慷慨贈與<br>8.勇於實驗<br>9.堅持投入<br>10.要有耐心</p>
+]]></content>
+      <categories>
+        <category>Book</category>
+      </categories>
+      <tags>
+        <tag>Book</tag>
+        <tag>Thoughts</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>泰國旅遊簽證開戶被拒的過程</title>
+    <url>/posts/58457369/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>泰國 旅遊簽證 開戶被 拒絕過程</p>
+<h2 id="Process"><a href="#Process" class="headerlink" title="Process"></a>Process</h2><p>2024&#x2F;04去泰國曼谷試著用旅遊簽證開Saving account。去了盤谷銀行總行及對面的開泰銀行分行，都被告知旅遊簽證無法開戶，只有學生簽證、工作簽證、菁英簽證以上才能開戶。</p>
+<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="為什麼旅遊簽證很難開戶？"><a href="#為什麼旅遊簽證很難開戶？" class="headerlink" title="為什麼旅遊簽證很難開戶？"></a>為什麼旅遊簽證很難開戶？</h3><p>泰國的銀行為了防範洗錢與詐騙，對外國人開戶的審核越來越嚴格。一般來說，銀行會希望看到申請人和泰國有長期的連結，例如工作證、學生簽證、長期居留簽證，或是當地的住址證明。</p>
+<h3 id="出發前可以先做的事"><a href="#出發前可以先做的事" class="headerlink" title="出發前可以先做的事"></a>出發前可以先做的事</h3><ul>
+<li><strong>先打電話或寫信詢問</strong>：每家銀行、甚至每家分行的規定都可能不同，先問清楚需要哪些文件。</li>
+<li><strong>評估是否真的需要當地帳戶</strong>：如果只是旅遊或短期停留，用海外提款免手續費的金融卡，或在當地直接刷卡，通常就足夠了。</li>
+</ul>
+<p>實際規定會隨銀行政策調整，請以銀行最新說明為準。</p>
+]]></content>
+      <categories>
+        <category>Travel</category>
+      </categories>
+      <tags>
+        <tag>OpenSavingAccount</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>桌電檢測</title>
+    <url>/posts/9541a16a/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>這篇介紹桌電檢測。</p>
+<h3 id="發生過程與檢測"><a href="#發生過程與檢測" class="headerlink" title="發生過程與檢測"></a>發生過程與檢測</h3><p>某天早上發現桌電關機並聞到燒焦味<br>重新開機但桌電無反應 主機板開始閃紅燈<br>代表電源供應器沒有掛掉(但不確定功能正不正常)<br>開始拔顯示卡 記憶體 硬碟，將主機板上排線全部拔掉重新插一次，仍然還是無法開機。<br>研判主機板或電源供應器故障，如果手邊有電源供應器就可以交叉測試來確定是不是主機板掛了。</p>
+]]></content>
+      <categories>
+        <category>Hardware</category>
+      </categories>
+      <tags>
+        <tag>PersonalComputer</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>測試 有條件式 線上申請 護照系統</title>
+    <url>/posts/9701d302/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>測試 有條件式 線上申請 護照系統</p>
+<h2 id="Process"><a href="#Process" class="headerlink" title="Process"></a>Process</h2><p>網站:<span class="exturl" data-url="aHR0cHM6Ly9lcGFzcy5ib2NhLmdvdi50dy9EZWZhdWx0Lmh0bWw=">https://epass.boca.gov.tw/Default.html<i class="fa fa-external-link-alt"></i></span></p>
+<p>測試即將到期六個月內，是否能用此系統申請護照。<br>在第三步驟，連線至MyData平臺時，出現以下訊息</p>
+<p>2024-09-05 07:31 已於MyData平臺取得資料<br>很抱歉，您的資格不符<br>請參考國內申辦護照相關資訊辦理送件<br>所持護照未逾期<br>如有任何疑問，請洽客服專線：(02)2343-3100，服務時間為週一至週五 上午08:30-下午17:00(週六、週日及國定假日不上班)。</p>
+]]></content>
+      <categories>
+        <category>Travel</category>
+      </categories>
+      <tags>
+        <tag>Passport</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>無線路由器 VERSUS 無線AP(ACCESS POINT)</title>
     <url>/posts/fe80ceb7/</url>
     <content><![CDATA[<span id="more"></span>
@@ -3259,53 +3321,6 @@
       </categories>
       <tags>
         <tag>Network</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>申請 新護照 需準備事項</title>
-    <url>/posts/37c5f29e/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>申請 新護照 需準備事項</p>
-<h2 id="Process"><a href="#Process" class="headerlink" title="Process"></a>Process</h2><p>2024&#x2F;09換新護照需準備以下事項<br>1.兩吋大頭照一張，需符合護照規格<br>2.原護照<br>3.身分證正本<br>4.自辦$1300，旅行社代辦$1600</p>
-<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="大頭照規格"><a href="#大頭照規格" class="headerlink" title="大頭照規格"></a>大頭照規格</h3><p>護照用的大頭照要求比一般證件照嚴格，常見要求包括：</p>
-<ul>
-<li>2 吋（直 4.5 公分、橫 3.5 公分），6 個月內拍攝的彩色照片。</li>
-<li>白色背景、正面、露出耳朵與眉毛，不可以戴有色眼鏡。</li>
-<li>頭頂到下巴的長度要在規定範圍內。</li>
-</ul>
-<p>最保險的做法是告訴照相館「要拍護照用的」，他們會照規格處理。</p>
-<h3 id="自己辦還是給旅行社辦？"><a href="#自己辦還是給旅行社辦？" class="headerlink" title="自己辦還是給旅行社辦？"></a>自己辦還是給旅行社辦？</h3><ul>
-<li><strong>自己辦</strong>：費用 1,300 元，可以到外交部領事事務局或各地辦事處送件。</li>
-<li><strong>旅行社代辦</strong>：約 1,600 元，省去跑一趟的時間。</li>
-<li><strong>第一次申請護照</strong>：需要本人親自到場，或先到戶政事務所做「人別確認」後，才能委託他人代辦。</li>
-</ul>
-<h3 id="多久可以拿到？"><a href="#多久可以拿到？" class="headerlink" title="多久可以拿到？"></a>多久可以拿到？</h3><p>一般件大約 4 個工作天，急著出國可以加價辦理速件。實際天數與費用請以領事事務局最新公告為準。</p>
-<h3 id="什麼時候該換新護照？"><a href="#什麼時候該換新護照？" class="headerlink" title="什麼時候該換新護照？"></a>什麼時候該換新護照？</h3><p>很多國家規定入境時護照效期要剩 6 個月以上，建議在效期剩下 1 年左右就開始規劃換發，避免臨時被擋在登機櫃台。</p>
-<p>如果想用線上系統申請，可以參考 <a href="/posts/9701d302/">測試有條件式線上申請護照系統</a> 的實測結果。</p>
-]]></content>
-      <categories>
-        <category>Travel</category>
-      </categories>
-      <tags>
-        <tag>Passport</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>《無路之路》讀後心得</title>
-    <url>/posts/f89986b2/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>無路之路 讀後心得</p>
-<p>作者一開始追求預設之路，朝著學業 ，工作一路往上爬。工作十年後開始覺得職業倦怠，開始問自己每分每秒投入在工作上在這一生是值得的嗎？<br>答案是不值得！</p>
-<p>工作若找到是自己熱情所在且可持續一生的事業，是這本書一直傳達的觀念和價值觀。<br>傾聽自己內在的聲音，先行動後學習。</p>
-<p>禮物經濟是一個慷慨的價值觀，當別人有需要幫助時伸出援手，打破只能捐給公益團體的概念，援助真正有需要的人，打破現代預設思維的方式。<br>將重新打開對世界的好奇心、創造力，人與人之間的真實連結。</p>
-<p>本書分享十點值得思考總結<br>1.質疑預設<br>2.反省深思<br>3.釐清你可以貢獻什麼<br>4.停下腳步，與工作脫鉤<br>5.去交朋友<br>6.去創作<br>7.慷慨贈與<br>8.勇於實驗<br>9.堅持投入<br>10.要有耐心</p>
-]]></content>
-      <categories>
-        <category>Book</category>
-      </categories>
-      <tags>
-        <tag>Book</tag>
-        <tag>Thoughts</tag>
       </tags>
   </entry>
   <entry>
@@ -3342,34 +3357,57 @@
       </tags>
   </entry>
   <entry>
-    <title>申請 鼻頭角漁港 緊急避難 入港</title>
-    <url>/posts/3180caaa/</url>
+    <title>泡湯地點推薦</title>
+    <url>/posts/5f25ee2c/</url>
     <content><![CDATA[<span id="more"></span>
-<p>這篇記錄申請 鼻頭角漁港 緊急避難 入港。</p>
-<h3 id="過程"><a href="#過程" class="headerlink" title="過程"></a>過程</h3><p>當發生船外機故障時，可以申請漁港進行緊急避難。需聯絡海巡報備，以及向該漁業及魚港事業管理處申請公文。</p>
-<p>需找到相關承辦人員詢問需要哪些資料~</p>
-<p>通常需要</p>
-<ul>
-<li>小船執照</li>
-<li>申請人身份證正反影本</li>
-<li>船舶在漁港的照片</li>
-<li>還有維修的相關說明或證明</li>
+<p>這篇介紹泡湯地點推薦。</p>
+<h3 id="地點推薦"><a href="#地點推薦" class="headerlink" title="地點推薦"></a>地點推薦</h3><p><strong>北投</strong></p>
+<p>皇池溫泉御膳館<br>地址:112台北市北投區行義路402巷42-1號<br>半露天，需自備毛巾，泡湯時間較短<br>1~5顆星，推薦3.8顆星</p>
+<p><strong>陽明山</strong></p>
+<p>馬槽花藝村<br>地址:111台北市士林區竹子湖路251巷20號<br>半露天，需自備毛巾，泡湯一小時<br>1~5顆星，推薦4.1顆星</p>
+<h2 id="補充說明：泡湯小叮嚀"><a href="#補充說明：泡湯小叮嚀" class="headerlink" title="補充說明：泡湯小叮嚀"></a>補充說明：泡湯小叮嚀</h2><ul>
+<li><strong>先淋浴再入池</strong>：進入湯池前先把身體沖洗乾淨，是基本的泡湯禮儀。</li>
+<li><strong>不要泡太久</strong>：每次泡 10 到 15 分鐘就起來休息一下，避免頭暈或脫水。</li>
+<li><strong>記得補充水分</strong>：泡湯會大量流汗，泡完要多喝水。</li>
+<li><strong>避免空腹或剛吃飽</strong>：空腹泡湯容易頭暈，剛吃飽也不建議馬上泡。</li>
+<li><strong>特殊族群要注意</strong>：有心血管疾病、高血壓或孕婦，泡湯前最好先詢問醫師的建議，並避免水溫過高。</li>
 </ul>
-<p>申請公文主要能避免被公家機關裁罰罰金</p>
-<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="遇到緊急狀況時"><a href="#遇到緊急狀況時" class="headerlink" title="遇到緊急狀況時"></a>遇到緊急狀況時</h3><p>在海上遇到船隻故障或其他緊急狀況，第一時間可以撥打海巡署的 <strong>118</strong> 專線求援或報備，說明船名、位置與狀況。</p>
-<h3 id="出海前的安全準備"><a href="#出海前的安全準備" class="headerlink" title="出海前的安全準備"></a>出海前的安全準備</h3><ul>
-<li><strong>確認天氣與海況</strong>：出海前查詢氣象與海象預報，風浪大時不要勉強出海。</li>
-<li><strong>檢查船外機與油量</strong>：出發前檢查引擎狀況，並準備足夠的燃油。</li>
-<li><strong>救生衣與通訊設備</strong>：船上人員都要穿救生衣，並準備可以對外聯絡的通訊設備。</li>
-<li><strong>告知家人行程</strong>：出海前讓家人或朋友知道預計的航線與回港時間。</li>
-</ul>
-<p>延伸閱讀：<a href="/posts/655e10ba/">船駕考試學科術科流程</a></p>
+<p>營業時間與價格可能會調整，出發前建議先打電話或查詢官方資訊確認。</p>
 ]]></content>
       <categories>
-        <category>Marine</category>
+        <category>Travel</category>
       </categories>
       <tags>
-        <tag>Boat</tag>
+        <tag>Onsen</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>申請 新護照 需準備事項</title>
+    <url>/posts/37c5f29e/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>申請 新護照 需準備事項</p>
+<h2 id="Process"><a href="#Process" class="headerlink" title="Process"></a>Process</h2><p>2024&#x2F;09換新護照需準備以下事項<br>1.兩吋大頭照一張，需符合護照規格<br>2.原護照<br>3.身分證正本<br>4.自辦$1300，旅行社代辦$1600</p>
+<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="大頭照規格"><a href="#大頭照規格" class="headerlink" title="大頭照規格"></a>大頭照規格</h3><p>護照用的大頭照要求比一般證件照嚴格，常見要求包括：</p>
+<ul>
+<li>2 吋（直 4.5 公分、橫 3.5 公分），6 個月內拍攝的彩色照片。</li>
+<li>白色背景、正面、露出耳朵與眉毛，不可以戴有色眼鏡。</li>
+<li>頭頂到下巴的長度要在規定範圍內。</li>
+</ul>
+<p>最保險的做法是告訴照相館「要拍護照用的」，他們會照規格處理。</p>
+<h3 id="自己辦還是給旅行社辦？"><a href="#自己辦還是給旅行社辦？" class="headerlink" title="自己辦還是給旅行社辦？"></a>自己辦還是給旅行社辦？</h3><ul>
+<li><strong>自己辦</strong>：費用 1,300 元，可以到外交部領事事務局或各地辦事處送件。</li>
+<li><strong>旅行社代辦</strong>：約 1,600 元，省去跑一趟的時間。</li>
+<li><strong>第一次申請護照</strong>：需要本人親自到場，或先到戶政事務所做「人別確認」後，才能委託他人代辦。</li>
+</ul>
+<h3 id="多久可以拿到？"><a href="#多久可以拿到？" class="headerlink" title="多久可以拿到？"></a>多久可以拿到？</h3><p>一般件大約 4 個工作天，急著出國可以加價辦理速件。實際天數與費用請以領事事務局最新公告為準。</p>
+<h3 id="什麼時候該換新護照？"><a href="#什麼時候該換新護照？" class="headerlink" title="什麼時候該換新護照？"></a>什麼時候該換新護照？</h3><p>很多國家規定入境時護照效期要剩 6 個月以上，建議在效期剩下 1 年左右就開始規劃換發，避免臨時被擋在登機櫃台。</p>
+<p>如果想用線上系統申請，可以參考 <a href="/posts/9701d302/">測試有條件式線上申請護照系統</a> 的實測結果。</p>
+]]></content>
+      <categories>
+        <category>Travel</category>
+      </categories>
+      <tags>
+        <tag>Passport</tag>
       </tags>
   </entry>
   <entry>
@@ -3393,17 +3431,21 @@
       </tags>
   </entry>
   <entry>
-    <title>第七項 錯誤思維</title>
-    <url>/posts/70077f29/</url>
+    <title>第三項 錯誤思維</title>
+    <url>/posts/422ba070/</url>
     <content><![CDATA[<span id="more"></span>
-<p>第七項 錯誤思維</p>
-<p>#7 拋售會賺錢的股票，卻死抱會虧錢的股票</p>
-<p>投資人多半是趨避風險的性格，但形容他們是趨避損失或許更為貼切。當面臨虧損時，可能會願意承擔額外的風險以彌補損失。例如，假設某檔股票市值下滑，我們可能會買進更多，有時稱之為加碼下注，目標是在離場前達到損益兩平。我們不願意脫手，除非股價回升到當初的購買價，或是非常接近當初的購買價，然後告訴自己已經損益兩平。這不僅僅是金錢虧損的問題，也是有失面子的事情。如果我們繼續持有，就可以安慰自己「這只是帳面損失」；一旦出售就等於被迫承認我們犯了錯，還得承受懊悔的痛苦。</p>
-<p>然而，通常比較聰明的做法是接受損失。根據不同過家的稅務法規定，或許可以利用投資虧損降低所得稅負擔。但我們寧可繼續持有股價下跌的股票，甚至急著出售股價仍在上漲的股票。為什麼?很可能只是出於驕傲。當獲利變現，我們就會感到開心，即使出售持股意味著會有交易成本產生，而且如果是在交易所得必須課稅的國家，可能還得支付大筆的稅款。</p>
+<p>第三項 錯誤思維</p>
+<p>#3 相信投資成功的秘訣就是認真做功課</p>
+<p>普遍認為，只要採取行動就會成功，不論是認真閱讀企業年報或是在一天之內頻繁交易。這些行動或許會讓我們誤以為可以掌控投資結果。但事實上有可能傷害投資績效，因為這麼做不僅增加了交易成本，而且往往將大筆資金投資於少數標的，讓投資組合過於集中。</p>
+<h2 id="延伸思考：怎麼避免"><a href="#延伸思考：怎麼避免" class="headerlink" title="延伸思考：怎麼避免"></a>延伸思考：怎麼避免</h2><ul>
+<li><strong>分散投資</strong>：與其把大部分資金押在少數幾檔自己研究很久的股票，不如用指數型基金或 ETF 分散風險。</li>
+<li><strong>降低交易頻率</strong>：每一次買賣都有手續費和稅，頻繁交易往往讓成本吃掉報酬。</li>
+<li><strong>把研究時間花在對的地方</strong>：與其研究個股，不如花時間決定適合自己的資產配置比例，並且長期執行。</li>
+</ul>
 <h2 id="系列文章"><a href="#系列文章" class="headerlink" title="系列文章"></a>系列文章</h2><ul>
-<li>上一篇：<a href="/posts/482c1ede/">第六項錯誤思維</a></li>
-<li>下一篇：<a href="/posts/ef18a9d6/">第八項錯誤思維</a></li>
-<li>本篇是「投資心理錯誤思維系列」第 7 篇，共 22 篇。</li>
+<li>上一篇：<a href="/posts/b351277f/">第二項錯誤思維</a></li>
+<li>下一篇：<a href="/posts/e1644cc0/">第四項錯誤思維</a></li>
+<li>本篇是「投資心理錯誤思維系列」第 3 篇，共 22 篇。</li>
 </ul>
 ]]></content>
       <categories>
@@ -3434,21 +3476,17 @@
       </tags>
   </entry>
   <entry>
-    <title>第三項 錯誤思維</title>
-    <url>/posts/422ba070/</url>
+    <title>第七項 錯誤思維</title>
+    <url>/posts/70077f29/</url>
     <content><![CDATA[<span id="more"></span>
-<p>第三項 錯誤思維</p>
-<p>#3 相信投資成功的秘訣就是認真做功課</p>
-<p>普遍認為，只要採取行動就會成功，不論是認真閱讀企業年報或是在一天之內頻繁交易。這些行動或許會讓我們誤以為可以掌控投資結果。但事實上有可能傷害投資績效，因為這麼做不僅增加了交易成本，而且往往將大筆資金投資於少數標的，讓投資組合過於集中。</p>
-<h2 id="延伸思考：怎麼避免"><a href="#延伸思考：怎麼避免" class="headerlink" title="延伸思考：怎麼避免"></a>延伸思考：怎麼避免</h2><ul>
-<li><strong>分散投資</strong>：與其把大部分資金押在少數幾檔自己研究很久的股票，不如用指數型基金或 ETF 分散風險。</li>
-<li><strong>降低交易頻率</strong>：每一次買賣都有手續費和稅，頻繁交易往往讓成本吃掉報酬。</li>
-<li><strong>把研究時間花在對的地方</strong>：與其研究個股，不如花時間決定適合自己的資產配置比例，並且長期執行。</li>
-</ul>
+<p>第七項 錯誤思維</p>
+<p>#7 拋售會賺錢的股票，卻死抱會虧錢的股票</p>
+<p>投資人多半是趨避風險的性格，但形容他們是趨避損失或許更為貼切。當面臨虧損時，可能會願意承擔額外的風險以彌補損失。例如，假設某檔股票市值下滑，我們可能會買進更多，有時稱之為加碼下注，目標是在離場前達到損益兩平。我們不願意脫手，除非股價回升到當初的購買價，或是非常接近當初的購買價，然後告訴自己已經損益兩平。這不僅僅是金錢虧損的問題，也是有失面子的事情。如果我們繼續持有，就可以安慰自己「這只是帳面損失」；一旦出售就等於被迫承認我們犯了錯，還得承受懊悔的痛苦。</p>
+<p>然而，通常比較聰明的做法是接受損失。根據不同過家的稅務法規定，或許可以利用投資虧損降低所得稅負擔。但我們寧可繼續持有股價下跌的股票，甚至急著出售股價仍在上漲的股票。為什麼?很可能只是出於驕傲。當獲利變現，我們就會感到開心，即使出售持股意味著會有交易成本產生，而且如果是在交易所得必須課稅的國家，可能還得支付大筆的稅款。</p>
 <h2 id="系列文章"><a href="#系列文章" class="headerlink" title="系列文章"></a>系列文章</h2><ul>
-<li>上一篇：<a href="/posts/b351277f/">第二項錯誤思維</a></li>
-<li>下一篇：<a href="/posts/e1644cc0/">第四項錯誤思維</a></li>
-<li>本篇是「投資心理錯誤思維系列」第 3 篇，共 22 篇。</li>
+<li>上一篇：<a href="/posts/482c1ede/">第六項錯誤思維</a></li>
+<li>下一篇：<a href="/posts/ef18a9d6/">第八項錯誤思維</a></li>
+<li>本篇是「投資心理錯誤思維系列」第 7 篇，共 22 篇。</li>
 </ul>
 ]]></content>
       <categories>
@@ -3501,68 +3539,34 @@
       </tags>
   </entry>
   <entry>
-    <title>第二項 錯誤思維</title>
-    <url>/posts/b351277f/</url>
+    <title>申請 鼻頭角漁港 緊急避難 入港</title>
+    <url>/posts/3180caaa/</url>
     <content><![CDATA[<span id="more"></span>
-<p>第二項 錯誤思維</p>
-<p>#2 我們缺乏自我控制</p>
-<p>儲蓄率之所以嚴重偏低，部分原因是我們只看重眼前的一切，也反映出我們缺乏自我控制。我們的祖先不需要為未來的退休生活存錢而費心限制自己的消費，但我們確實需要自我控制，即便對多數人來說，這是一輩子要克服的難題。</p>
-<h2 id="延伸思考：怎麼避免"><a href="#延伸思考：怎麼避免" class="headerlink" title="延伸思考：怎麼避免"></a>延伸思考：怎麼避免</h2><p>既然自我控制很難靠意志力維持，最有效的方法就是<strong>讓好習慣自動發生</strong>：</p>
+<p>這篇記錄申請 鼻頭角漁港 緊急避難 入港。</p>
+<h3 id="過程"><a href="#過程" class="headerlink" title="過程"></a>過程</h3><p>當發生船外機故障時，可以申請漁港進行緊急避難。需聯絡海巡報備，以及向該漁業及魚港事業管理處申請公文。</p>
+<p>需找到相關承辦人員詢問需要哪些資料~</p>
+<p>通常需要</p>
 <ul>
-<li><strong>薪水入帳就自動轉存</strong>：設定自動轉帳到儲蓄或投資帳戶，看不到的錢就不容易花掉。</li>
-<li><strong>定期定額投資</strong>：每個月固定扣款，不用每次都靠自己下決定。</li>
-<li><strong>增加花錢的難度</strong>：例如刪除購物 APP 裡儲存的信用卡，讓衝動消費多一道關卡。</li>
+<li>小船執照</li>
+<li>申請人身份證正反影本</li>
+<li>船舶在漁港的照片</li>
+<li>還有維修的相關說明或證明</li>
 </ul>
-<h2 id="系列文章"><a href="#系列文章" class="headerlink" title="系列文章"></a>系列文章</h2><ul>
-<li>上一篇：<a href="/posts/239d24ad/">第一項錯誤思維</a></li>
-<li>下一篇：<a href="/posts/422ba070/">第三項錯誤思維</a></li>
-<li>本篇是「投資心理錯誤思維系列」第 2 篇，共 22 篇。</li>
+<p>申請公文主要能避免被公家機關裁罰罰金</p>
+<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="遇到緊急狀況時"><a href="#遇到緊急狀況時" class="headerlink" title="遇到緊急狀況時"></a>遇到緊急狀況時</h3><p>在海上遇到船隻故障或其他緊急狀況，第一時間可以撥打海巡署的 <strong>118</strong> 專線求援或報備，說明船名、位置與狀況。</p>
+<h3 id="出海前的安全準備"><a href="#出海前的安全準備" class="headerlink" title="出海前的安全準備"></a>出海前的安全準備</h3><ul>
+<li><strong>確認天氣與海況</strong>：出海前查詢氣象與海象預報，風浪大時不要勉強出海。</li>
+<li><strong>檢查船外機與油量</strong>：出發前檢查引擎狀況，並準備足夠的燃油。</li>
+<li><strong>救生衣與通訊設備</strong>：船上人員都要穿救生衣，並準備可以對外聯絡的通訊設備。</li>
+<li><strong>告知家人行程</strong>：出海前讓家人或朋友知道預計的航線與回港時間。</li>
 </ul>
+<p>延伸閱讀：<a href="/posts/655e10ba/">船駕考試學科術科流程</a></p>
 ]]></content>
       <categories>
-        <category>Investment</category>
+        <category>Marine</category>
       </categories>
       <tags>
-        <tag>Investment</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>第二十項 錯誤思維</title>
-    <url>/posts/52f4d2f5/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>第二十項 錯誤思維</p>
-<p>#20 財務決策不僅僅出於財務問題</p>
-<p>就好比我們購買日常用品一樣，財務決策也會產生三大效益：功利、表現、與情感。但是當我們在管理財務時，必須堅持目標是「功利」，我們要的就是賺錢。但很多時候我們做決定是為了表現或是情感理由，這些動機會傷害我們「累積更多財富」的既定目標。我們可能會因為投資避險基金或雇用私人投資經理人而感到引以為傲，儘管高昂的費用讓我們很難創造優於大盤的報酬;我們買進某檔基金是因為它專門買進重視社會責任的企業股票，並覺得這是好事；我們可能因為頻繁交易而感到興奮，這種交易行為會產生第二章所說的「心流」狀態，我們開心地沈浸在頻繁的股票交易中，即使這麼做非常不利於我們的財務;同樣地，我們會因為買進成長型股票以及首次公開上次股票而興奮，想像未來可獲得鉅額的報酬。</p>
-<h2 id="系列文章"><a href="#系列文章" class="headerlink" title="系列文章"></a>系列文章</h2><ul>
-<li>上一篇：<a href="/posts/6ba043ae/">第十九項錯誤思維</a></li>
-<li>下一篇：<a href="/posts/b67ac009/">第二十一項錯誤思維</a></li>
-<li>本篇是「投資心理錯誤思維系列」第 20 篇，共 22 篇。</li>
-</ul>
-]]></content>
-      <categories>
-        <category>Investment</category>
-      </categories>
-      <tags>
-        <tag>Investment</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>從A到A+：第五級領導</title>
-    <url>/posts/c3a30c76/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>第五級 領導</p>
-<p>每一家從優秀到卓越的公司在關鍵轉變期中，都出現第五級領導。第五級指的是管理能力的五個層級中最高的一級，第五級領導人兼具兩種矛盾的特質，即謙沖為懷的個性和專業堅持的意志力。他們當然雄心勃勃，但一切雄心壯志都是為了公司，而非自己。選定接班人時，著眼於世代交替後公司會更成功；而極端自我中心的第四級領導人選擇接班人時，通常都預期他們會失敗。態度非常謙虛、低調，並且體諒他人。反之，在對照企業中，三分之二的公司領導人非常自大，因此公司終於逐漸沒落或始終表現平平。</p>
-<p>有極強烈的企圖心，而且無可救藥地需要看到具體的成果。<br>他們展現不屈不撓的毅力，無論面臨多大的考驗，決心盡一切努力塑造一家卓越的公司。</p>
-<p>都展現了苦幹實幹、努力不懈的精神，比較像耕田馬，而不是表演馬。</p>
-<p>在順境的時候，會往窗外看，把功勞歸於(自己以外的)其它因素。但碰到橫逆的時候，他們會照鏡子，反躬自省，承擔所有的責任。對照組執行長卻恰好相反。成功時，他們會照鏡子，把功勞攬在身上；成績不如理想時，他們卻望望窗外，開始怪罪他人。</p>
-<p>近來的企業發展史上，最具破壞性的趨勢(尤其是在董事會主導下)就是挑選光彩奪目的企業明星來擔任領導人，而看不上第五級領導人。</p>
-<p>我相信只要我們知道該尋找什麼特質，周遭到處都看得到有潛力的第五級領導人，許多人都有可能發展成第五級領導人。</p>
-]]></content>
-      <categories>
-        <category>GoodToGreat</category>
-      </categories>
-      <tags>
-        <tag>GoodToGreat</tag>
+        <tag>Boat</tag>
       </tags>
   </entry>
   <entry>
@@ -3643,16 +3647,16 @@
       </tags>
   </entry>
   <entry>
-    <title>第八項 錯誤思維</title>
-    <url>/posts/ef18a9d6/</url>
+    <title>第二十項 錯誤思維</title>
+    <url>/posts/52f4d2f5/</url>
     <content><![CDATA[<span id="more"></span>
-<p>第八項 錯誤思維</p>
-<p>#8 過度自信</p>
-<p>多數人相信自己的駕駛技術優於一般大眾，比多數人有智慧，而且長得比別人好看。這不必然是不好的個性，樂觀且自信的人通常比較快樂，比較能應付壓力，而且在所選擇的工作崗位上也更容易成功。但現實畢竟不同於蓋瑞森，凱羅爾小說中居住在烏比岡小鎮的兒童，我們不可能事事都高人一等。過度自信會成為投資的阻礙，它會導致我們頻繁交易，讓我們自認為可以打敗大盤，資金過度集中在少數投資標的。</p>
+<p>第二十項 錯誤思維</p>
+<p>#20 財務決策不僅僅出於財務問題</p>
+<p>就好比我們購買日常用品一樣，財務決策也會產生三大效益：功利、表現、與情感。但是當我們在管理財務時，必須堅持目標是「功利」，我們要的就是賺錢。但很多時候我們做決定是為了表現或是情感理由，這些動機會傷害我們「累積更多財富」的既定目標。我們可能會因為投資避險基金或雇用私人投資經理人而感到引以為傲，儘管高昂的費用讓我們很難創造優於大盤的報酬;我們買進某檔基金是因為它專門買進重視社會責任的企業股票，並覺得這是好事；我們可能因為頻繁交易而感到興奮，這種交易行為會產生第二章所說的「心流」狀態，我們開心地沈浸在頻繁的股票交易中，即使這麼做非常不利於我們的財務;同樣地，我們會因為買進成長型股票以及首次公開上次股票而興奮，想像未來可獲得鉅額的報酬。</p>
 <h2 id="系列文章"><a href="#系列文章" class="headerlink" title="系列文章"></a>系列文章</h2><ul>
-<li>上一篇：<a href="/posts/70077f29/">第七項錯誤思維</a></li>
-<li>下一篇：<a href="/posts/c920a823/">第九項錯誤思維</a></li>
-<li>本篇是「投資心理錯誤思維系列」第 8 篇，共 22 篇。</li>
+<li>上一篇：<a href="/posts/6ba043ae/">第十九項錯誤思維</a></li>
+<li>下一篇：<a href="/posts/b67ac009/">第二十一項錯誤思維</a></li>
+<li>本篇是「投資心理錯誤思維系列」第 20 篇，共 22 篇。</li>
 </ul>
 ]]></content>
       <categories>
@@ -3683,67 +3687,16 @@
       </tags>
   </entry>
   <entry>
-    <title>第六項 錯誤思維</title>
-    <url>/posts/482c1ede/</url>
+    <title>第八項 錯誤思維</title>
+    <url>/posts/ef18a9d6/</url>
     <content><![CDATA[<span id="more"></span>
-<p>第六項 錯誤思維</p>
-<p>#6 厭惡損失</p>
-<p>研究顯示，因為損失而感受到的痛苦，相較於因為有獲利而感受到的快樂，前者的感受程度是後者的兩倍。假設我們參加擲硬幣猜謎，賭金為一千元。如果我們沒有猜對是正面或反面，就會損失一千元。那麼，贏家可以得到多少獎金，我們才願意參加?一千元的獎金自然是相當合理。但是為了引誘大家參加，贏家獎金可能提到兩千元或更多，這反映出我們有多麼痛恨金錢損失。厭惡損失的心理有助於解釋為什麼長期以來儘管股票的長期報酬豐厚，但是投資人仍寧願避開股票。</p>
+<p>第八項 錯誤思維</p>
+<p>#8 過度自信</p>
+<p>多數人相信自己的駕駛技術優於一般大眾，比多數人有智慧，而且長得比別人好看。這不必然是不好的個性，樂觀且自信的人通常比較快樂，比較能應付壓力，而且在所選擇的工作崗位上也更容易成功。但現實畢竟不同於蓋瑞森，凱羅爾小說中居住在烏比岡小鎮的兒童，我們不可能事事都高人一等。過度自信會成為投資的阻礙，它會導致我們頻繁交易，讓我們自認為可以打敗大盤，資金過度集中在少數投資標的。</p>
 <h2 id="系列文章"><a href="#系列文章" class="headerlink" title="系列文章"></a>系列文章</h2><ul>
-<li>上一篇：<a href="/posts/4210f19c/">第五項錯誤思維</a></li>
-<li>下一篇：<a href="/posts/70077f29/">第七項錯誤思維</a></li>
-<li>本篇是「投資心理錯誤思維系列」第 6 篇，共 22 篇。</li>
-</ul>
-]]></content>
-      <categories>
-        <category>Investment</category>
-      </categories>
-      <tags>
-        <tag>Investment</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>第十一項 錯誤思維</title>
-    <url>/posts/811dcf20/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>第十一項 錯誤思維</p>
-<p>#11 鎖定特定價格</p>
-<p>假設聽聞鄰居的房子兩年前出售的價格是三十萬英鎊，即使房地產價格在這兩年已出現下滑，仍可能會認定自己的房子至少也要以這個價格出售。或者曾擁有股價高達五十英鎊的某檔股票，但自此之後便一路下滑至三十英鎊，我們可能仍會堅持五十英鎊是底線，拒絕以較低的價格出售。</p>
-<h2 id="延伸思考：怎麼避免"><a href="#延伸思考：怎麼避免" class="headerlink" title="延伸思考：怎麼避免"></a>延伸思考：怎麼避免</h2><p>這種心理稱為「定錨效應」：我們會被最先看到的數字（例如買進價、歷史高點）牽著走。</p>
-<ul>
-<li><strong>問自己現在的價值</strong>：不要問「我當初多少錢買的」，而是問「如果我現在手上是現金，還會用這個價格買進嗎？」</li>
-<li><strong>事先設好出場條件</strong>：買進前就想好在什麼情況下賣出，避免之後被某個價格綁住。</li>
-<li><strong>參考客觀資料</strong>：賣房子時參考近期實際成交價，而不是鄰居幾年前的價格。</li>
-</ul>
-<h2 id="系列文章"><a href="#系列文章" class="headerlink" title="系列文章"></a>系列文章</h2><ul>
-<li>上一篇：<a href="/posts/e4c6ea79/">第十項錯誤思維</a></li>
-<li>下一篇：<a href="/posts/11d1ccf2/">第十二項錯誤思維</a></li>
-<li>本篇是「投資心理錯誤思維系列」第 11 篇，共 22 篇。</li>
-</ul>
-]]></content>
-      <categories>
-        <category>Investment</category>
-      </categories>
-      <tags>
-        <tag>Investment</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>第十三項 錯誤思維</title>
-    <url>/posts/e0ab4bfd/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>第十三項 錯誤思維</p>
-<p>#13 偏愛熟悉的投資</p>
-<p>包括我們任職的企業、相同產業的競爭對手、總部位於我們家附近的企業，或是我們常用的產品製造商等，這些公司都是我們相當熟悉的，因此擁有這些公司的股票讓我們感到放心，但往往承擔了不必要的風險，成了糟糕的投資組合。</p>
-<h2 id="延伸思考：怎麼避免"><a href="#延伸思考：怎麼避免" class="headerlink" title="延伸思考：怎麼避免"></a>延伸思考：怎麼避免</h2><ul>
-<li><strong>檢查投資組合的集中度</strong>：如果薪水、員工持股和投資都來自同一家公司或同一個產業，一旦產業不景氣，工作和資產可能會同時受到衝擊。</li>
-<li><strong>跨國家、跨產業分散</strong>：台灣投資人常常偏重台股，可以考慮用全球型的指數基金或 ETF 分散到不同市場。</li>
-<li><strong>熟悉不等於安全</strong>：天天使用某家公司的產品，不代表它的股價就一定合理。</li>
-</ul>
-<h2 id="系列文章"><a href="#系列文章" class="headerlink" title="系列文章"></a>系列文章</h2><ul>
-<li>上一篇：<a href="/posts/11d1ccf2/">第十二項錯誤思維</a></li>
-<li>下一篇：<a href="/posts/43e4a74d/">第十四項錯誤思維</a></li>
-<li>本篇是「投資心理錯誤思維系列」第 13 篇，共 22 篇。</li>
+<li>上一篇：<a href="/posts/70077f29/">第七項錯誤思維</a></li>
+<li>下一篇：<a href="/posts/c920a823/">第九項錯誤思維</a></li>
+<li>本篇是「投資心理錯誤思維系列」第 8 篇，共 22 篇。</li>
 </ul>
 ]]></content>
       <categories>
@@ -3780,6 +3733,77 @@
       </tags>
   </entry>
   <entry>
+    <title>第二項 錯誤思維</title>
+    <url>/posts/b351277f/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>第二項 錯誤思維</p>
+<p>#2 我們缺乏自我控制</p>
+<p>儲蓄率之所以嚴重偏低，部分原因是我們只看重眼前的一切，也反映出我們缺乏自我控制。我們的祖先不需要為未來的退休生活存錢而費心限制自己的消費，但我們確實需要自我控制，即便對多數人來說，這是一輩子要克服的難題。</p>
+<h2 id="延伸思考：怎麼避免"><a href="#延伸思考：怎麼避免" class="headerlink" title="延伸思考：怎麼避免"></a>延伸思考：怎麼避免</h2><p>既然自我控制很難靠意志力維持，最有效的方法就是<strong>讓好習慣自動發生</strong>：</p>
+<ul>
+<li><strong>薪水入帳就自動轉存</strong>：設定自動轉帳到儲蓄或投資帳戶，看不到的錢就不容易花掉。</li>
+<li><strong>定期定額投資</strong>：每個月固定扣款，不用每次都靠自己下決定。</li>
+<li><strong>增加花錢的難度</strong>：例如刪除購物 APP 裡儲存的信用卡，讓衝動消費多一道關卡。</li>
+</ul>
+<h2 id="系列文章"><a href="#系列文章" class="headerlink" title="系列文章"></a>系列文章</h2><ul>
+<li>上一篇：<a href="/posts/239d24ad/">第一項錯誤思維</a></li>
+<li>下一篇：<a href="/posts/422ba070/">第三項錯誤思維</a></li>
+<li>本篇是「投資心理錯誤思維系列」第 2 篇，共 22 篇。</li>
+</ul>
+]]></content>
+      <categories>
+        <category>Investment</category>
+      </categories>
+      <tags>
+        <tag>Investment</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>第六項 錯誤思維</title>
+    <url>/posts/482c1ede/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>第六項 錯誤思維</p>
+<p>#6 厭惡損失</p>
+<p>研究顯示，因為損失而感受到的痛苦，相較於因為有獲利而感受到的快樂，前者的感受程度是後者的兩倍。假設我們參加擲硬幣猜謎，賭金為一千元。如果我們沒有猜對是正面或反面，就會損失一千元。那麼，贏家可以得到多少獎金，我們才願意參加?一千元的獎金自然是相當合理。但是為了引誘大家參加，贏家獎金可能提到兩千元或更多，這反映出我們有多麼痛恨金錢損失。厭惡損失的心理有助於解釋為什麼長期以來儘管股票的長期報酬豐厚，但是投資人仍寧願避開股票。</p>
+<h2 id="系列文章"><a href="#系列文章" class="headerlink" title="系列文章"></a>系列文章</h2><ul>
+<li>上一篇：<a href="/posts/4210f19c/">第五項錯誤思維</a></li>
+<li>下一篇：<a href="/posts/70077f29/">第七項錯誤思維</a></li>
+<li>本篇是「投資心理錯誤思維系列」第 6 篇，共 22 篇。</li>
+</ul>
+]]></content>
+      <categories>
+        <category>Investment</category>
+      </categories>
+      <tags>
+        <tag>Investment</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>第十三項 錯誤思維</title>
+    <url>/posts/e0ab4bfd/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>第十三項 錯誤思維</p>
+<p>#13 偏愛熟悉的投資</p>
+<p>包括我們任職的企業、相同產業的競爭對手、總部位於我們家附近的企業，或是我們常用的產品製造商等，這些公司都是我們相當熟悉的，因此擁有這些公司的股票讓我們感到放心，但往往承擔了不必要的風險，成了糟糕的投資組合。</p>
+<h2 id="延伸思考：怎麼避免"><a href="#延伸思考：怎麼避免" class="headerlink" title="延伸思考：怎麼避免"></a>延伸思考：怎麼避免</h2><ul>
+<li><strong>檢查投資組合的集中度</strong>：如果薪水、員工持股和投資都來自同一家公司或同一個產業，一旦產業不景氣，工作和資產可能會同時受到衝擊。</li>
+<li><strong>跨國家、跨產業分散</strong>：台灣投資人常常偏重台股，可以考慮用全球型的指數基金或 ETF 分散到不同市場。</li>
+<li><strong>熟悉不等於安全</strong>：天天使用某家公司的產品，不代表它的股價就一定合理。</li>
+</ul>
+<h2 id="系列文章"><a href="#系列文章" class="headerlink" title="系列文章"></a>系列文章</h2><ul>
+<li>上一篇：<a href="/posts/11d1ccf2/">第十二項錯誤思維</a></li>
+<li>下一篇：<a href="/posts/43e4a74d/">第十四項錯誤思維</a></li>
+<li>本篇是「投資心理錯誤思維系列」第 13 篇，共 22 篇。</li>
+</ul>
+]]></content>
+      <categories>
+        <category>Investment</category>
+      </categories>
+      <tags>
+        <tag>Investment</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>第十九項 錯誤思維</title>
     <url>/posts/6ba043ae/</url>
     <content><![CDATA[<span id="more"></span>
@@ -3795,26 +3819,6 @@
 <li>上一篇：<a href="/posts/4d98425b/">第十八項錯誤思維</a></li>
 <li>下一篇：<a href="/posts/52f4d2f5/">第二十項錯誤思維</a></li>
 <li>本篇是「投資心理錯誤思維系列」第 19 篇，共 22 篇。</li>
-</ul>
-]]></content>
-      <categories>
-        <category>Investment</category>
-      </categories>
-      <tags>
-        <tag>Investment</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>第十二項 錯誤思維</title>
-    <url>/posts/11d1ccf2/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>第十二項 錯誤思維</p>
-<p>#12 為了糟糕的決定而尋找各種理由。</p>
-<p>人們通常不願承認與改正自己的錯誤，會編造故事好讓我們的錯誤決定看起來更為合理;甚至會扭曲關於這個決定的相關記憶，所以我們總是記得自己的行為是合乎情理的，但事實不然。我們之所以感到不安是因為認知失調，為了逃避不舒服的感覺，必須調和兩種相互矛盾的想法。「我剛才做了愚蠢的財務決定」這個想法可能會與「我很懂得理財」的想法抵觸，因此我們努力想要找到方法，讓這個愚蠢的財務決定看起來更有智慧。</p>
-<h2 id="系列文章"><a href="#系列文章" class="headerlink" title="系列文章"></a>系列文章</h2><ul>
-<li>上一篇：<a href="/posts/811dcf20/">第十一項錯誤思維</a></li>
-<li>下一篇：<a href="/posts/e0ab4bfd/">第十三項錯誤思維</a></li>
-<li>本篇是「投資心理錯誤思維系列」第 12 篇，共 22 篇。</li>
 </ul>
 ]]></content>
       <categories>
@@ -3851,6 +3855,25 @@
       </tags>
   </entry>
   <entry>
+    <title>從A到A+：第五級領導</title>
+    <url>/posts/c3a30c76/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>第五級 領導</p>
+<p>每一家從優秀到卓越的公司在關鍵轉變期中，都出現第五級領導。第五級指的是管理能力的五個層級中最高的一級，第五級領導人兼具兩種矛盾的特質，即謙沖為懷的個性和專業堅持的意志力。他們當然雄心勃勃，但一切雄心壯志都是為了公司，而非自己。選定接班人時，著眼於世代交替後公司會更成功；而極端自我中心的第四級領導人選擇接班人時，通常都預期他們會失敗。態度非常謙虛、低調，並且體諒他人。反之，在對照企業中，三分之二的公司領導人非常自大，因此公司終於逐漸沒落或始終表現平平。</p>
+<p>有極強烈的企圖心，而且無可救藥地需要看到具體的成果。<br>他們展現不屈不撓的毅力，無論面臨多大的考驗，決心盡一切努力塑造一家卓越的公司。</p>
+<p>都展現了苦幹實幹、努力不懈的精神，比較像耕田馬，而不是表演馬。</p>
+<p>在順境的時候，會往窗外看，把功勞歸於(自己以外的)其它因素。但碰到橫逆的時候，他們會照鏡子，反躬自省，承擔所有的責任。對照組執行長卻恰好相反。成功時，他們會照鏡子，把功勞攬在身上；成績不如理想時，他們卻望望窗外，開始怪罪他人。</p>
+<p>近來的企業發展史上，最具破壞性的趨勢(尤其是在董事會主導下)就是挑選光彩奪目的企業明星來擔任領導人，而看不上第五級領導人。</p>
+<p>我相信只要我們知道該尋找什麼特質，周遭到處都看得到有潛力的第五級領導人，許多人都有可能發展成第五級領導人。</p>
+]]></content>
+      <categories>
+        <category>GoodToGreat</category>
+      </categories>
+      <tags>
+        <tag>GoodToGreat</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>第十八項 錯誤思維</title>
     <url>/posts/4d98425b/</url>
     <content><![CDATA[<span id="more"></span>
@@ -3861,32 +3884,6 @@
 <li>上一篇：<a href="/posts/d28794a4/">第十七項錯誤思維</a></li>
 <li>下一篇：<a href="/posts/6ba043ae/">第十九項錯誤思維</a></li>
 <li>本篇是「投資心理錯誤思維系列」第 18 篇，共 22 篇。</li>
-</ul>
-]]></content>
-      <categories>
-        <category>Investment</category>
-      </categories>
-      <tags>
-        <tag>Investment</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>第十四項 錯誤思維</title>
-    <url>/posts/43e4a74d/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>第十四項 錯誤思維</p>
-<p>#14 比較看重已經持有的投資標的</p>
-<p>這就是所謂的「稟賦效應」。為什麼我們會特別看重某些投資，不願脫手?或許是因為熟悉感;或許是出於某種承諾，選擇某個投資標的，然後出錢支持;或許我們是聽了我們喜歡的人的建議，是繼承父母的投資，因此對某項投資有了特殊情感。</p>
-<h2 id="延伸思考：怎麼避免"><a href="#延伸思考：怎麼避免" class="headerlink" title="延伸思考：怎麼避免"></a>延伸思考：怎麼避免</h2><p>稟賦效應會讓我們不自覺高估手上已經有的東西。一個簡單的檢查方法是：</p>
-<ul>
-<li><strong>假設全部換成現金</strong>：如果今天手上的投資全部變成現金，你還會買回一模一樣的組合嗎？如果不會，就代表該調整了。</li>
-<li><strong>定期再平衡</strong>：每年固定檢查一次資產配置，把比例調回原本設定的目標，減少感情因素的影響。</li>
-<li><strong>繼承或別人推薦的投資也一樣</strong>：它的價值取決於未來的表現，而不是它的來歷。</li>
-</ul>
-<h2 id="系列文章"><a href="#系列文章" class="headerlink" title="系列文章"></a>系列文章</h2><ul>
-<li>上一篇：<a href="/posts/e0ab4bfd/">第十三項錯誤思維</a></li>
-<li>下一篇：<a href="/posts/e0901a11/">第十五項錯誤思維</a></li>
-<li>本篇是「投資心理錯誤思維系列」第 14 篇，共 22 篇。</li>
 </ul>
 ]]></content>
       <categories>
@@ -3938,6 +3935,26 @@
       </tags>
   </entry>
   <entry>
+    <title>第十二項 錯誤思維</title>
+    <url>/posts/11d1ccf2/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>第十二項 錯誤思維</p>
+<p>#12 為了糟糕的決定而尋找各種理由。</p>
+<p>人們通常不願承認與改正自己的錯誤，會編造故事好讓我們的錯誤決定看起來更為合理;甚至會扭曲關於這個決定的相關記憶，所以我們總是記得自己的行為是合乎情理的，但事實不然。我們之所以感到不安是因為認知失調，為了逃避不舒服的感覺，必須調和兩種相互矛盾的想法。「我剛才做了愚蠢的財務決定」這個想法可能會與「我很懂得理財」的想法抵觸，因此我們努力想要找到方法，讓這個愚蠢的財務決定看起來更有智慧。</p>
+<h2 id="系列文章"><a href="#系列文章" class="headerlink" title="系列文章"></a>系列文章</h2><ul>
+<li>上一篇：<a href="/posts/811dcf20/">第十一項錯誤思維</a></li>
+<li>下一篇：<a href="/posts/e0ab4bfd/">第十三項錯誤思維</a></li>
+<li>本篇是「投資心理錯誤思維系列」第 12 篇，共 22 篇。</li>
+</ul>
+]]></content>
+      <categories>
+        <category>Investment</category>
+      </categories>
+      <tags>
+        <tag>Investment</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>第四項 錯誤思維</title>
     <url>/posts/e1644cc0/</url>
     <content><![CDATA[<span id="more"></span>
@@ -3948,6 +3965,32 @@
 <li>上一篇：<a href="/posts/422ba070/">第三項錯誤思維</a></li>
 <li>下一篇：<a href="/posts/4210f19c/">第五項錯誤思維</a></li>
 <li>本篇是「投資心理錯誤思維系列」第 4 篇，共 22 篇。</li>
+</ul>
+]]></content>
+      <categories>
+        <category>Investment</category>
+      </categories>
+      <tags>
+        <tag>Investment</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>第十一項 錯誤思維</title>
+    <url>/posts/811dcf20/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>第十一項 錯誤思維</p>
+<p>#11 鎖定特定價格</p>
+<p>假設聽聞鄰居的房子兩年前出售的價格是三十萬英鎊，即使房地產價格在這兩年已出現下滑，仍可能會認定自己的房子至少也要以這個價格出售。或者曾擁有股價高達五十英鎊的某檔股票，但自此之後便一路下滑至三十英鎊，我們可能仍會堅持五十英鎊是底線，拒絕以較低的價格出售。</p>
+<h2 id="延伸思考：怎麼避免"><a href="#延伸思考：怎麼避免" class="headerlink" title="延伸思考：怎麼避免"></a>延伸思考：怎麼避免</h2><p>這種心理稱為「定錨效應」：我們會被最先看到的數字（例如買進價、歷史高點）牽著走。</p>
+<ul>
+<li><strong>問自己現在的價值</strong>：不要問「我當初多少錢買的」，而是問「如果我現在手上是現金，還會用這個價格買進嗎？」</li>
+<li><strong>事先設好出場條件</strong>：買進前就想好在什麼情況下賣出，避免之後被某個價格綁住。</li>
+<li><strong>參考客觀資料</strong>：賣房子時參考近期實際成交價，而不是鄰居幾年前的價格。</li>
+</ul>
+<h2 id="系列文章"><a href="#系列文章" class="headerlink" title="系列文章"></a>系列文章</h2><ul>
+<li>上一篇：<a href="/posts/e4c6ea79/">第十項錯誤思維</a></li>
+<li>下一篇：<a href="/posts/11d1ccf2/">第十二項錯誤思維</a></li>
+<li>本篇是「投資心理錯誤思維系列」第 11 篇，共 22 篇。</li>
 </ul>
 ]]></content>
       <categories>
@@ -3978,6 +4021,32 @@
       </tags>
   </entry>
   <entry>
+    <title>第十四項 錯誤思維</title>
+    <url>/posts/43e4a74d/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>第十四項 錯誤思維</p>
+<p>#14 比較看重已經持有的投資標的</p>
+<p>這就是所謂的「稟賦效應」。為什麼我們會特別看重某些投資，不願脫手?或許是因為熟悉感;或許是出於某種承諾，選擇某個投資標的，然後出錢支持;或許我們是聽了我們喜歡的人的建議，是繼承父母的投資，因此對某項投資有了特殊情感。</p>
+<h2 id="延伸思考：怎麼避免"><a href="#延伸思考：怎麼避免" class="headerlink" title="延伸思考：怎麼避免"></a>延伸思考：怎麼避免</h2><p>稟賦效應會讓我們不自覺高估手上已經有的東西。一個簡單的檢查方法是：</p>
+<ul>
+<li><strong>假設全部換成現金</strong>：如果今天手上的投資全部變成現金，你還會買回一模一樣的組合嗎？如果不會，就代表該調整了。</li>
+<li><strong>定期再平衡</strong>：每年固定檢查一次資產配置，把比例調回原本設定的目標，減少感情因素的影響。</li>
+<li><strong>繼承或別人推薦的投資也一樣</strong>：它的價值取決於未來的表現，而不是它的來歷。</li>
+</ul>
+<h2 id="系列文章"><a href="#系列文章" class="headerlink" title="系列文章"></a>系列文章</h2><ul>
+<li>上一篇：<a href="/posts/e0ab4bfd/">第十三項錯誤思維</a></li>
+<li>下一篇：<a href="/posts/e0901a11/">第十五項錯誤思維</a></li>
+<li>本篇是「投資心理錯誤思維系列」第 14 篇，共 22 篇。</li>
+</ul>
+]]></content>
+      <categories>
+        <category>Investment</category>
+      </categories>
+      <tags>
+        <tag>Investment</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>紐西蘭 自駕 加油 心得</title>
     <url>/posts/4c6bc75a/</url>
     <content><![CDATA[<span id="more"></span>
@@ -4001,75 +4070,6 @@
       <tags>
         <tag>Travel</tag>
         <tag>Gas</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>紐西蘭 超市 心得</title>
-    <url>/posts/27546bfd/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇介紹關於紐西蘭 超市 心得。</p>
-<h3 id="心得"><a href="#心得" class="headerlink" title="心得"></a>心得</h3><ol>
-<li>Pak’n Save價格最便宜，結帳有自助結帳系統，買酒要出示相關年齡證件。</li>
-<li>同一支白酒，在基督城會比皇后鎮便宜。</li>
-<li>淡菜和牛羊肉便宜</li>
-<li>越偏僻的鄉鎮，物價相對較高</li>
-<li>玉米、蘑菇、櫛瓜非常推薦購買</li>
-<li>對旅行常換住宿來說，小塊奶油會比較好用</li>
-<li>第一天超市採買可買油、鹽、黑胡椒</li>
-</ol>
-]]></content>
-      <categories>
-        <category>Travel</category>
-      </categories>
-      <tags>
-        <tag>Travel</tag>
-        <tag>SuperMarket</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>累積財富 第一步驟</title>
-    <url>/posts/4063d53a/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>累積財富 第一步驟</p>
-<p>#1 弄清楚需要多少錢</p>
-<p>我要的數字，是讓我財務獨立、不必工作的金額。但你對財務自由的想法可能與我不同。你的數字，就是你為了達成財務自由，所需要的金額，這個數額可能是你目前欠債的金額，可能是你未來六個月的開銷，或是用兩年環遊世界所需的金額，也可能是從此再也不用工作所需的錢。不管你怎麼定義財務自由，第一步就是弄清你需要多少錢，才能達到目標。我會一步步教你精確的步驟，以及如何更快達成目標。</p>
-<h2 id="系列文章"><a href="#系列文章" class="headerlink" title="系列文章"></a>系列文章</h2><ul>
-<li>下一篇：<a href="/posts/c5e6b833/">累積財富第二步驟</a></li>
-<li>本篇是「累積財富系列」第 1 篇，共 7 篇。</li>
-</ul>
-]]></content>
-      <categories>
-        <category>Investment</category>
-      </categories>
-      <tags>
-        <tag>Investment</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>累積財富 第七步驟</title>
-    <url>/posts/718bcfa7/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>累積財富 第七步驟</p>
-<p>#7 盡可能投資</p>
-<p>若你有投資，錢會生錢，你也不需要犧牲太多自己的時間。雖然投資方式千百種，推薦的投資原則是專注的投資，以及採用「最大獲益、最小風險」的投資策略，以便你在最短時間內達到財務自由。</p>
-<h2 id="延伸思考"><a href="#延伸思考" class="headerlink" title="延伸思考"></a>延伸思考</h2><p>投資之所以能讓錢生錢，關鍵在於<strong>複利</strong>：投資賺到的錢繼續拿去投資，時間越長，效果越明顯。所以越早開始，即使金額不大，長期下來的差距也會很可觀。</p>
-<p>開始投資前，建議先做好幾件事：</p>
-<ul>
-<li><strong>準備緊急預備金</strong>：先存好 3 到 6 個月的生活費，避免急需用錢時被迫在低點賣出。</li>
-<li><strong>了解自己能承受的風險</strong>：投資前想清楚，如果資產短期下跌 20% 或 30%，自己是否還能睡得著。</li>
-<li><strong>注意成本</strong>：手續費、管理費會長期侵蝕報酬，低成本的指數型基金是許多人入門的選擇。</li>
-</ul>
-<p>延伸閱讀：<a href="/posts/bea63895/">什麼是指數型基金</a></p>
-<h2 id="系列文章"><a href="#系列文章" class="headerlink" title="系列文章"></a>系列文章</h2><ul>
-<li>上一篇：<a href="/posts/e7badf89/">累積財富第六步驟</a></li>
-<li>本篇是「累積財富系列」第 7 篇，共 7 篇。</li>
-</ul>
-]]></content>
-      <categories>
-        <category>Investment</category>
-      </categories>
-      <tags>
-        <tag>Investment</tag>
       </tags>
   </entry>
   <entry>
@@ -4100,42 +4100,15 @@
       </tags>
   </entry>
   <entry>
-    <title>累積財富 第五步驟</title>
-    <url>/posts/91d76a9a/</url>
+    <title>累積財富 第一步驟</title>
+    <url>/posts/4063d53a/</url>
     <content><![CDATA[<span id="more"></span>
-<p>累積財富 第五步驟</p>
-<p>#5 利用你的正職</p>
-<p>你也許不喜歡自己現在的正職工作，但你還是應該善用這份工作，為今天賺進更多錢，當成未來賺更多錢的跳板。我會告訴你如何談加薪，如何最大化你的利益，如何增強你的技能，找到更高薪的工作，並將正職工作的效益完全發揮到最大。</p>
-<h2 id="延伸思考：讓正職幫你加速"><a href="#延伸思考：讓正職幫你加速" class="headerlink" title="延伸思考：讓正職幫你加速"></a>延伸思考：讓正職幫你加速</h2><ul>
-<li><strong>把成果記錄下來</strong>：平常就記下自己完成的專案和帶來的效益，談加薪或升遷時才有具體的數字可以說。</li>
-<li><strong>了解市場行情</strong>：知道同職位在其他公司的薪資範圍，談判時比較有底氣。</li>
-<li><strong>持續累積可攜帶的技能</strong>：專業能力、溝通與管理經驗，換工作時都能帶走，是讓收入往上跳的關鍵。</li>
-<li><strong>善用公司資源</strong>：教育訓練補助、員工持股或退休金提撥等福利，都是額外的收入來源。</li>
-</ul>
+<p>累積財富 第一步驟</p>
+<p>#1 弄清楚需要多少錢</p>
+<p>我要的數字，是讓我財務獨立、不必工作的金額。但你對財務自由的想法可能與我不同。你的數字，就是你為了達成財務自由，所需要的金額，這個數額可能是你目前欠債的金額，可能是你未來六個月的開銷，或是用兩年環遊世界所需的金額，也可能是從此再也不用工作所需的錢。不管你怎麼定義財務自由，第一步就是弄清你需要多少錢，才能達到目標。我會一步步教你精確的步驟，以及如何更快達成目標。</p>
 <h2 id="系列文章"><a href="#系列文章" class="headerlink" title="系列文章"></a>系列文章</h2><ul>
-<li>上一篇：<a href="/posts/45386cf8/">累積財富第四步驟</a></li>
-<li>下一篇：<a href="/posts/e7badf89/">累積財富第六步驟</a></li>
-<li>本篇是「累積財富系列」第 5 篇，共 7 篇。</li>
-</ul>
-]]></content>
-      <categories>
-        <category>Investment</category>
-      </categories>
-      <tags>
-        <tag>Investment</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>累積財富 第六步驟</title>
-    <url>/posts/e7badf89/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>累積財富 第六步驟</p>
-<p>#6 創設一項有利潤的副業並拓展你的收入來源</p>
-<p>利用副業賺取額外收入從來都不難，問題是大多數人方法不對，他們花時間替別人做副業，而非為自己，意思就是他們賺錢的效率太差，要不然就是把時間投在一項注定失敗的副業。我會教你怎麼挑選、開創、怎麼拓展一項能賺錢的副業，讓你用更少的時間賺更多錢，並達到賺錢的最終目標，利用被動收入賺取遠超出日常開銷所需要的錢。</p>
-<h2 id="系列文章"><a href="#系列文章" class="headerlink" title="系列文章"></a>系列文章</h2><ul>
-<li>上一篇：<a href="/posts/91d76a9a/">累積財富第五步驟</a></li>
-<li>下一篇：<a href="/posts/718bcfa7/">累積財富第七步驟</a></li>
-<li>本篇是「累積財富系列」第 6 篇，共 7 篇。</li>
+<li>下一篇：<a href="/posts/c5e6b833/">累積財富第二步驟</a></li>
+<li>本篇是「累積財富系列」第 1 篇，共 7 篇。</li>
 </ul>
 ]]></content>
       <categories>
@@ -4173,6 +4146,82 @@
       </tags>
   </entry>
   <entry>
+    <title>累積財富 第五步驟</title>
+    <url>/posts/91d76a9a/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>累積財富 第五步驟</p>
+<p>#5 利用你的正職</p>
+<p>你也許不喜歡自己現在的正職工作，但你還是應該善用這份工作，為今天賺進更多錢，當成未來賺更多錢的跳板。我會告訴你如何談加薪，如何最大化你的利益，如何增強你的技能，找到更高薪的工作，並將正職工作的效益完全發揮到最大。</p>
+<h2 id="延伸思考：讓正職幫你加速"><a href="#延伸思考：讓正職幫你加速" class="headerlink" title="延伸思考：讓正職幫你加速"></a>延伸思考：讓正職幫你加速</h2><ul>
+<li><strong>把成果記錄下來</strong>：平常就記下自己完成的專案和帶來的效益，談加薪或升遷時才有具體的數字可以說。</li>
+<li><strong>了解市場行情</strong>：知道同職位在其他公司的薪資範圍，談判時比較有底氣。</li>
+<li><strong>持續累積可攜帶的技能</strong>：專業能力、溝通與管理經驗，換工作時都能帶走，是讓收入往上跳的關鍵。</li>
+<li><strong>善用公司資源</strong>：教育訓練補助、員工持股或退休金提撥等福利，都是額外的收入來源。</li>
+</ul>
+<h2 id="系列文章"><a href="#系列文章" class="headerlink" title="系列文章"></a>系列文章</h2><ul>
+<li>上一篇：<a href="/posts/45386cf8/">累積財富第四步驟</a></li>
+<li>下一篇：<a href="/posts/e7badf89/">累積財富第六步驟</a></li>
+<li>本篇是「累積財富系列」第 5 篇，共 7 篇。</li>
+</ul>
+]]></content>
+      <categories>
+        <category>Investment</category>
+      </categories>
+      <tags>
+        <tag>Investment</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>累積財富 第七步驟</title>
+    <url>/posts/718bcfa7/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>累積財富 第七步驟</p>
+<p>#7 盡可能投資</p>
+<p>若你有投資，錢會生錢，你也不需要犧牲太多自己的時間。雖然投資方式千百種，推薦的投資原則是專注的投資，以及採用「最大獲益、最小風險」的投資策略，以便你在最短時間內達到財務自由。</p>
+<h2 id="延伸思考"><a href="#延伸思考" class="headerlink" title="延伸思考"></a>延伸思考</h2><p>投資之所以能讓錢生錢，關鍵在於<strong>複利</strong>：投資賺到的錢繼續拿去投資，時間越長，效果越明顯。所以越早開始，即使金額不大，長期下來的差距也會很可觀。</p>
+<p>開始投資前，建議先做好幾件事：</p>
+<ul>
+<li><strong>準備緊急預備金</strong>：先存好 3 到 6 個月的生活費，避免急需用錢時被迫在低點賣出。</li>
+<li><strong>了解自己能承受的風險</strong>：投資前想清楚，如果資產短期下跌 20% 或 30%，自己是否還能睡得著。</li>
+<li><strong>注意成本</strong>：手續費、管理費會長期侵蝕報酬，低成本的指數型基金是許多人入門的選擇。</li>
+</ul>
+<p>延伸閱讀：<a href="/posts/bea63895/">什麼是指數型基金</a></p>
+<h2 id="系列文章"><a href="#系列文章" class="headerlink" title="系列文章"></a>系列文章</h2><ul>
+<li>上一篇：<a href="/posts/e7badf89/">累積財富第六步驟</a></li>
+<li>本篇是「累積財富系列」第 7 篇，共 7 篇。</li>
+</ul>
+]]></content>
+      <categories>
+        <category>Investment</category>
+      </categories>
+      <tags>
+        <tag>Investment</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>紐西蘭 超市 心得</title>
+    <url>/posts/27546bfd/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>這篇介紹關於紐西蘭 超市 心得。</p>
+<h3 id="心得"><a href="#心得" class="headerlink" title="心得"></a>心得</h3><ol>
+<li>Pak’n Save價格最便宜，結帳有自助結帳系統，買酒要出示相關年齡證件。</li>
+<li>同一支白酒，在基督城會比皇后鎮便宜。</li>
+<li>淡菜和牛羊肉便宜</li>
+<li>越偏僻的鄉鎮，物價相對較高</li>
+<li>玉米、蘑菇、櫛瓜非常推薦購買</li>
+<li>對旅行常換住宿來說，小塊奶油會比較好用</li>
+<li>第一天超市採買可買油、鹽、黑胡椒</li>
+</ol>
+]]></content>
+      <categories>
+        <category>Travel</category>
+      </categories>
+      <tags>
+        <tag>Travel</tag>
+        <tag>SuperMarket</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>累積財富 第四步驟</title>
     <url>/posts/45386cf8/</url>
     <content><![CDATA[<span id="more"></span>
@@ -4200,22 +4249,6 @@
       </tags>
   </entry>
   <entry>
-    <title>美國公債 殖利率 與 股市 的關聯</title>
-    <url>/posts/a3daf891/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇介紹美國公債殖利率與股市的關聯。</p>
-<h3 id="Intro"><a href="#Intro" class="headerlink" title="Intro"></a>Intro</h3><p>「利率」是由中央銀行決定，在美國當然是由美國聯邦銀行 FED，在台灣則是中央銀行控制。各國目前的利率都非常的低，有些國家的利率更低到零。全球央行均刻意的壓低利率 （除了俄羅斯及巴西之外），以創造刺激通膨的環境。在這種長期低利率下，造就全球的資金氾濫、熱錢亂竄。</p>
-<p>「債券」的長期利率不是由中央銀行決定，大致上由市場決定 （不考慮 QE 購債的間接影響）。美國 10 年期公債殖利率普遍被市場認為是零風險利率。債券的利率越高，對股票的壓力越大。所有的投資者，無論是大型保險公司或退休基金的基金經理，還是小儲戶，都必須選擇一種投資方式，選擇股票，還是債券？</p>
-<p>如果債券利率高於通貨膨脹率和股票紅利，大家就會選擇債券。如果長期債券利率低，投資者願冒更大的風險，轉向投資股票。因此，債券市場利率愈高，可供股票市場利用的資金愈少。反之，債券市場利率愈低，可供股票市場利用的資金愈多。</p>
-]]></content>
-      <categories>
-        <category>Investment</category>
-      </categories>
-      <tags>
-        <tag>Investment</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>維修 電視 經驗</title>
     <url>/posts/b64e3275/</url>
     <content><![CDATA[<span id="more"></span>
@@ -4229,6 +4262,26 @@
       <tags>
         <tag>TV</tag>
         <tag>LED</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>累積財富 第六步驟</title>
+    <url>/posts/e7badf89/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>累積財富 第六步驟</p>
+<p>#6 創設一項有利潤的副業並拓展你的收入來源</p>
+<p>利用副業賺取額外收入從來都不難，問題是大多數人方法不對，他們花時間替別人做副業，而非為自己，意思就是他們賺錢的效率太差，要不然就是把時間投在一項注定失敗的副業。我會教你怎麼挑選、開創、怎麼拓展一項能賺錢的副業，讓你用更少的時間賺更多錢，並達到賺錢的最終目標，利用被動收入賺取遠超出日常開銷所需要的錢。</p>
+<h2 id="系列文章"><a href="#系列文章" class="headerlink" title="系列文章"></a>系列文章</h2><ul>
+<li>上一篇：<a href="/posts/91d76a9a/">累積財富第五步驟</a></li>
+<li>下一篇：<a href="/posts/718bcfa7/">累積財富第七步驟</a></li>
+<li>本篇是「累積財富系列」第 6 篇，共 7 篇。</li>
+</ul>
+]]></content>
+      <categories>
+        <category>Investment</category>
+      </categories>
+      <tags>
+        <tag>Investment</tag>
       </tags>
   </entry>
   <entry>
@@ -4261,6 +4314,22 @@
       </tags>
   </entry>
   <entry>
+    <title>美國公債 殖利率 與 股市 的關聯</title>
+    <url>/posts/a3daf891/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>這篇介紹美國公債殖利率與股市的關聯。</p>
+<h3 id="Intro"><a href="#Intro" class="headerlink" title="Intro"></a>Intro</h3><p>「利率」是由中央銀行決定，在美國當然是由美國聯邦銀行 FED，在台灣則是中央銀行控制。各國目前的利率都非常的低，有些國家的利率更低到零。全球央行均刻意的壓低利率 （除了俄羅斯及巴西之外），以創造刺激通膨的環境。在這種長期低利率下，造就全球的資金氾濫、熱錢亂竄。</p>
+<p>「債券」的長期利率不是由中央銀行決定，大致上由市場決定 （不考慮 QE 購債的間接影響）。美國 10 年期公債殖利率普遍被市場認為是零風險利率。債券的利率越高，對股票的壓力越大。所有的投資者，無論是大型保險公司或退休基金的基金經理，還是小儲戶，都必須選擇一種投資方式，選擇股票，還是債券？</p>
+<p>如果債券利率高於通貨膨脹率和股票紅利，大家就會選擇債券。如果長期債券利率低，投資者願冒更大的風險，轉向投資股票。因此，債券市場利率愈高，可供股票市場利用的資金愈少。反之，債券市場利率愈低，可供股票市場利用的資金愈多。</p>
+]]></content>
+      <categories>
+        <category>Investment</category>
+      </categories>
+      <tags>
+        <tag>Investment</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>記錄換機油、變速箱油所需材料</title>
     <url>/posts/8e77708b/</url>
     <content><![CDATA[<span id="more"></span>
@@ -4289,6 +4358,41 @@
       </tags>
   </entry>
   <entry>
+    <title>處理腳踝扭傷</title>
+    <url>/posts/508b0447/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>這篇介紹處理腳踝扭傷。</p>
+<h3 id="處理步驟"><a href="#處理步驟" class="headerlink" title="處理步驟"></a>處理步驟</h3><ol>
+<li>先進行冰敷，每小時冰15分鐘</li>
+<li>腳踝腫起來，走路會痛到無法走的話 &#x3D;&gt; 先去看急診骨科 + X光檢查</li>
+<li>骨科確認骨頭沒事後，改看復健科。</li>
+<li>這段期間持續冰敷緩解疼痛!</li>
+</ol>
+<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="扭傷後的前-48-到-72-小時"><a href="#扭傷後的前-48-到-72-小時" class="headerlink" title="扭傷後的前 48 到 72 小時"></a>扭傷後的前 48 到 72 小時</h3><p>剛扭傷的這段時間，處理重點是減少腫脹，常見的做法包括：</p>
+<ul>
+<li><strong>休息與保護</strong>：減少走路，必要時用護踝或拐杖保護腳踝，避免再次扭到。</li>
+<li><strong>冰敷</strong>：每次 15 到 20 分鐘，冰袋外面要包一層毛巾，不要讓冰塊直接接觸皮膚，避免凍傷。</li>
+<li><strong>加壓</strong>：用彈性繃帶適度包紮，但不要綁太緊，腳趾發麻或變色就要鬆開。</li>
+<li><strong>抬高</strong>：坐著或躺著時，把腳墊高到比心臟高的位置，有助於消腫。</li>
+</ul>
+<p>這段期間也要避免熱敷、用力按摩和喝酒，這些都可能讓腫脹更嚴重。</p>
+<h3 id="什麼時候一定要看醫生？"><a href="#什麼時候一定要看醫生？" class="headerlink" title="什麼時候一定要看醫生？"></a>什麼時候一定要看醫生？</h3><ul>
+<li>腳完全無法踩地，或走不到幾步就痛到不行。</li>
+<li>腳踝或腳掌的骨頭按壓時特別痛。</li>
+<li>腫脹、瘀青非常嚴重，或腳的形狀看起來不對勁。</li>
+</ul>
+<p>出現以上情況，可能不只是韌帶扭傷，要盡快就醫照 X 光，排除骨折。</p>
+<h3 id="恢復期別忽略復健"><a href="#恢復期別忽略復健" class="headerlink" title="恢復期別忽略復健"></a>恢復期別忽略復健</h3><p>腳踝扭傷後如果沒有好好復健，很容易一再扭傷。疼痛改善後，可以在復健科的指導下做關節活動、肌力和平衡訓練，例如單腳站立，幫助腳踝恢復穩定度。</p>
+<p>以上為一般性的處理原則，實際狀況請以醫師的診斷與建議為準。</p>
+]]></content>
+      <categories>
+        <category>Health</category>
+      </categories>
+      <tags>
+        <tag>Ankle</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>《臣服實驗》讀後心得</title>
     <url>/posts/2938da22/</url>
     <content><![CDATA[<span id="more"></span>
@@ -4301,33 +4405,6 @@
       <tags>
         <tag>Book</tag>
         <tag>Thoughts</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>記錄船釣 小搞搞 釣組規格</title>
-    <url>/posts/df688e29/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇記錄船釣 小搞搞 釣組規格。</p>
-<h3 id="Intro"><a href="#Intro" class="headerlink" title="Intro"></a>Intro</h3><ul>
-<li>釣竿:長度不超過180cm，槍柄，7&#x2F;3調性(前段30%比較軟，後面70%比較硬)</li>
-<li>捲線器:鼓式(兩軸捲線器)</li>
-<li>母線:2號，至少200米</li>
-<li>釣組:SABIKI數組 + 8字環</li>
-<li>鉛塊:5兩、8兩各準備幾顆</li>
-</ul>
-<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="什麼是-SABIKI？"><a href="#什麼是-SABIKI？" class="headerlink" title="什麼是 SABIKI？"></a>什麼是 SABIKI？</h3><p>SABIKI 是一種日式的多鉤仿餌釣組，一條主線上綁著好幾支帶有亮片或魚皮的小鉤子，模仿小魚群或浮游生物，常用來釣成群活動的小型魚種。</p>
-<h3 id="出海前的小提醒"><a href="#出海前的小提醒" class="headerlink" title="出海前的小提醒"></a>出海前的小提醒</h3><ul>
-<li><strong>鉛塊重量看水深和流速</strong>：水越深、流越強，就需要越重的鉛塊，才能讓釣組沉到想要的水層，所以出海前多準備幾種重量比較保險。</li>
-<li><strong>多帶幾組備用釣組</strong>：SABIKI 鉤子多，容易互相纏繞或勾到底，備用釣組可以節省現場整理的時間。</li>
-<li><strong>注意安全</strong>：上船記得穿救生衣，取下魚鉤時小心手指，鉤子多的釣組更要注意。</li>
-</ul>
-]]></content>
-      <categories>
-        <category>Marine</category>
-      </categories>
-      <tags>
-        <tag>Fishing</tag>
-        <tag>BoatFishing</tag>
       </tags>
   </entry>
   <entry>
@@ -4369,56 +4446,6 @@
       </tags>
   </entry>
   <entry>
-    <title>處理腳踝扭傷</title>
-    <url>/posts/508b0447/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇介紹處理腳踝扭傷。</p>
-<h3 id="處理步驟"><a href="#處理步驟" class="headerlink" title="處理步驟"></a>處理步驟</h3><ol>
-<li>先進行冰敷，每小時冰15分鐘</li>
-<li>腳踝腫起來，走路會痛到無法走的話 &#x3D;&gt; 先去看急診骨科 + X光檢查</li>
-<li>骨科確認骨頭沒事後，改看復健科。</li>
-<li>這段期間持續冰敷緩解疼痛!</li>
-</ol>
-<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="扭傷後的前-48-到-72-小時"><a href="#扭傷後的前-48-到-72-小時" class="headerlink" title="扭傷後的前 48 到 72 小時"></a>扭傷後的前 48 到 72 小時</h3><p>剛扭傷的這段時間，處理重點是減少腫脹，常見的做法包括：</p>
-<ul>
-<li><strong>休息與保護</strong>：減少走路，必要時用護踝或拐杖保護腳踝，避免再次扭到。</li>
-<li><strong>冰敷</strong>：每次 15 到 20 分鐘，冰袋外面要包一層毛巾，不要讓冰塊直接接觸皮膚，避免凍傷。</li>
-<li><strong>加壓</strong>：用彈性繃帶適度包紮，但不要綁太緊，腳趾發麻或變色就要鬆開。</li>
-<li><strong>抬高</strong>：坐著或躺著時，把腳墊高到比心臟高的位置，有助於消腫。</li>
-</ul>
-<p>這段期間也要避免熱敷、用力按摩和喝酒，這些都可能讓腫脹更嚴重。</p>
-<h3 id="什麼時候一定要看醫生？"><a href="#什麼時候一定要看醫生？" class="headerlink" title="什麼時候一定要看醫生？"></a>什麼時候一定要看醫生？</h3><ul>
-<li>腳完全無法踩地，或走不到幾步就痛到不行。</li>
-<li>腳踝或腳掌的骨頭按壓時特別痛。</li>
-<li>腫脹、瘀青非常嚴重，或腳的形狀看起來不對勁。</li>
-</ul>
-<p>出現以上情況，可能不只是韌帶扭傷，要盡快就醫照 X 光，排除骨折。</p>
-<h3 id="恢復期別忽略復健"><a href="#恢復期別忽略復健" class="headerlink" title="恢復期別忽略復健"></a>恢復期別忽略復健</h3><p>腳踝扭傷後如果沒有好好復健，很容易一再扭傷。疼痛改善後，可以在復健科的指導下做關節活動、肌力和平衡訓練，例如單腳站立，幫助腳踝恢復穩定度。</p>
-<p>以上為一般性的處理原則，實際狀況請以醫師的診斷與建議為準。</p>
-]]></content>
-      <categories>
-        <category>Health</category>
-      </categories>
-      <tags>
-        <tag>Ankle</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>近視雷射 術前評估心得</title>
-    <url>/posts/24fe481a/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇介紹近視雷射 術前評估心得。</p>
-<h3 id="過程"><a href="#過程" class="headerlink" title="過程"></a>過程</h3><p>這次挑選兩家分別是桃園市諾貝爾眼科與蘆竹大學眼科來做近視雷射評估。兩家皆會做驗光、測量近視度數與散光度數，淚液測試以及眼睛健康度、視網膜檢查、角膜厚度…等。來評估是否適合做近視雷射手術或是適合做哪一種近視雷射手術。</p>
-<p>檢查前一個禮拜不能戴隱形眼鏡!<br>評估過程都會點散瞳劑，檢查當天建議不要開車，搭交通工具去檢查。<br>檢查完都會有專人說明檢查後結果的數據，會說哪幾種術式可以做，以及各術式的價格提供參考。</p>
-]]></content>
-      <categories>
-        <category>Health</category>
-      </categories>
-      <tags>
-        <tag>LaserEyeSurgery</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>貝葉斯 定理</title>
     <url>/posts/30325418/</url>
     <content><![CDATA[<span id="more"></span>
@@ -4451,6 +4478,33 @@
       </categories>
       <tags>
         <tag>Theorem</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>國外刷卡需要 PIN 碼嗎？</title>
+    <url>/posts/d6f0d53a/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>這篇介紹關於國外刷卡需要PINCODE。</p>
+<h3 id="Step"><a href="#Step" class="headerlink" title="Step"></a>Step</h3><p>建議出發前國內向信用卡公司申請預借現金密碼 (4碼)<br>各家信用卡公司申請方式不同，要致電給客服人員協助。</p>
+<p>信用卡預借現金密碼 &#x3D; PIN CODE</p>
+<p>這樣出國刷卡時，對方請你輸入PIN CODE就會刷過!</p>
+<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="哪些情況會需要輸入-PIN？"><a href="#哪些情況會需要輸入-PIN？" class="headerlink" title="哪些情況會需要輸入 PIN？"></a>哪些情況會需要輸入 PIN？</h3><p>歐洲等地區普遍使用晶片加密碼的刷卡方式，尤其是以下情況：</p>
+<ul>
+<li><strong>自助售票機</strong>：例如火車站、地鐵站的自動售票機。</li>
+<li><strong>自助加油站</strong>：無人加油機通常要輸入 PIN 才能刷卡。</li>
+<li><strong>部分商店與餐廳</strong>：店員把刷卡機拿給你時，可能會要求輸入密碼。</li>
+</ul>
+<h3 id="要注意的地方"><a href="#要注意的地方" class="headerlink" title="要注意的地方"></a>要注意的地方</h3><ul>
+<li><strong>預借現金密碼只用來刷卡</strong>：申請這組密碼是為了刷卡時能通過驗證，不建議真的拿信用卡去 ATM 預借現金，因為會產生手續費和利息。</li>
+<li><strong>出發前確認</strong>：每家發卡銀行的申請方式和生效時間不同，建議出國前幾週就先辦好。</li>
+<li><strong>多帶一張卡</strong>：準備不同發卡組織的卡片，例如 VISA 和 Mastercard 各一張，遇到某張卡刷不過時還有備案。</li>
+</ul>
+]]></content>
+      <categories>
+        <category>Travel</category>
+      </categories>
+      <tags>
+        <tag>CreditCard</tag>
       </tags>
   </entry>
   <entry>
@@ -4499,51 +4553,45 @@
       </tags>
   </entry>
   <entry>
-    <title>關於 CHROME REMOTE DESKTOP 延伸螢幕</title>
-    <url>/posts/8bd7e342/</url>
+    <title>記錄船釣 小搞搞 釣組規格</title>
+    <url>/posts/df688e29/</url>
     <content><![CDATA[<span id="more"></span>
-<p>這篇介紹關於CHROME REMOTE DESKTOP 延伸螢幕。</p>
-<h3 id="PC-Versus-Mobile"><a href="#PC-Versus-Mobile" class="headerlink" title="PC Versus Mobile"></a>PC Versus Mobile</h3><p>欲遠端的電腦有延伸螢幕，只有PC版使用Chrome Remote Desktop遠端過去時可以選要檢視哪一個螢幕</p>
-<p>手機版遠端過去只能看到延伸螢幕的畫面</p>
-<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="Chrome-遠端桌面簡介"><a href="#Chrome-遠端桌面簡介" class="headerlink" title="Chrome 遠端桌面簡介"></a>Chrome 遠端桌面簡介</h3><p>Chrome 遠端桌面是 Google 提供的免費遠端連線工具，在被連線的電腦上安裝主機程式並設定 PIN 碼後，就能從另一台電腦或手機連過去操作。</p>
-<h3 id="使用小技巧"><a href="#使用小技巧" class="headerlink" title="使用小技巧"></a>使用小技巧</h3><ul>
-<li><strong>電腦版可以切換螢幕</strong>：用電腦連線時，可以在側邊的選單選擇要顯示哪一個螢幕，或一次顯示所有螢幕。</li>
-<li><strong>手機上操作</strong>：如果經常用手機遠端，建議在被連線的電腦上把主要工作視窗放在手機會顯示的那個螢幕。</li>
-<li><strong>注意安全</strong>：PIN 碼不要設定得太簡單，不用時也可以在設定中暫停遠端連線功能。</li>
+<p>這篇記錄船釣 小搞搞 釣組規格。</p>
+<h3 id="Intro"><a href="#Intro" class="headerlink" title="Intro"></a>Intro</h3><ul>
+<li>釣竿:長度不超過180cm，槍柄，7&#x2F;3調性(前段30%比較軟，後面70%比較硬)</li>
+<li>捲線器:鼓式(兩軸捲線器)</li>
+<li>母線:2號，至少200米</li>
+<li>釣組:SABIKI數組 + 8字環</li>
+<li>鉛塊:5兩、8兩各準備幾顆</li>
+</ul>
+<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="什麼是-SABIKI？"><a href="#什麼是-SABIKI？" class="headerlink" title="什麼是 SABIKI？"></a>什麼是 SABIKI？</h3><p>SABIKI 是一種日式的多鉤仿餌釣組，一條主線上綁著好幾支帶有亮片或魚皮的小鉤子，模仿小魚群或浮游生物，常用來釣成群活動的小型魚種。</p>
+<h3 id="出海前的小提醒"><a href="#出海前的小提醒" class="headerlink" title="出海前的小提醒"></a>出海前的小提醒</h3><ul>
+<li><strong>鉛塊重量看水深和流速</strong>：水越深、流越強，就需要越重的鉛塊，才能讓釣組沉到想要的水層，所以出海前多準備幾種重量比較保險。</li>
+<li><strong>多帶幾組備用釣組</strong>：SABIKI 鉤子多，容易互相纏繞或勾到底，備用釣組可以節省現場整理的時間。</li>
+<li><strong>注意安全</strong>：上船記得穿救生衣，取下魚鉤時小心手指，鉤子多的釣組更要注意。</li>
 </ul>
 ]]></content>
       <categories>
-        <category>Software</category>
+        <category>Marine</category>
       </categories>
       <tags>
-        <tag>Software</tag>
+        <tag>Fishing</tag>
+        <tag>BoatFishing</tag>
       </tags>
   </entry>
   <entry>
-    <title>國外刷卡需要 PIN 碼嗎？</title>
-    <url>/posts/d6f0d53a/</url>
+    <title>近視雷射 術前評估心得</title>
+    <url>/posts/24fe481a/</url>
     <content><![CDATA[<span id="more"></span>
-<p>這篇介紹關於國外刷卡需要PINCODE。</p>
-<h3 id="Step"><a href="#Step" class="headerlink" title="Step"></a>Step</h3><p>建議出發前國內向信用卡公司申請預借現金密碼 (4碼)<br>各家信用卡公司申請方式不同，要致電給客服人員協助。</p>
-<p>信用卡預借現金密碼 &#x3D; PIN CODE</p>
-<p>這樣出國刷卡時，對方請你輸入PIN CODE就會刷過!</p>
-<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="哪些情況會需要輸入-PIN？"><a href="#哪些情況會需要輸入-PIN？" class="headerlink" title="哪些情況會需要輸入 PIN？"></a>哪些情況會需要輸入 PIN？</h3><p>歐洲等地區普遍使用晶片加密碼的刷卡方式，尤其是以下情況：</p>
-<ul>
-<li><strong>自助售票機</strong>：例如火車站、地鐵站的自動售票機。</li>
-<li><strong>自助加油站</strong>：無人加油機通常要輸入 PIN 才能刷卡。</li>
-<li><strong>部分商店與餐廳</strong>：店員把刷卡機拿給你時，可能會要求輸入密碼。</li>
-</ul>
-<h3 id="要注意的地方"><a href="#要注意的地方" class="headerlink" title="要注意的地方"></a>要注意的地方</h3><ul>
-<li><strong>預借現金密碼只用來刷卡</strong>：申請這組密碼是為了刷卡時能通過驗證，不建議真的拿信用卡去 ATM 預借現金，因為會產生手續費和利息。</li>
-<li><strong>出發前確認</strong>：每家發卡銀行的申請方式和生效時間不同，建議出國前幾週就先辦好。</li>
-<li><strong>多帶一張卡</strong>：準備不同發卡組織的卡片，例如 VISA 和 Mastercard 各一張，遇到某張卡刷不過時還有備案。</li>
-</ul>
+<p>這篇介紹近視雷射 術前評估心得。</p>
+<h3 id="過程"><a href="#過程" class="headerlink" title="過程"></a>過程</h3><p>這次挑選兩家分別是桃園市諾貝爾眼科與蘆竹大學眼科來做近視雷射評估。兩家皆會做驗光、測量近視度數與散光度數，淚液測試以及眼睛健康度、視網膜檢查、角膜厚度…等。來評估是否適合做近視雷射手術或是適合做哪一種近視雷射手術。</p>
+<p>檢查前一個禮拜不能戴隱形眼鏡!<br>評估過程都會點散瞳劑，檢查當天建議不要開車，搭交通工具去檢查。<br>檢查完都會有專人說明檢查後結果的數據，會說哪幾種術式可以做，以及各術式的價格提供參考。</p>
 ]]></content>
       <categories>
-        <category>Travel</category>
+        <category>Health</category>
       </categories>
       <tags>
-        <tag>CreditCard</tag>
+        <tag>LaserEyeSurgery</tag>
       </tags>
   </entry>
   <entry>
@@ -4562,6 +4610,27 @@
       <tags>
         <tag>Investment</tag>
         <tag>Stock</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>關於 CHROME REMOTE DESKTOP 延伸螢幕</title>
+    <url>/posts/8bd7e342/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>這篇介紹關於CHROME REMOTE DESKTOP 延伸螢幕。</p>
+<h3 id="PC-Versus-Mobile"><a href="#PC-Versus-Mobile" class="headerlink" title="PC Versus Mobile"></a>PC Versus Mobile</h3><p>欲遠端的電腦有延伸螢幕，只有PC版使用Chrome Remote Desktop遠端過去時可以選要檢視哪一個螢幕</p>
+<p>手機版遠端過去只能看到延伸螢幕的畫面</p>
+<h2 id="補充說明"><a href="#補充說明" class="headerlink" title="補充說明"></a>補充說明</h2><h3 id="Chrome-遠端桌面簡介"><a href="#Chrome-遠端桌面簡介" class="headerlink" title="Chrome 遠端桌面簡介"></a>Chrome 遠端桌面簡介</h3><p>Chrome 遠端桌面是 Google 提供的免費遠端連線工具，在被連線的電腦上安裝主機程式並設定 PIN 碼後，就能從另一台電腦或手機連過去操作。</p>
+<h3 id="使用小技巧"><a href="#使用小技巧" class="headerlink" title="使用小技巧"></a>使用小技巧</h3><ul>
+<li><strong>電腦版可以切換螢幕</strong>：用電腦連線時，可以在側邊的選單選擇要顯示哪一個螢幕，或一次顯示所有螢幕。</li>
+<li><strong>手機上操作</strong>：如果經常用手機遠端，建議在被連線的電腦上把主要工作視窗放在手機會顯示的那個螢幕。</li>
+<li><strong>注意安全</strong>：PIN 碼不要設定得太簡單，不用時也可以在設定中暫停遠端連線功能。</li>
+</ul>
+]]></content>
+      <categories>
+        <category>Software</category>
+      </categories>
+      <tags>
+        <tag>Software</tag>
       </tags>
   </entry>
   <entry>
@@ -4606,34 +4675,6 @@
       </tags>
   </entry>
   <entry>
-    <title>馬丁尼 (MARTINI) 酒譜</title>
-    <url>/posts/977f36bb/</url>
-    <content><![CDATA[<span id="more"></span>
-<p>這篇介紹馬丁尼 (MARTINI) 酒譜。</p>
-<h3 id="Intro"><a href="#Intro" class="headerlink" title="Intro"></a>Intro</h3><p>這篇記錄馬丁尼(Martini)酒譜<br>技法:攪拌法</p>
-<p>杯型:馬丁尼杯</p>
-<p>裝飾物:檸檬皮捲</p>
-<p><strong>材料:</strong></p>
-<ul>
-<li>75ml 英國坦奎麗NO.10特級琴酒(Tanqueray No. Ten)</li>
-<li>15ml 諾麗 不甜香艾酒（原味）Noilly Prat Original Dry</li>
-</ul>
-<p><strong>步驟:</strong></p>
-<ul>
-<li>將所有材料倒入調酒杯，加入冰塊攪拌均勻</li>
-<li>濾掉冰塊，將酒液倒入已充分冰鎮的馬丁尼杯</li>
-<li>噴附檸檬皮油，將皮捲丟入杯中作為裝飾</li>
-</ul>
-<p>備註:先將琴酒冷凍，香艾酒冷藏</p>
-]]></content>
-      <categories>
-        <category>Life</category>
-      </categories>
-      <tags>
-        <tag>Wine</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>從A到A+：飛輪與命運環路</title>
     <url>/posts/f62cc603/</url>
     <content><![CDATA[<span id="more"></span>
@@ -4669,6 +4710,34 @@
       </categories>
       <tags>
         <tag>GoodToGreat</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>馬丁尼 (MARTINI) 酒譜</title>
+    <url>/posts/977f36bb/</url>
+    <content><![CDATA[<span id="more"></span>
+<p>這篇介紹馬丁尼 (MARTINI) 酒譜。</p>
+<h3 id="Intro"><a href="#Intro" class="headerlink" title="Intro"></a>Intro</h3><p>這篇記錄馬丁尼(Martini)酒譜<br>技法:攪拌法</p>
+<p>杯型:馬丁尼杯</p>
+<p>裝飾物:檸檬皮捲</p>
+<p><strong>材料:</strong></p>
+<ul>
+<li>75ml 英國坦奎麗NO.10特級琴酒(Tanqueray No. Ten)</li>
+<li>15ml 諾麗 不甜香艾酒（原味）Noilly Prat Original Dry</li>
+</ul>
+<p><strong>步驟:</strong></p>
+<ul>
+<li>將所有材料倒入調酒杯，加入冰塊攪拌均勻</li>
+<li>濾掉冰塊，將酒液倒入已充分冰鎮的馬丁尼杯</li>
+<li>噴附檸檬皮油，將皮捲丟入杯中作為裝飾</li>
+</ul>
+<p>備註:先將琴酒冷凍，香艾酒冷藏</p>
+]]></content>
+      <categories>
+        <category>Life</category>
+      </categories>
+      <tags>
+        <tag>Wine</tag>
       </tags>
   </entry>
 </search>
