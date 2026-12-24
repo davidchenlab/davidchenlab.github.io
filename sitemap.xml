@@ -2,15 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
-    <loc>https://davidchenlab.com/posts/6a143b30/</loc>
-    
-    <lastmod>2026-12-02</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://davidchenlab.com/posts/cdcfcf86/</loc>
     
     <lastmod>2026-12-02</lastmod>
@@ -20,7 +11,7 @@
   </url>
   
   <url>
-    <loc>https://davidchenlab.com/posts/e95628e5/</loc>
+    <loc>https://davidchenlab.com/posts/6a143b30/</loc>
     
     <lastmod>2026-12-02</lastmod>
     
@@ -30,6 +21,15 @@
   
   <url>
     <loc>https://davidchenlab.com/posts/a7e43dcf/</loc>
+    
+    <lastmod>2026-12-02</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://davidchenlab.com/posts/e95628e5/</loc>
     
     <lastmod>2026-12-02</lastmod>
     
@@ -281,7 +281,7 @@
   </url>
   
   <url>
-    <loc>https://davidchenlab.com/posts/adb3afad/</loc>
+    <loc>https://davidchenlab.com/posts/26505fa3/</loc>
     
     <lastmod>2026-11-26</lastmod>
     
@@ -299,16 +299,7 @@
   </url>
   
   <url>
-    <loc>https://davidchenlab.com/posts/26505fa3/</loc>
-    
-    <lastmod>2026-11-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://davidchenlab.com/posts/68805c1b/</loc>
+    <loc>https://davidchenlab.com/posts/adb3afad/</loc>
     
     <lastmod>2026-11-26</lastmod>
     
@@ -318,6 +309,15 @@
   
   <url>
     <loc>https://davidchenlab.com/posts/88cc88e7/</loc>
+    
+    <lastmod>2026-11-26</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://davidchenlab.com/posts/68805c1b/</loc>
     
     <lastmod>2026-11-26</lastmod>
     
@@ -344,6 +344,15 @@
   </url>
   
   <url>
+    <loc>https://davidchenlab.com/posts/c52c2f19/</loc>
+    
+    <lastmod>2026-11-26</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://davidchenlab.com/posts/c617a7ad/</loc>
     
     <lastmod>2026-11-26</lastmod>
@@ -362,7 +371,7 @@
   </url>
   
   <url>
-    <loc>https://davidchenlab.com/posts/c52c2f19/</loc>
+    <loc>https://davidchenlab.com/posts/5f25ee2c/</loc>
     
     <lastmod>2026-11-26</lastmod>
     
@@ -380,52 +389,7 @@
   </url>
   
   <url>
-    <loc>https://davidchenlab.com/posts/5f25ee2c/</loc>
-    
-    <lastmod>2026-11-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://davidchenlab.com/posts/3180caaa/</loc>
-    
-    <lastmod>2026-11-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://davidchenlab.com/posts/c920a823/</loc>
-    
-    <lastmod>2026-11-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://davidchenlab.com/posts/239d24ad/</loc>
-    
-    <lastmod>2026-11-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://davidchenlab.com/posts/422ba070/</loc>
-    
-    <lastmod>2026-11-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://davidchenlab.com/posts/b67ac009/</loc>
     
     <lastmod>2026-11-26</lastmod>
     
@@ -443,43 +407,25 @@
   </url>
   
   <url>
+    <loc>https://davidchenlab.com/posts/239d24ad/</loc>
+    
+    <lastmod>2026-11-26</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://davidchenlab.com/posts/b67ac009/</loc>
+    
+    <lastmod>2026-11-26</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://davidchenlab.com/posts/26b6c3db/</loc>
-    
-    <lastmod>2026-11-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://davidchenlab.com/posts/4210f19c/</loc>
-    
-    <lastmod>2026-11-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://davidchenlab.com/posts/b351277f/</loc>
-    
-    <lastmod>2026-11-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://davidchenlab.com/posts/482c1ede/</loc>
-    
-    <lastmod>2026-11-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://davidchenlab.com/posts/ef18a9d6/</loc>
     
     <lastmod>2026-11-26</lastmod>
     
@@ -497,7 +443,61 @@
   </url>
   
   <url>
+    <loc>https://davidchenlab.com/posts/b351277f/</loc>
+    
+    <lastmod>2026-11-26</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://davidchenlab.com/posts/c920a823/</loc>
+    
+    <lastmod>2026-11-26</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://davidchenlab.com/posts/422ba070/</loc>
+    
+    <lastmod>2026-11-26</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://davidchenlab.com/posts/811dcf20/</loc>
+    
+    <lastmod>2026-11-26</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://davidchenlab.com/posts/ef18a9d6/</loc>
+    
+    <lastmod>2026-11-26</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://davidchenlab.com/posts/4210f19c/</loc>
+    
+    <lastmod>2026-11-26</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://davidchenlab.com/posts/482c1ede/</loc>
     
     <lastmod>2026-11-26</lastmod>
     
@@ -515,7 +515,7 @@
   </url>
   
   <url>
-    <loc>https://davidchenlab.com/posts/e0901a11/</loc>
+    <loc>https://davidchenlab.com/posts/e0ab4bfd/</loc>
     
     <lastmod>2026-11-26</lastmod>
     
@@ -524,7 +524,16 @@
   </url>
   
   <url>
-    <loc>https://davidchenlab.com/posts/e0ab4bfd/</loc>
+    <loc>https://davidchenlab.com/posts/6ba043ae/</loc>
+    
+    <lastmod>2026-11-26</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://davidchenlab.com/posts/e0901a11/</loc>
     
     <lastmod>2026-11-26</lastmod>
     
@@ -551,7 +560,7 @@
   </url>
   
   <url>
-    <loc>https://davidchenlab.com/posts/eaacf553/</loc>
+    <loc>https://davidchenlab.com/posts/e4c6ea79/</loc>
     
     <lastmod>2026-11-26</lastmod>
     
@@ -560,7 +569,7 @@
   </url>
   
   <url>
-    <loc>https://davidchenlab.com/posts/e4c6ea79/</loc>
+    <loc>https://davidchenlab.com/posts/eaacf553/</loc>
     
     <lastmod>2026-11-26</lastmod>
     
@@ -587,15 +596,6 @@
   </url>
   
   <url>
-    <loc>https://davidchenlab.com/posts/6ba043ae/</loc>
-    
-    <lastmod>2026-11-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://davidchenlab.com/posts/4c6bc75a/</loc>
     
     <lastmod>2026-11-26</lastmod>
@@ -614,7 +614,7 @@
   </url>
   
   <url>
-    <loc>https://davidchenlab.com/posts/718bcfa7/</loc>
+    <loc>https://davidchenlab.com/posts/d5fb90e9/</loc>
     
     <lastmod>2026-11-26</lastmod>
     
@@ -623,7 +623,7 @@
   </url>
   
   <url>
-    <loc>https://davidchenlab.com/posts/d5fb90e9/</loc>
+    <loc>https://davidchenlab.com/posts/91d76a9a/</loc>
     
     <lastmod>2026-11-26</lastmod>
     
@@ -641,7 +641,7 @@
   </url>
   
   <url>
-    <loc>https://davidchenlab.com/posts/91d76a9a/</loc>
+    <loc>https://davidchenlab.com/posts/718bcfa7/</loc>
     
     <lastmod>2026-11-26</lastmod>
     
@@ -677,7 +677,7 @@
   </url>
   
   <url>
-    <loc>https://davidchenlab.com/posts/d6f0d53a/</loc>
+    <loc>https://davidchenlab.com/posts/8bd7e342/</loc>
     
     <lastmod>2026-11-26</lastmod>
     
@@ -686,7 +686,7 @@
   </url>
   
   <url>
-    <loc>https://davidchenlab.com/posts/8bd7e342/</loc>
+    <loc>https://davidchenlab.com/posts/d6f0d53a/</loc>
     
     <lastmod>2026-11-26</lastmod>
     
@@ -722,7 +722,7 @@
   </url>
   
   <url>
-    <loc>https://davidchenlab.com/posts/1b61ccd7/</loc>
+    <loc>https://davidchenlab.com/posts/2c54dd50/</loc>
     
     <lastmod>2026-11-26</lastmod>
     
@@ -731,7 +731,7 @@
   </url>
   
   <url>
-    <loc>https://davidchenlab.com/posts/2c54dd50/</loc>
+    <loc>https://davidchenlab.com/posts/1b61ccd7/</loc>
     
     <lastmod>2026-11-26</lastmod>
     
@@ -758,7 +758,7 @@
   </url>
   
   <url>
-    <loc>https://davidchenlab.com/posts/67768091/</loc>
+    <loc>https://davidchenlab.com/posts/37c5f29e/</loc>
     
     <lastmod>2026-11-26</lastmod>
     
@@ -767,7 +767,7 @@
   </url>
   
   <url>
-    <loc>https://davidchenlab.com/posts/37c5f29e/</loc>
+    <loc>https://davidchenlab.com/posts/67768091/</loc>
     
     <lastmod>2026-11-26</lastmod>
     
